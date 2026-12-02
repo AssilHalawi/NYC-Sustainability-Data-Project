@@ -1,0 +1,11 @@
+{
+  "offline_benchmarks_executed": true,
+  "actual_databases_accessed": false,
+  "power_query_executed": false,
+  "dax_executed": false,
+  "pbix_created": false,
+  "boundary_downloaded": false,
+  "protected_phase1_3_files_unchanged": 413,
+  "actual_integration_csv_hashes_unchanged": true,
+  "integration_implementation_unchanged": true
+}

@@ -1,0 +1,1817 @@
+[
+  {
+    "explainVersion": "1",
+    "stages": [
+      {
+        "$cursor": {
+          "queryPlanner": {
+            "namespace": "nyc_waste_management.service_requests",
+            "parsedQuery": {
+              "$and": [
+                {
+                  "district_key": {
+                    "$eq": "BRONX-02"
+                  }
+                },
+                {
+                  "quality.closed_before_created": {
+                    "$eq": false
+                  }
+                },
+                {
+                  "quality.status_date_conflict": {
+                    "$eq": false
+                  }
+                },
+                {
+                  "request_kind": {
+                    "$eq": "adverse_complaint"
+                  }
+                },
+                {
+                  "status": {
+                    "$eq": "Closed"
+                  }
+                },
+                {
+                  "dates.created_local": {
+                    "$lt": "2026-01-01"
+                  }
+                },
+                {
+                  "closure_duration_hours": {
+                    "$gt": 168
+                  }
+                },
+                {
+                  "dates.created_local": {
+                    "$gte": "2025-01-01"
+                  }
+                },
+                {
+                  "closure_duration_hours": {
+                    "$type": [
+                      "number"
+                    ]
+                  }
+                },
+                {
+                  "dates.closed_local": {
+                    "$type": [
+                      2
+                    ]
+                  }
+                }
+              ]
+            },
+            "indexFilterSet": false,
+            "queryHash": "EF89F0ED",
+            "planCacheShapeHash": "EF89F0ED",
+            "planCacheKey": "533B9F77",
+            "optimizationTimeMillis": 0,
+            "optimizationTimeMicros": 250,
+            "cursorType": "regular",
+            "maxIndexedOrSolutionsReached": false,
+            "maxIndexedAndSolutionsReached": false,
+            "maxScansToExplodeReached": false,
+            "prunedSimilarIndexes": false,
+            "winningPlan": {
+              "isCached": false,
+              "stage": "PROJECTION_DEFAULT",
+              "transformBy": {
+                "district_key": true,
+                "closure_duration_hours": true,
+                "request_id": "$_id",
+                "agency_code": "$agency.code",
+                "complaint_type": "$problem.complaint_type",
+                "created_local": "$dates.created_local",
+                "closed_local": "$dates.closed_local",
+                "_id": false
+              },
+              "inputStage": {
+                "stage": "COLLSCAN",
+                "filter": {
+                  "$and": [
+                    {
+                      "district_key": {
+                        "$eq": "BRONX-02"
+                      }
+                    },
+                    {
+                      "quality.closed_before_created": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "quality.status_date_conflict": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "request_kind": {
+                        "$eq": "adverse_complaint"
+                      }
+                    },
+                    {
+                      "status": {
+                        "$eq": "Closed"
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$lt": "2026-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$gt": 168
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$gte": "2025-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$type": [
+                          "number"
+                        ]
+                      }
+                    },
+                    {
+                      "dates.closed_local": {
+                        "$type": [
+                          2
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "nss": "nyc_waste_management.service_requests",
+                "direction": "forward"
+              }
+            },
+            "rejectedPlans": []
+          },
+          "executionStats": {
+            "executionSuccess": true,
+            "nReturned": 292,
+            "executionTimeMillis": 4868,
+            "executionTimeMicros": 4868890,
+            "totalKeysExamined": 0,
+            "totalDocsExamined": 1051360,
+            "executionStages": {
+              "isCached": false,
+              "stage": "PROJECTION_DEFAULT",
+              "nReturned": 292,
+              "executionTimeMillisEstimate": 4616,
+              "works": 1051361,
+              "advanced": 292,
+              "needTime": 1051068,
+              "needYield": 0,
+              "saveState": 312,
+              "restoreState": 311,
+              "isEOF": 1,
+              "transformBy": {
+                "district_key": true,
+                "closure_duration_hours": true,
+                "request_id": "$_id",
+                "agency_code": "$agency.code",
+                "complaint_type": "$problem.complaint_type",
+                "created_local": "$dates.created_local",
+                "closed_local": "$dates.closed_local",
+                "_id": false
+              },
+              "peakTrackedMemBytes": 0,
+              "inputStage": {
+                "stage": "COLLSCAN",
+                "filter": {
+                  "$and": [
+                    {
+                      "district_key": {
+                        "$eq": "BRONX-02"
+                      }
+                    },
+                    {
+                      "quality.closed_before_created": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "quality.status_date_conflict": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "request_kind": {
+                        "$eq": "adverse_complaint"
+                      }
+                    },
+                    {
+                      "status": {
+                        "$eq": "Closed"
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$lt": "2026-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$gt": 168
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$gte": "2025-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$type": [
+                          "number"
+                        ]
+                      }
+                    },
+                    {
+                      "dates.closed_local": {
+                        "$type": [
+                          2
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "nReturned": 292,
+                "executionTimeMillisEstimate": 4430,
+                "works": 1051361,
+                "advanced": 292,
+                "needTime": 1051068,
+                "needYield": 0,
+                "saveState": 312,
+                "restoreState": 311,
+                "isEOF": 1,
+                "nss": "nyc_waste_management.service_requests",
+                "direction": "forward",
+                "docsExamined": 1051360,
+                "seeks": 0
+              }
+            }
+          }
+        },
+        "nReturned": 292,
+        "executionTimeMillisEstimate": 4853
+      },
+      {
+        "$sort": {
+          "sortKey": {
+            "closure_duration_hours": -1,
+            "request_id": 1
+          }
+        },
+        "totalDataSizeSortedBytesEstimate": 244549,
+        "usedDisk": false,
+        "spills": 0,
+        "spilledBytes": 0,
+        "spilledRecords": 0,
+        "spilledDataStorageSize": 0,
+        "nReturned": 292,
+        "executionTimeMillisEstimate": 4869,
+        "peakTrackedMemBytes": 244549
+      }
+    ],
+    "queryShapeHash": "98999581ACE3EFF0D6C9CEF7F62C38A459F2F5F7DF665F3D5876A1C85145E4AF",
+    "peakTrackedMemBytes": 244549,
+    "serverInfo": {
+      "host": "LAPTOP-20G6J3MC",
+      "port": 55433,
+      "version": "9.0.4",
+      "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+    },
+    "serverParameters": {
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "command": {
+      "aggregate": "service_requests",
+      "pipeline": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "dates.created_local": {
+                  "$gte": "2025-01-01",
+                  "$lt": "2026-01-01"
+                },
+                "request_kind": "adverse_complaint"
+              },
+              {
+                "district_key": "BRONX-02"
+              },
+              {
+                "status": "Closed"
+              },
+              {
+                "closure_duration_hours": {
+                  "$type": "number",
+                  "$gt": 168
+                }
+              },
+              {
+                "quality.closed_before_created": false,
+                "quality.status_date_conflict": false
+              },
+              {
+                "dates.closed_local": {
+                  "$type": "string"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$project": {
+            "_id": 0,
+            "request_id": "$_id",
+            "district_key": 1,
+            "agency_code": "$agency.code",
+            "complaint_type": "$problem.complaint_type",
+            "created_local": "$dates.created_local",
+            "closed_local": "$dates.closed_local",
+            "closure_duration_hours": 1
+          }
+        },
+        {
+          "$sort": {
+            "closure_duration_hours": -1,
+            "request_id": 1
+          }
+        }
+      ],
+      "cursor": {},
+      "allowDiskUse": true,
+      "collation": {
+        "locale": "simple"
+      },
+      "$db": "nyc_waste_management"
+    },
+    "ok": 1.0
+  },
+  {
+    "explainVersion": "1",
+    "stages": [
+      {
+        "$cursor": {
+          "queryPlanner": {
+            "namespace": "nyc_waste_management.service_requests",
+            "parsedQuery": {
+              "$and": [
+                {
+                  "district_key": {
+                    "$eq": "BRONX-02"
+                  }
+                },
+                {
+                  "quality.closed_before_created": {
+                    "$eq": false
+                  }
+                },
+                {
+                  "quality.status_date_conflict": {
+                    "$eq": false
+                  }
+                },
+                {
+                  "request_kind": {
+                    "$eq": "adverse_complaint"
+                  }
+                },
+                {
+                  "status": {
+                    "$eq": "Closed"
+                  }
+                },
+                {
+                  "dates.created_local": {
+                    "$lt": "2026-01-01"
+                  }
+                },
+                {
+                  "closure_duration_hours": {
+                    "$gt": 168
+                  }
+                },
+                {
+                  "dates.created_local": {
+                    "$gte": "2025-01-01"
+                  }
+                },
+                {
+                  "closure_duration_hours": {
+                    "$type": [
+                      "number"
+                    ]
+                  }
+                },
+                {
+                  "dates.closed_local": {
+                    "$type": [
+                      2
+                    ]
+                  }
+                }
+              ]
+            },
+            "indexFilterSet": false,
+            "queryHash": "EF89F0ED",
+            "planCacheShapeHash": "EF89F0ED",
+            "planCacheKey": "533B9F77",
+            "optimizationTimeMillis": 0,
+            "optimizationTimeMicros": 471,
+            "cursorType": "regular",
+            "maxIndexedOrSolutionsReached": false,
+            "maxIndexedAndSolutionsReached": false,
+            "maxScansToExplodeReached": false,
+            "prunedSimilarIndexes": false,
+            "winningPlan": {
+              "isCached": false,
+              "stage": "PROJECTION_DEFAULT",
+              "transformBy": {
+                "district_key": true,
+                "closure_duration_hours": true,
+                "request_id": "$_id",
+                "agency_code": "$agency.code",
+                "complaint_type": "$problem.complaint_type",
+                "created_local": "$dates.created_local",
+                "closed_local": "$dates.closed_local",
+                "_id": false
+              },
+              "inputStage": {
+                "stage": "COLLSCAN",
+                "filter": {
+                  "$and": [
+                    {
+                      "district_key": {
+                        "$eq": "BRONX-02"
+                      }
+                    },
+                    {
+                      "quality.closed_before_created": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "quality.status_date_conflict": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "request_kind": {
+                        "$eq": "adverse_complaint"
+                      }
+                    },
+                    {
+                      "status": {
+                        "$eq": "Closed"
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$lt": "2026-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$gt": 168
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$gte": "2025-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$type": [
+                          "number"
+                        ]
+                      }
+                    },
+                    {
+                      "dates.closed_local": {
+                        "$type": [
+                          2
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "nss": "nyc_waste_management.service_requests",
+                "direction": "forward"
+              }
+            },
+            "rejectedPlans": []
+          },
+          "executionStats": {
+            "executionSuccess": true,
+            "nReturned": 292,
+            "executionTimeMillis": 4680,
+            "executionTimeMicros": 4680723,
+            "totalKeysExamined": 0,
+            "totalDocsExamined": 1051360,
+            "executionStages": {
+              "isCached": false,
+              "stage": "PROJECTION_DEFAULT",
+              "nReturned": 292,
+              "executionTimeMillisEstimate": 4338,
+              "works": 1051361,
+              "advanced": 292,
+              "needTime": 1051068,
+              "needYield": 0,
+              "saveState": 301,
+              "restoreState": 300,
+              "isEOF": 1,
+              "transformBy": {
+                "district_key": true,
+                "closure_duration_hours": true,
+                "request_id": "$_id",
+                "agency_code": "$agency.code",
+                "complaint_type": "$problem.complaint_type",
+                "created_local": "$dates.created_local",
+                "closed_local": "$dates.closed_local",
+                "_id": false
+              },
+              "peakTrackedMemBytes": 0,
+              "inputStage": {
+                "stage": "COLLSCAN",
+                "filter": {
+                  "$and": [
+                    {
+                      "district_key": {
+                        "$eq": "BRONX-02"
+                      }
+                    },
+                    {
+                      "quality.closed_before_created": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "quality.status_date_conflict": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "request_kind": {
+                        "$eq": "adverse_complaint"
+                      }
+                    },
+                    {
+                      "status": {
+                        "$eq": "Closed"
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$lt": "2026-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$gt": 168
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$gte": "2025-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$type": [
+                          "number"
+                        ]
+                      }
+                    },
+                    {
+                      "dates.closed_local": {
+                        "$type": [
+                          2
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "nReturned": 292,
+                "executionTimeMillisEstimate": 4139,
+                "works": 1051361,
+                "advanced": 292,
+                "needTime": 1051068,
+                "needYield": 0,
+                "saveState": 301,
+                "restoreState": 300,
+                "isEOF": 1,
+                "nss": "nyc_waste_management.service_requests",
+                "direction": "forward",
+                "docsExamined": 1051360,
+                "seeks": 0
+              }
+            }
+          }
+        },
+        "nReturned": 292,
+        "executionTimeMillisEstimate": 4679
+      },
+      {
+        "$sort": {
+          "sortKey": {
+            "closure_duration_hours": -1,
+            "request_id": 1
+          }
+        },
+        "totalDataSizeSortedBytesEstimate": 244549,
+        "usedDisk": false,
+        "spills": 0,
+        "spilledBytes": 0,
+        "spilledRecords": 0,
+        "spilledDataStorageSize": 0,
+        "nReturned": 292,
+        "executionTimeMillisEstimate": 4679,
+        "peakTrackedMemBytes": 244549
+      }
+    ],
+    "queryShapeHash": "98999581ACE3EFF0D6C9CEF7F62C38A459F2F5F7DF665F3D5876A1C85145E4AF",
+    "peakTrackedMemBytes": 244549,
+    "serverInfo": {
+      "host": "LAPTOP-20G6J3MC",
+      "port": 55433,
+      "version": "9.0.4",
+      "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+    },
+    "serverParameters": {
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "command": {
+      "aggregate": "service_requests",
+      "pipeline": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "dates.created_local": {
+                  "$gte": "2025-01-01",
+                  "$lt": "2026-01-01"
+                },
+                "request_kind": "adverse_complaint"
+              },
+              {
+                "district_key": "BRONX-02"
+              },
+              {
+                "status": "Closed"
+              },
+              {
+                "closure_duration_hours": {
+                  "$type": "number",
+                  "$gt": 168
+                }
+              },
+              {
+                "quality.closed_before_created": false,
+                "quality.status_date_conflict": false
+              },
+              {
+                "dates.closed_local": {
+                  "$type": "string"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$project": {
+            "_id": 0,
+            "request_id": "$_id",
+            "district_key": 1,
+            "agency_code": "$agency.code",
+            "complaint_type": "$problem.complaint_type",
+            "created_local": "$dates.created_local",
+            "closed_local": "$dates.closed_local",
+            "closure_duration_hours": 1
+          }
+        },
+        {
+          "$sort": {
+            "closure_duration_hours": -1,
+            "request_id": 1
+          }
+        }
+      ],
+      "cursor": {},
+      "allowDiskUse": true,
+      "collation": {
+        "locale": "simple"
+      },
+      "$db": "nyc_waste_management"
+    },
+    "ok": 1.0
+  },
+  {
+    "explainVersion": "1",
+    "stages": [
+      {
+        "$cursor": {
+          "queryPlanner": {
+            "namespace": "nyc_waste_management.service_requests",
+            "parsedQuery": {
+              "$and": [
+                {
+                  "district_key": {
+                    "$eq": "BRONX-02"
+                  }
+                },
+                {
+                  "quality.closed_before_created": {
+                    "$eq": false
+                  }
+                },
+                {
+                  "quality.status_date_conflict": {
+                    "$eq": false
+                  }
+                },
+                {
+                  "request_kind": {
+                    "$eq": "adverse_complaint"
+                  }
+                },
+                {
+                  "status": {
+                    "$eq": "Closed"
+                  }
+                },
+                {
+                  "dates.created_local": {
+                    "$lt": "2026-01-01"
+                  }
+                },
+                {
+                  "closure_duration_hours": {
+                    "$gt": 168
+                  }
+                },
+                {
+                  "dates.created_local": {
+                    "$gte": "2025-01-01"
+                  }
+                },
+                {
+                  "closure_duration_hours": {
+                    "$type": [
+                      "number"
+                    ]
+                  }
+                },
+                {
+                  "dates.closed_local": {
+                    "$type": [
+                      2
+                    ]
+                  }
+                }
+              ]
+            },
+            "indexFilterSet": false,
+            "queryHash": "EF89F0ED",
+            "planCacheShapeHash": "EF89F0ED",
+            "planCacheKey": "533B9F77",
+            "optimizationTimeMillis": 0,
+            "optimizationTimeMicros": 406,
+            "cursorType": "regular",
+            "maxIndexedOrSolutionsReached": false,
+            "maxIndexedAndSolutionsReached": false,
+            "maxScansToExplodeReached": false,
+            "prunedSimilarIndexes": false,
+            "winningPlan": {
+              "isCached": false,
+              "stage": "PROJECTION_DEFAULT",
+              "transformBy": {
+                "district_key": true,
+                "closure_duration_hours": true,
+                "request_id": "$_id",
+                "agency_code": "$agency.code",
+                "complaint_type": "$problem.complaint_type",
+                "created_local": "$dates.created_local",
+                "closed_local": "$dates.closed_local",
+                "_id": false
+              },
+              "inputStage": {
+                "stage": "COLLSCAN",
+                "filter": {
+                  "$and": [
+                    {
+                      "district_key": {
+                        "$eq": "BRONX-02"
+                      }
+                    },
+                    {
+                      "quality.closed_before_created": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "quality.status_date_conflict": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "request_kind": {
+                        "$eq": "adverse_complaint"
+                      }
+                    },
+                    {
+                      "status": {
+                        "$eq": "Closed"
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$lt": "2026-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$gt": 168
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$gte": "2025-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$type": [
+                          "number"
+                        ]
+                      }
+                    },
+                    {
+                      "dates.closed_local": {
+                        "$type": [
+                          2
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "nss": "nyc_waste_management.service_requests",
+                "direction": "forward"
+              }
+            },
+            "rejectedPlans": []
+          },
+          "executionStats": {
+            "executionSuccess": true,
+            "nReturned": 292,
+            "executionTimeMillis": 4798,
+            "executionTimeMicros": 4798258,
+            "totalKeysExamined": 0,
+            "totalDocsExamined": 1051360,
+            "executionStages": {
+              "isCached": false,
+              "stage": "PROJECTION_DEFAULT",
+              "nReturned": 292,
+              "executionTimeMillisEstimate": 4525,
+              "works": 1051361,
+              "advanced": 292,
+              "needTime": 1051068,
+              "needYield": 0,
+              "saveState": 308,
+              "restoreState": 307,
+              "isEOF": 1,
+              "transformBy": {
+                "district_key": true,
+                "closure_duration_hours": true,
+                "request_id": "$_id",
+                "agency_code": "$agency.code",
+                "complaint_type": "$problem.complaint_type",
+                "created_local": "$dates.created_local",
+                "closed_local": "$dates.closed_local",
+                "_id": false
+              },
+              "peakTrackedMemBytes": 0,
+              "inputStage": {
+                "stage": "COLLSCAN",
+                "filter": {
+                  "$and": [
+                    {
+                      "district_key": {
+                        "$eq": "BRONX-02"
+                      }
+                    },
+                    {
+                      "quality.closed_before_created": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "quality.status_date_conflict": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "request_kind": {
+                        "$eq": "adverse_complaint"
+                      }
+                    },
+                    {
+                      "status": {
+                        "$eq": "Closed"
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$lt": "2026-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$gt": 168
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$gte": "2025-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$type": [
+                          "number"
+                        ]
+                      }
+                    },
+                    {
+                      "dates.closed_local": {
+                        "$type": [
+                          2
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "nReturned": 292,
+                "executionTimeMillisEstimate": 4203,
+                "works": 1051361,
+                "advanced": 292,
+                "needTime": 1051068,
+                "needYield": 0,
+                "saveState": 308,
+                "restoreState": 307,
+                "isEOF": 1,
+                "nss": "nyc_waste_management.service_requests",
+                "direction": "forward",
+                "docsExamined": 1051360,
+                "seeks": 0
+              }
+            }
+          }
+        },
+        "nReturned": 292,
+        "executionTimeMillisEstimate": 4780
+      },
+      {
+        "$sort": {
+          "sortKey": {
+            "closure_duration_hours": -1,
+            "request_id": 1
+          }
+        },
+        "totalDataSizeSortedBytesEstimate": 244549,
+        "usedDisk": false,
+        "spills": 0,
+        "spilledBytes": 0,
+        "spilledRecords": 0,
+        "spilledDataStorageSize": 0,
+        "nReturned": 292,
+        "executionTimeMillisEstimate": 4796,
+        "peakTrackedMemBytes": 244549
+      }
+    ],
+    "queryShapeHash": "98999581ACE3EFF0D6C9CEF7F62C38A459F2F5F7DF665F3D5876A1C85145E4AF",
+    "peakTrackedMemBytes": 244549,
+    "serverInfo": {
+      "host": "LAPTOP-20G6J3MC",
+      "port": 55433,
+      "version": "9.0.4",
+      "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+    },
+    "serverParameters": {
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "command": {
+      "aggregate": "service_requests",
+      "pipeline": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "dates.created_local": {
+                  "$gte": "2025-01-01",
+                  "$lt": "2026-01-01"
+                },
+                "request_kind": "adverse_complaint"
+              },
+              {
+                "district_key": "BRONX-02"
+              },
+              {
+                "status": "Closed"
+              },
+              {
+                "closure_duration_hours": {
+                  "$type": "number",
+                  "$gt": 168
+                }
+              },
+              {
+                "quality.closed_before_created": false,
+                "quality.status_date_conflict": false
+              },
+              {
+                "dates.closed_local": {
+                  "$type": "string"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$project": {
+            "_id": 0,
+            "request_id": "$_id",
+            "district_key": 1,
+            "agency_code": "$agency.code",
+            "complaint_type": "$problem.complaint_type",
+            "created_local": "$dates.created_local",
+            "closed_local": "$dates.closed_local",
+            "closure_duration_hours": 1
+          }
+        },
+        {
+          "$sort": {
+            "closure_duration_hours": -1,
+            "request_id": 1
+          }
+        }
+      ],
+      "cursor": {},
+      "allowDiskUse": true,
+      "collation": {
+        "locale": "simple"
+      },
+      "$db": "nyc_waste_management"
+    },
+    "ok": 1.0
+  },
+  {
+    "explainVersion": "1",
+    "stages": [
+      {
+        "$cursor": {
+          "queryPlanner": {
+            "namespace": "nyc_waste_management.service_requests",
+            "parsedQuery": {
+              "$and": [
+                {
+                  "district_key": {
+                    "$eq": "BRONX-02"
+                  }
+                },
+                {
+                  "quality.closed_before_created": {
+                    "$eq": false
+                  }
+                },
+                {
+                  "quality.status_date_conflict": {
+                    "$eq": false
+                  }
+                },
+                {
+                  "request_kind": {
+                    "$eq": "adverse_complaint"
+                  }
+                },
+                {
+                  "status": {
+                    "$eq": "Closed"
+                  }
+                },
+                {
+                  "dates.created_local": {
+                    "$lt": "2026-01-01"
+                  }
+                },
+                {
+                  "closure_duration_hours": {
+                    "$gt": 168
+                  }
+                },
+                {
+                  "dates.created_local": {
+                    "$gte": "2025-01-01"
+                  }
+                },
+                {
+                  "closure_duration_hours": {
+                    "$type": [
+                      "number"
+                    ]
+                  }
+                },
+                {
+                  "dates.closed_local": {
+                    "$type": [
+                      2
+                    ]
+                  }
+                }
+              ]
+            },
+            "indexFilterSet": false,
+            "queryHash": "EF89F0ED",
+            "planCacheShapeHash": "EF89F0ED",
+            "planCacheKey": "533B9F77",
+            "optimizationTimeMillis": 0,
+            "optimizationTimeMicros": 479,
+            "cursorType": "regular",
+            "maxIndexedOrSolutionsReached": false,
+            "maxIndexedAndSolutionsReached": false,
+            "maxScansToExplodeReached": false,
+            "prunedSimilarIndexes": false,
+            "winningPlan": {
+              "isCached": false,
+              "stage": "PROJECTION_DEFAULT",
+              "transformBy": {
+                "district_key": true,
+                "closure_duration_hours": true,
+                "request_id": "$_id",
+                "agency_code": "$agency.code",
+                "complaint_type": "$problem.complaint_type",
+                "created_local": "$dates.created_local",
+                "closed_local": "$dates.closed_local",
+                "_id": false
+              },
+              "inputStage": {
+                "stage": "COLLSCAN",
+                "filter": {
+                  "$and": [
+                    {
+                      "district_key": {
+                        "$eq": "BRONX-02"
+                      }
+                    },
+                    {
+                      "quality.closed_before_created": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "quality.status_date_conflict": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "request_kind": {
+                        "$eq": "adverse_complaint"
+                      }
+                    },
+                    {
+                      "status": {
+                        "$eq": "Closed"
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$lt": "2026-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$gt": 168
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$gte": "2025-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$type": [
+                          "number"
+                        ]
+                      }
+                    },
+                    {
+                      "dates.closed_local": {
+                        "$type": [
+                          2
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "nss": "nyc_waste_management.service_requests",
+                "direction": "forward"
+              }
+            },
+            "rejectedPlans": []
+          },
+          "executionStats": {
+            "executionSuccess": true,
+            "nReturned": 292,
+            "executionTimeMillis": 4717,
+            "executionTimeMicros": 4717549,
+            "totalKeysExamined": 0,
+            "totalDocsExamined": 1051360,
+            "executionStages": {
+              "isCached": false,
+              "stage": "PROJECTION_DEFAULT",
+              "nReturned": 292,
+              "executionTimeMillisEstimate": 4369,
+              "works": 1051361,
+              "advanced": 292,
+              "needTime": 1051068,
+              "needYield": 0,
+              "saveState": 305,
+              "restoreState": 304,
+              "isEOF": 1,
+              "transformBy": {
+                "district_key": true,
+                "closure_duration_hours": true,
+                "request_id": "$_id",
+                "agency_code": "$agency.code",
+                "complaint_type": "$problem.complaint_type",
+                "created_local": "$dates.created_local",
+                "closed_local": "$dates.closed_local",
+                "_id": false
+              },
+              "peakTrackedMemBytes": 0,
+              "inputStage": {
+                "stage": "COLLSCAN",
+                "filter": {
+                  "$and": [
+                    {
+                      "district_key": {
+                        "$eq": "BRONX-02"
+                      }
+                    },
+                    {
+                      "quality.closed_before_created": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "quality.status_date_conflict": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "request_kind": {
+                        "$eq": "adverse_complaint"
+                      }
+                    },
+                    {
+                      "status": {
+                        "$eq": "Closed"
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$lt": "2026-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$gt": 168
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$gte": "2025-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$type": [
+                          "number"
+                        ]
+                      }
+                    },
+                    {
+                      "dates.closed_local": {
+                        "$type": [
+                          2
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "nReturned": 292,
+                "executionTimeMillisEstimate": 4123,
+                "works": 1051361,
+                "advanced": 292,
+                "needTime": 1051068,
+                "needYield": 0,
+                "saveState": 305,
+                "restoreState": 304,
+                "isEOF": 1,
+                "nss": "nyc_waste_management.service_requests",
+                "direction": "forward",
+                "docsExamined": 1051360,
+                "seeks": 0
+              }
+            }
+          }
+        },
+        "nReturned": 292,
+        "executionTimeMillisEstimate": 4715
+      },
+      {
+        "$sort": {
+          "sortKey": {
+            "closure_duration_hours": -1,
+            "request_id": 1
+          }
+        },
+        "totalDataSizeSortedBytesEstimate": 244549,
+        "usedDisk": false,
+        "spills": 0,
+        "spilledBytes": 0,
+        "spilledRecords": 0,
+        "spilledDataStorageSize": 0,
+        "nReturned": 292,
+        "executionTimeMillisEstimate": 4715,
+        "peakTrackedMemBytes": 244549
+      }
+    ],
+    "queryShapeHash": "98999581ACE3EFF0D6C9CEF7F62C38A459F2F5F7DF665F3D5876A1C85145E4AF",
+    "peakTrackedMemBytes": 244549,
+    "serverInfo": {
+      "host": "LAPTOP-20G6J3MC",
+      "port": 55433,
+      "version": "9.0.4",
+      "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+    },
+    "serverParameters": {
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "command": {
+      "aggregate": "service_requests",
+      "pipeline": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "dates.created_local": {
+                  "$gte": "2025-01-01",
+                  "$lt": "2026-01-01"
+                },
+                "request_kind": "adverse_complaint"
+              },
+              {
+                "district_key": "BRONX-02"
+              },
+              {
+                "status": "Closed"
+              },
+              {
+                "closure_duration_hours": {
+                  "$type": "number",
+                  "$gt": 168
+                }
+              },
+              {
+                "quality.closed_before_created": false,
+                "quality.status_date_conflict": false
+              },
+              {
+                "dates.closed_local": {
+                  "$type": "string"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$project": {
+            "_id": 0,
+            "request_id": "$_id",
+            "district_key": 1,
+            "agency_code": "$agency.code",
+            "complaint_type": "$problem.complaint_type",
+            "created_local": "$dates.created_local",
+            "closed_local": "$dates.closed_local",
+            "closure_duration_hours": 1
+          }
+        },
+        {
+          "$sort": {
+            "closure_duration_hours": -1,
+            "request_id": 1
+          }
+        }
+      ],
+      "cursor": {},
+      "allowDiskUse": true,
+      "collation": {
+        "locale": "simple"
+      },
+      "$db": "nyc_waste_management"
+    },
+    "ok": 1.0
+  },
+  {
+    "explainVersion": "1",
+    "stages": [
+      {
+        "$cursor": {
+          "queryPlanner": {
+            "namespace": "nyc_waste_management.service_requests",
+            "parsedQuery": {
+              "$and": [
+                {
+                  "district_key": {
+                    "$eq": "BRONX-02"
+                  }
+                },
+                {
+                  "quality.closed_before_created": {
+                    "$eq": false
+                  }
+                },
+                {
+                  "quality.status_date_conflict": {
+                    "$eq": false
+                  }
+                },
+                {
+                  "request_kind": {
+                    "$eq": "adverse_complaint"
+                  }
+                },
+                {
+                  "status": {
+                    "$eq": "Closed"
+                  }
+                },
+                {
+                  "dates.created_local": {
+                    "$lt": "2026-01-01"
+                  }
+                },
+                {
+                  "closure_duration_hours": {
+                    "$gt": 168
+                  }
+                },
+                {
+                  "dates.created_local": {
+                    "$gte": "2025-01-01"
+                  }
+                },
+                {
+                  "closure_duration_hours": {
+                    "$type": [
+                      "number"
+                    ]
+                  }
+                },
+                {
+                  "dates.closed_local": {
+                    "$type": [
+                      2
+                    ]
+                  }
+                }
+              ]
+            },
+            "indexFilterSet": false,
+            "queryHash": "EF89F0ED",
+            "planCacheShapeHash": "EF89F0ED",
+            "planCacheKey": "533B9F77",
+            "optimizationTimeMillis": 0,
+            "optimizationTimeMicros": 505,
+            "cursorType": "regular",
+            "maxIndexedOrSolutionsReached": false,
+            "maxIndexedAndSolutionsReached": false,
+            "maxScansToExplodeReached": false,
+            "prunedSimilarIndexes": false,
+            "winningPlan": {
+              "isCached": false,
+              "stage": "PROJECTION_DEFAULT",
+              "transformBy": {
+                "district_key": true,
+                "closure_duration_hours": true,
+                "request_id": "$_id",
+                "agency_code": "$agency.code",
+                "complaint_type": "$problem.complaint_type",
+                "created_local": "$dates.created_local",
+                "closed_local": "$dates.closed_local",
+                "_id": false
+              },
+              "inputStage": {
+                "stage": "COLLSCAN",
+                "filter": {
+                  "$and": [
+                    {
+                      "district_key": {
+                        "$eq": "BRONX-02"
+                      }
+                    },
+                    {
+                      "quality.closed_before_created": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "quality.status_date_conflict": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "request_kind": {
+                        "$eq": "adverse_complaint"
+                      }
+                    },
+                    {
+                      "status": {
+                        "$eq": "Closed"
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$lt": "2026-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$gt": 168
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$gte": "2025-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$type": [
+                          "number"
+                        ]
+                      }
+                    },
+                    {
+                      "dates.closed_local": {
+                        "$type": [
+                          2
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "nss": "nyc_waste_management.service_requests",
+                "direction": "forward"
+              }
+            },
+            "rejectedPlans": []
+          },
+          "executionStats": {
+            "executionSuccess": true,
+            "nReturned": 292,
+            "executionTimeMillis": 4916,
+            "executionTimeMicros": 4916857,
+            "totalKeysExamined": 0,
+            "totalDocsExamined": 1051360,
+            "executionStages": {
+              "isCached": false,
+              "stage": "PROJECTION_DEFAULT",
+              "nReturned": 292,
+              "executionTimeMillisEstimate": 4718,
+              "works": 1051361,
+              "advanced": 292,
+              "needTime": 1051068,
+              "needYield": 0,
+              "saveState": 314,
+              "restoreState": 313,
+              "isEOF": 1,
+              "transformBy": {
+                "district_key": true,
+                "closure_duration_hours": true,
+                "request_id": "$_id",
+                "agency_code": "$agency.code",
+                "complaint_type": "$problem.complaint_type",
+                "created_local": "$dates.created_local",
+                "closed_local": "$dates.closed_local",
+                "_id": false
+              },
+              "peakTrackedMemBytes": 0,
+              "inputStage": {
+                "stage": "COLLSCAN",
+                "filter": {
+                  "$and": [
+                    {
+                      "district_key": {
+                        "$eq": "BRONX-02"
+                      }
+                    },
+                    {
+                      "quality.closed_before_created": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "quality.status_date_conflict": {
+                        "$eq": false
+                      }
+                    },
+                    {
+                      "request_kind": {
+                        "$eq": "adverse_complaint"
+                      }
+                    },
+                    {
+                      "status": {
+                        "$eq": "Closed"
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$lt": "2026-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$gt": 168
+                      }
+                    },
+                    {
+                      "dates.created_local": {
+                        "$gte": "2025-01-01"
+                      }
+                    },
+                    {
+                      "closure_duration_hours": {
+                        "$type": [
+                          "number"
+                        ]
+                      }
+                    },
+                    {
+                      "dates.closed_local": {
+                        "$type": [
+                          2
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "nReturned": 292,
+                "executionTimeMillisEstimate": 4588,
+                "works": 1051361,
+                "advanced": 292,
+                "needTime": 1051068,
+                "needYield": 0,
+                "saveState": 314,
+                "restoreState": 313,
+                "isEOF": 1,
+                "nss": "nyc_waste_management.service_requests",
+                "direction": "forward",
+                "docsExamined": 1051360,
+                "seeks": 0
+              }
+            }
+          }
+        },
+        "nReturned": 292,
+        "executionTimeMillisEstimate": 4899
+      },
+      {
+        "$sort": {
+          "sortKey": {
+            "closure_duration_hours": -1,
+            "request_id": 1
+          }
+        },
+        "totalDataSizeSortedBytesEstimate": 244549,
+        "usedDisk": false,
+        "spills": 0,
+        "spilledBytes": 0,
+        "spilledRecords": 0,
+        "spilledDataStorageSize": 0,
+        "nReturned": 292,
+        "executionTimeMillisEstimate": 4915,
+        "peakTrackedMemBytes": 244549
+      }
+    ],
+    "queryShapeHash": "98999581ACE3EFF0D6C9CEF7F62C38A459F2F5F7DF665F3D5876A1C85145E4AF",
+    "peakTrackedMemBytes": 244549,
+    "serverInfo": {
+      "host": "LAPTOP-20G6J3MC",
+      "port": 55433,
+      "version": "9.0.4",
+      "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+    },
+    "serverParameters": {
+      "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+      "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+      "internalQueryProhibitBlockingMergeOnMongoS": 0,
+      "internalQueryFrameworkControl": "trySbeRestricted",
+      "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+    },
+    "command": {
+      "aggregate": "service_requests",
+      "pipeline": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "dates.created_local": {
+                  "$gte": "2025-01-01",
+                  "$lt": "2026-01-01"
+                },
+                "request_kind": "adverse_complaint"
+              },
+              {
+                "district_key": "BRONX-02"
+              },
+              {
+                "status": "Closed"
+              },
+              {
+                "closure_duration_hours": {
+                  "$type": "number",
+                  "$gt": 168
+                }
+              },
+              {
+                "quality.closed_before_created": false,
+                "quality.status_date_conflict": false
+              },
+              {
+                "dates.closed_local": {
+                  "$type": "string"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$project": {
+            "_id": 0,
+            "request_id": "$_id",
+            "district_key": 1,
+            "agency_code": "$agency.code",
+            "complaint_type": "$problem.complaint_type",
+            "created_local": "$dates.created_local",
+            "closed_local": "$dates.closed_local",
+            "closure_duration_hours": 1
+          }
+        },
+        {
+          "$sort": {
+            "closure_duration_hours": -1,
+            "request_id": 1
+          }
+        }
+      ],
+      "cursor": {},
+      "allowDiskUse": true,
+      "collation": {
+        "locale": "simple"
+      },
+      "$db": "nyc_waste_management"
+    },
+    "ok": 1.0
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "complaints_2024": 7097,
+    "complaints_2025": 6698,
+    "district_key": "BROOKLYN-01",
+    "district_unassigned": false,
+    "absolute_change": -399,
+    "change_pct": -5.622093842468648
+  },
+  {
+    "complaints_2024": 5445,
+    "complaints_2025": 6460,
+    "district_key": "BROOKLYN-03",
+    "district_unassigned": false,
+    "absolute_change": 1015,
+    "change_pct": 18.640955004591365
+  },
+  {
+    "complaints_2024": 6127,
+    "complaints_2025": 6331,
+    "district_key": "QUEENS-12",
+    "district_unassigned": false,
+    "absolute_change": 204,
+    "change_pct": 3.329525053043904
+  },
+  {
+    "complaints_2024": 5792,
+    "complaints_2025": 6083,
+    "district_key": "BROOKLYN-05",
+    "district_unassigned": false,
+    "absolute_change": 291,
+    "change_pct": 5.024171270718232
+  },
+  {
+    "complaints_2024": 4148,
+    "complaints_2025": 5899,
+    "district_key": "STATEN ISLAND-01",
+    "district_unassigned": false,
+    "absolute_change": 1751,
+    "change_pct": 42.21311475409836
+  },
+  {
+    "complaints_2024": 7376,
+    "complaints_2025": 5581,
+    "district_key": "MANHATTAN-02",
+    "district_unassigned": false,
+    "absolute_change": -1795,
+    "change_pct": -24.335683297180044
+  },
+  {
+    "complaints_2024": 4392,
+    "complaints_2025": 5557,
+    "district_key": "STATEN ISLAND-03",
+    "district_unassigned": false,
+    "absolute_change": 1165,
+    "change_pct": 26.525500910746814
+  },
+  {
+    "complaints_2024": 3818,
+    "complaints_2025": 5447,
+    "district_key": "BRONX-04",
+    "district_unassigned": false,
+    "absolute_change": 1629,
+    "change_pct": 42.666317443687795
+  },
+  {
+    "complaints_2024": 5176,
+    "complaints_2025": 5388,
+    "district_key": "QUEENS-01",
+    "district_unassigned": false,
+    "absolute_change": 212,
+    "change_pct": 4.095826893353941
+  },
+  {
+    "complaints_2024": 4374,
+    "complaints_2025": 5157,
+    "district_key": "QUEENS-05",
+    "district_unassigned": false,
+    "absolute_change": 783,
+    "change_pct": 17.901234567901234
+  },
+  {
+    "complaints_2024": 3603,
+    "complaints_2025": 5118,
+    "district_key": "QUEENS-07",
+    "district_unassigned": false,
+    "absolute_change": 1515,
+    "change_pct": 42.048293089092425
+  },
+  {
+    "complaints_2024": 3820,
+    "complaints_2025": 4433,
+    "district_key": "BRONX-12",
+    "district_unassigned": false,
+    "absolute_change": 613,
+    "change_pct": 16.047120418848166
+  },
+  {
+    "complaints_2024": 3663,
+    "complaints_2025": 4376,
+    "district_key": "QUEENS-13",
+    "district_unassigned": false,
+    "absolute_change": 713,
+    "change_pct": 19.464919464919465
+  },
+  {
+    "complaints_2024": 3880,
+    "complaints_2025": 4306,
+    "district_key": "BROOKLYN-14",
+    "district_unassigned": false,
+    "absolute_change": 426,
+    "change_pct": 10.97938144329897
+  },
+  {
+    "complaints_2024": 4516,
+    "complaints_2025": 4242,
+    "district_key": "MANHATTAN-10",
+    "district_unassigned": false,
+    "absolute_change": -274,
+    "change_pct": -6.067316209034543
+  },
+  {
+    "complaints_2024": 3602,
+    "complaints_2025": 4143,
+    "district_key": "BROOKLYN-06",
+    "district_unassigned": false,
+    "absolute_change": 541,
+    "change_pct": 15.019433647973349
+  },
+  {
+    "complaints_2024": 3456,
+    "complaints_2025": 3990,
+    "district_key": "MANHATTAN-04",
+    "district_unassigned": false,
+    "absolute_change": 534,
+    "change_pct": 15.45138888888889
+  },
+  {
+    "complaints_2024": 3959,
+    "complaints_2025": 3987,
+    "district_key": "BROOKLYN-15",
+    "district_unassigned": false,
+    "absolute_change": 28,
+    "change_pct": 0.7072493053801465
+  },
+  {
+    "complaints_2024": 3305,
+    "complaints_2025": 3930,
+    "district_key": "BROOKLYN-04",
+    "district_unassigned": false,
+    "absolute_change": 625,
+    "change_pct": 18.910741301059
+  },
+  {
+    "complaints_2024": 3829,
+    "complaints_2025": 3807,
+    "district_key": "BROOKLYN-07",
+    "district_unassigned": false,
+    "absolute_change": -22,
+    "change_pct": -0.574562548968399
+  },
+  {
+    "complaints_2024": 3690,
+    "complaints_2025": 3709,
+    "district_key": "BROOKLYN-12",
+    "district_unassigned": false,
+    "absolute_change": 19,
+    "change_pct": 0.5149051490514905
+  },
+  {
+    "complaints_2024": 3112,
+    "complaints_2025": 3623,
+    "district_key": "MANHATTAN-12",
+    "district_unassigned": false,
+    "absolute_change": 511,
+    "change_pct": 16.420308483290487
+  },
+  {
+    "complaints_2024": 3293,
+    "complaints_2025": 3569,
+    "district_key": "BROOKLYN-11",
+    "district_unassigned": false,
+    "absolute_change": 276,
+    "change_pct": 8.381415122988155
+  },
+  {
+    "complaints_2024": 3697,
+    "complaints_2025": 3565,
+    "district_key": "BROOKLYN-18",
+    "district_unassigned": false,
+    "absolute_change": -132,
+    "change_pct": -3.570462537192318
+  },
+  {
+    "complaints_2024": 3454,
+    "complaints_2025": 3490,
+    "district_key": "BROOKLYN-17",
+    "district_unassigned": false,
+    "absolute_change": 36,
+    "change_pct": 1.0422698320787493
+  },
+  {
+    "complaints_2024": 3203,
+    "complaints_2025": 3408,
+    "district_key": "QUEENS-03",
+    "district_unassigned": false,
+    "absolute_change": 205,
+    "change_pct": 6.400249765844521
+  },
+  {
+    "complaints_2024": 3116,
+    "complaints_2025": 3372,
+    "district_key": "BROOKLYN-08",
+    "district_unassigned": false,
+    "absolute_change": 256,
+    "change_pct": 8.21566110397946
+  },
+  {
+    "complaints_2024": 2969,
+    "complaints_2025": 3217,
+    "district_key": "STATEN ISLAND-02",
+    "district_unassigned": false,
+    "absolute_change": 248,
+    "change_pct": 8.352980801616706
+  },
+  {
+    "complaints_2024": 2649,
+    "complaints_2025": 3169,
+    "district_key": "QUEENS-08",
+    "district_unassigned": false,
+    "absolute_change": 520,
+    "change_pct": 19.630049075122688
+  },
+  {
+    "complaints_2024": 2794,
+    "complaints_2025": 3145,
+    "district_key": "MANHATTAN-07",
+    "district_unassigned": false,
+    "absolute_change": 351,
+    "change_pct": 12.562634216177523
+  },
+  {
+    "complaints_2024": 3406,
+    "complaints_2025": 3129,
+    "district_key": "MANHATTAN-03",
+    "district_unassigned": false,
+    "absolute_change": -277,
+    "change_pct": -8.13270698766882
+  },
+  {
+    "complaints_2024": 3668,
+    "complaints_2025": 3078,
+    "district_key": "BROOKLYN-02",
+    "district_unassigned": false,
+    "absolute_change": -590,
+    "change_pct": -16.08505997818975
+  },
+  {
+    "complaints_2024": 3019,
+    "complaints_2025": 3057,
+    "district_key": "QUEENS-10",
+    "district_unassigned": false,
+    "absolute_change": 38,
+    "change_pct": 1.2586949320967207
+  },
+  {
+    "complaints_2024": 3355,
+    "complaints_2025": 3018,
+    "district_key": "MANHATTAN-05",
+    "district_unassigned": false,
+    "absolute_change": -337,
+    "change_pct": -10.044709388971684
+  },
+  {
+    "complaints_2024": 2615,
+    "complaints_2025": 2961,
+    "district_key": "BROOKLYN-10",
+    "district_unassigned": false,
+    "absolute_change": 346,
+    "change_pct": 13.231357552581263
+  },
+  {
+    "complaints_2024": 2535,
+    "complaints_2025": 2848,
+    "district_key": "MANHATTAN-08",
+    "district_unassigned": false,
+    "absolute_change": 313,
+    "change_pct": 12.347140039447732
+  },
+  {
+    "complaints_2024": 2740,
+    "complaints_2025": 2819,
+    "district_key": "BRONX-09",
+    "district_unassigned": false,
+    "absolute_change": 79,
+    "change_pct": 2.8832116788321165
+  },
+  {
+    "complaints_2024": 2798,
+    "complaints_2025": 2789,
+    "district_key": "BROOKLYN-09",
+    "district_unassigned": false,
+    "absolute_change": -9,
+    "change_pct": -0.32165832737669764
+  },
+  {
+    "complaints_2024": 3268,
+    "complaints_2025": 2743,
+    "district_key": "BRONX-07",
+    "district_unassigned": false,
+    "absolute_change": -525,
+    "change_pct": -16.06487148102815
+  },
+  {
+    "complaints_2024": 2555,
+    "complaints_2025": 2710,
+    "district_key": "QUEENS-09",
+    "district_unassigned": false,
+    "absolute_change": 155,
+    "change_pct": 6.066536203522505
+  },
+  {
+    "complaints_2024": 2369,
+    "complaints_2025": 2681,
+    "district_key": "BRONX-10",
+    "district_unassigned": false,
+    "absolute_change": 312,
+    "change_pct": 13.170113972140143
+  },
+  {
+    "complaints_2024": 2542,
+    "complaints_2025": 2517,
+    "district_key": "QUEENS-02",
+    "district_unassigned": false,
+    "absolute_change": -25,
+    "change_pct": -0.9834775767112509
+  },
+  {
+    "complaints_2024": 2405,
+    "complaints_2025": 2436,
+    "district_key": "BRONX-01",
+    "district_unassigned": false,
+    "absolute_change": 31,
+    "change_pct": 1.288981288981289
+  },
+  {
+    "complaints_2024": 2243,
+    "complaints_2025": 2423,
+    "district_key": "MANHATTAN-11",
+    "district_unassigned": false,
+    "absolute_change": 180,
+    "change_pct": 8.024966562639323
+  },
+  {
+    "complaints_2024": 2091,
+    "complaints_2025": 2379,
+    "district_key": "QUEENS-14",
+    "district_unassigned": false,
+    "absolute_change": 288,
+    "change_pct": 13.773314203730273
+  },
+  {
+    "complaints_2024": 1840,
+    "complaints_2025": 2221,
+    "district_key": "QUEENS-11",
+    "district_unassigned": false,
+    "absolute_change": 381,
+    "change_pct": 20.706521739130434
+  },
+  {
+    "complaints_2024": 2411,
+    "complaints_2025": 2203,
+    "district_key": "BRONX-05",
+    "district_unassigned": false,
+    "absolute_change": -208,
+    "change_pct": -8.627125673994193
+  },
+  {
+    "complaints_2024": 2059,
+    "complaints_2025": 2198,
+    "district_key": "BRONX-03",
+    "district_unassigned": false,
+    "absolute_change": 139,
+    "change_pct": 6.750849927149101
+  },
+  {
+    "complaints_2024": 2064,
+    "complaints_2025": 2196,
+    "district_key": "MANHATTAN-06",
+    "district_unassigned": false,
+    "absolute_change": 132,
+    "change_pct": 6.395348837209303
+  },
+  {
+    "complaints_2024": 2126,
+    "complaints_2025": 2088,
+    "district_key": "BRONX-06",
+    "district_unassigned": false,
+    "absolute_change": -38,
+    "change_pct": -1.7873941674506115
+  },
+  {
+    "complaints_2024": 2007,
+    "complaints_2025": 2084,
+    "district_key": "BROOKLYN-16",
+    "district_unassigned": false,
+    "absolute_change": 77,
+    "change_pct": 3.8365719980069755
+  },
+  {
+    "complaints_2024": 1677,
+    "complaints_2025": 2076,
+    "district_key": "BRONX-11",
+    "district_unassigned": false,
+    "absolute_change": 399,
+    "change_pct": 23.792486583184257
+  },
+  {
+    "complaints_2024": 1841,
+    "complaints_2025": 2071,
+    "district_key": "MANHATTAN-09",
+    "district_unassigned": false,
+    "absolute_change": 230,
+    "change_pct": 12.49321021184139
+  },
+  {
+    "complaints_2024": 2546,
+    "complaints_2025": 2038,
+    "district_key": "BRONX-08",
+    "district_unassigned": false,
+    "absolute_change": -508,
+    "change_pct": -19.9528672427337
+  },
+  {
+    "complaints_2024": 1646,
+    "complaints_2025": 1939,
+    "district_key": "QUEENS-06",
+    "district_unassigned": false,
+    "absolute_change": 293,
+    "change_pct": 17.800729040097206
+  },
+  {
+    "complaints_2024": 1795,
+    "complaints_2025": 1877,
+    "district_key": "QUEENS-04",
+    "district_unassigned": false,
+    "absolute_change": 82,
+    "change_pct": 4.56824512534819
+  },
+  {
+    "complaints_2024": 1654,
+    "complaints_2025": 1551,
+    "district_key": "BROOKLYN-13",
+    "district_unassigned": false,
+    "absolute_change": -103,
+    "change_pct": -6.2273276904474
+  },
+  {
+    "complaints_2024": 1277,
+    "complaints_2025": 1270,
+    "district_key": "BRONX-02",
+    "district_unassigned": false,
+    "absolute_change": -7,
+    "change_pct": -0.548159749412686
+  },
+  {
+    "complaints_2024": 956,
+    "complaints_2025": 1080,
+    "district_key": "MANHATTAN-01",
+    "district_unassigned": false,
+    "absolute_change": 124,
+    "change_pct": 12.97071129707113
+  },
+  {
+    "complaints_2024": 3199,
+    "complaints_2025": 2970,
+    "district_key": null,
+    "district_unassigned": true,
+    "absolute_change": -229,
+    "change_pct": -7.158487027195999
+  }
+]

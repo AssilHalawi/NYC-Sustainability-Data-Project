@@ -1,0 +1,921 @@
+{
+  "raw_hashes": {
+    "data/raw/waste_tonnage.csv": "ab356953f31b010b7b8eb2f930b201fa8f2f7804e04094422ed49ef500306c64",
+    "data/raw/recycling_bins.csv": "69c96766ccee3a8b7b2adfea06620bda2da30bad5fdfca218bfa829698576d90",
+    "data/raw/service_requests/2022-01.jsonl": "ef583c8acb55697aa5ffb63cb448387febedd8325529604ca3e7b9762ca36d30",
+    "data/raw/service_requests/2022-02.jsonl": "534a3250145d558c2d66ff4deb776bc010f7d46a4ee57a2f7d4b0c2a315db5a1",
+    "data/raw/service_requests/2022-03.jsonl": "c3378de3767d2d68f97d4d1eb5b2751174bec8e2ae65a4673f4d683469bc6758",
+    "data/raw/service_requests/2022-04.jsonl": "863ae1d3796e997d70f8bf124fe997b9a9c2831ced4e5f66f4507c8981b79b83",
+    "data/raw/service_requests/2022-05.jsonl": "eaa535ca8650e3327d2ab94ec12dd7dc0be52572c39dbee59d270bd5a3bad7bb",
+    "data/raw/service_requests/2022-06.jsonl": "133fcd7bff59437ff61cc89a328d59f9e6560ecaaccbcac4ae863041963bf0ae",
+    "data/raw/service_requests/2022-07.jsonl": "8443a5c8d6dc8db2b0c11768dbd87b1c7b1cb815eca2fa59e64092744a085da6",
+    "data/raw/service_requests/2022-08.jsonl": "87fddfceca1ea9562ed1bf2e2ed7b1264bcb57d63aa6e2c3dfdee93ac82b3e55",
+    "data/raw/service_requests/2022-09.jsonl": "7d270ca0104eec0312ef34ef115e72e2861574e4530c126b0b404f1e89ee8ab5",
+    "data/raw/service_requests/2022-10.jsonl": "53eb4655dd4bec23e0d7efd7eb09e29d6e7c934d6c20b5aef052128e8d6318ec",
+    "data/raw/service_requests/2022-11.jsonl": "1a0529d69eee41dba630877a1e4536f25f8e9ca2c5a03590528009d579cec190",
+    "data/raw/service_requests/2022-12.jsonl": "af49b1211caef6ec069269b2ec94356e8b74c1fa9ccf1c8175a0a8459f16c917",
+    "data/raw/service_requests/2023-01.jsonl": "697ab2dfbad126c4161998dbd5dcec73c633597ffd9c4debc0a2622fb06b4583",
+    "data/raw/service_requests/2023-02.jsonl": "2cd2e8699049c7152263e0136b2734917f8d7fddc8aa76904914e8cbf49348db",
+    "data/raw/service_requests/2023-03.jsonl": "1baf5378f5387e52ef57ff3ba205813d878d6ec5739b2b68a4e734200076caee",
+    "data/raw/service_requests/2023-04.jsonl": "e496b351fff8a267491fade0b3fef2a1a9d8269e9b35027a7db09b5260f5a959",
+    "data/raw/service_requests/2023-05.jsonl": "ba35443eefe18f172af6541f94fe6b3ad887807d8c352369e63791a55d54d3b1",
+    "data/raw/service_requests/2023-06.jsonl": "c7b8b0468ac536f15c3cc06a09ee4f71d11ce2db75c101c6c23b377e788b0567",
+    "data/raw/service_requests/2023-07.jsonl": "5f1d744af50ddc90dcbed62369b155cea12fcb98c75c9dfb3070607e88ff12e4",
+    "data/raw/service_requests/2023-08.jsonl": "665d299ee36605977ee804b6fe0e44d02e1aed2d8e1183e2e558c47f560f7600",
+    "data/raw/service_requests/2023-09.jsonl": "64973d0a72a8afda94bf589e9b51a473c897b6a3e530bd97af4d0a2be10f9c42",
+    "data/raw/service_requests/2023-10.jsonl": "d7fba0c121383d4e84e68a86738fba04eb1bbac5e7e753e6beaad7ae075da0f6",
+    "data/raw/service_requests/2023-11.jsonl": "d55acaa2bad06114f67137b00fff7521cc908fbcaae6b1a28b04cbdfada14719",
+    "data/raw/service_requests/2023-12.jsonl": "67ec8e98f57244acf1f5c4fe0f0e1b55590d2a2167197868d5df2da942ed6271",
+    "data/raw/service_requests/2024-01.jsonl": "33e9f7d3531fc08e61c751907e8cfbc6d73af48a4cb8248ac9180c2b0fcd3007",
+    "data/raw/service_requests/2024-02.jsonl": "2dd92061430d2d90d09dea4bea7ef4ba38ba3614855ebf0d2418d72a2a6850a1",
+    "data/raw/service_requests/2024-03.jsonl": "30df62e172ce04f4d999d73bcee910b89409f4c160e9c5a167cc0de6a30c2dd4",
+    "data/raw/service_requests/2024-04.jsonl": "aa7172f16fc655bd725392b5b0bf593ce54b33a285a2df6a07422e35d50f68db",
+    "data/raw/service_requests/2024-05.jsonl": "56af3b4b8b72575ea79f6978edb0433ca30cbbf4ce5d3a4eb31566342406754e",
+    "data/raw/service_requests/2024-06.jsonl": "6b277728844e77785dcd5c697c76be42d221be4774c11059172a912e927a7751",
+    "data/raw/service_requests/2024-07.jsonl": "33ec1e90b20110e411a147a9c62daf35085f7bea49b38b93131a498ec8db9e5b",
+    "data/raw/service_requests/2024-08.jsonl": "99264841f265915273aa3c1382d00e579882974762ea08413221cc1f736da1c1",
+    "data/raw/service_requests/2024-09.jsonl": "3ab610db6ad7393e8722c2b5b889327343d6952fd69399cbfd73578daf288818",
+    "data/raw/service_requests/2024-10.jsonl": "831bd4d886b2ad3c6f84a2091be885d2af1dc44c1e9529ff58d9bc04b41f25e8",
+    "data/raw/service_requests/2024-11.jsonl": "60b0725b7e4473b928acd311925c38f2b7372e71e7c9580e5c029c960539fb93",
+    "data/raw/service_requests/2024-12.jsonl": "7822b204972b0e05bc23ca82777ed0be80cba6937572e15a6732017c3645b382",
+    "data/raw/service_requests/2025-01.jsonl": "d71afaca9172ebca77cbe3a72aec9a887d64b324c81ec849bd62e04d393ebcd0",
+    "data/raw/service_requests/2025-02.jsonl": "d0911997c13a74529c91eddb96690587b08f9b3a6c47e57c3cacba39ef0e86ed",
+    "data/raw/service_requests/2025-03.jsonl": "96a712e970399a1a598fea14f730daa8bffd20558540d011d72262375bbafa14",
+    "data/raw/service_requests/2025-04.jsonl": "09f661bbd42970b4aeff00c6eefbf62f327fb2e0b19ece888ee1a36513f750c2",
+    "data/raw/service_requests/2025-05.jsonl": "eef38f5bc266346bbdf9792d7073bf4e2a063191e872f39cacd73cb9c4b90c61",
+    "data/raw/service_requests/2025-06.jsonl": "335e8bb5f0eb3e87577d6698fb1e3876ee7caadeb85a5d6ee253bea23e815999",
+    "data/raw/service_requests/2025-07.jsonl": "878b5b4713f7c38894ed582712b869f30e52423b8d3d5ee66b9d794af0338183",
+    "data/raw/service_requests/2025-08.jsonl": "1f8d395a376469b21b58ab334a2d2e95a9ce85027205c44ff90bb5b98e9de5f9",
+    "data/raw/service_requests/2025-09.jsonl": "4a7a4885d1ccf9ed2302c6a429e47574b4ba31ea7886b72cdf2a40d877a68ee0",
+    "data/raw/service_requests/2025-10.jsonl": "0bb160510cb8aa22b565bb70e2788c66e6f9442d81c5d75badf5016fd98c4609",
+    "data/raw/service_requests/2025-11.jsonl": "86436907b40df692b2c25c1dedd8b96beccd3b6fac1f65f4f3d60dcd55063efb",
+    "data/raw/service_requests/2025-12.jsonl": "ba005c08ba0068ae410c3aec7dc3b0aa705698274888698eef53274842682d78",
+    "data/raw/service_requests/2026-01.jsonl": "7f618a9027013c95366401559e0a2bf382fdd5fe9d03885a62f40fea8de73e56",
+    "data/raw/service_requests/2026-02.jsonl": "e7681bf9d92b5382c32b45ca06af6b3a6e85f697f09f7d01a2173db4d79e5cb1",
+    "data/raw/service_requests/2026-03.jsonl": "c20566d75b92bf76fa270db2c538ddd61d51bc4191c3d48033b0f6d46e115660",
+    "data/raw/service_requests/2026-04.jsonl": "95d3c2bddfcd3a24fb199638ed8eb1164f7553f4455510a2d90c4f138dcf1916",
+    "data/raw/service_requests/2026-05.jsonl": "0fad772ccb4cf0543c8a97cc9ab4064d9e34ea5f4c8d105e470d0c1ba5b4df7d",
+    "data/raw/service_requests/2026-06.jsonl": "64f07ff49f55d736e9a38ce87100f1cd0b8e22ed379b16e07a248f9df99dec01",
+    "data/raw/service_requests/2026-07.jsonl": "59928932e97db0447122f8bdf43961b0047fd699d4c12208ad96425258af98a2",
+    "data/raw/service_requests/2026-08.jsonl": "cc9c5bbed495aedd513632057ec8a19a5c39fadaa56e2b06cb0fd3e8f74791ed",
+    "data/raw/service_requests/2026-09.jsonl": "cb5ba22e701355dda1eb7d3a056b1666df72180de70031583a976721b4a626ce",
+    "data/raw/service_requests/2026-10.jsonl": "8d19070071ac1b0235589c0e044052081f7713859a15f2e0a08801f216c8b5e1"
+  },
+  "old_files": {
+    ".cache/build_cleaning.py": "1fcb18e0618e2c130609f3b5031a5a9bb779f66b54c62d89e347189f55a942b0",
+    ".cache/build_profiling.py": "367a87d34b6c9a65d1c8a6a0c71ef7a5eb214050cb6fd52352d2d3c5c4772b09",
+    ".cache/cleaning_final_qa.py": "e73c58aca91351edc1b0c758f6f0b5521b1b12c8a841111c86550c6beeaa3694",
+    ".cache/finish_profile.py": "9cb538c9f012832adfbdc7d2740ee004c9dd7ee10340ac020de7a63cd2d6cda9",
+    ".cache/first_cleaning_execution.ipynb": "e5536003520382c475eb8c7c853d066e6fc9c47207ca6a07f55704fa6ecf49f0",
+    ".cache/first_cleaning_functions.py": "032ef299cc3e3dc2af9319182efb5095368c82d742ab2468504f93278c05bcb3",
+    ".cache/inspect_cleaning_final.py": "92d5a524a69b85774ac93707f669b5ef06e40fa1a3773fea79c44a4dee7fd7d7",
+    ".cache/profile_documentation.py": "7950cbff52183c5fc092373331cdea79df108bf7781f80a01c3bec73632a4826",
+    ".cache/profile_final_cell.py": "061ef105381941799e7bc85ee54fb3177070446d78b13e91be308c69bb2cccdf",
+    ".cache/profile_followup.py": "77bf7d1b7561b09e12ce7c5aac97d8c7a611b1cabec820b23004c1e823dfff62",
+    ".cache/review_cleaning.py": "108838a23555dc03cdb97413508ac1c02a32b193a93d19515adc703a1e05ba3a",
+    ".cache/run_cleaning.py": "ac39958ba8f0358c404d5fe346d9f352bdf47e88bed911a4f5046f35d10fb87a",
+    ".cache/run_cleaning_qa.py": "b0db48facb0e09c1c7ead76b04bbf693a9d63995fa4ef1fae305bef93d705789",
+    ".cache/run_followup.py": "322a4c425de503759ac489ba64f625799138e47be762470fa4b6ebe0946bbc55",
+    ".cache/run_profile.py": "eb7ea7e924f02f37f11a283e7f987e32a1e13cb5f678d153f5eee7ac674804b2",
+    ".cache/simplify_project.py": "e96cd4d4ba438debaf97a22af63c5076644e5d3a5b80ffee556f9cdb4228cf67",
+    ".cache/verify_profile.py": "434251f06f3519e0274a7a4acfec523285bc85b179cccb7143bb63fca05bc0df",
+    ".gitignore": "1af4ee207e81d9c71d9e39f7d568a11f47f37130d25675b75a2788bf9847bd4d",
+    "acquisition/api_client.py": "e9a80bb9085fd3c5cda2353eac579d52c350cbbd53743c6e4fa1aba793cb46b3",
+    "acquisition/classification_rules.py": "2aac35a5047ad0202278b8fda124b03045ea69e8227bd041a919e327437f44eb",
+    "acquisition/extract_311.py": "f409d12858054ebe535f47a8bd63ce527fae18222271be262e40715db1ebefc0",
+    "acquisition/helpers.py": "f26a7397c4ceb64e91338ac89de0583aed1097a3155d86456009cbeb6b3c0bdf",
+    "acquisition/outputs/00_project_setup/api_snapshot_audit.csv": "534e56b29661ef823fbdd66d59880cf47657bbf54847a409b202ca3bd91b7ccf",
+    "acquisition/outputs/00_project_setup/deliverable_manifest.csv": "69951e055bb4ebeb9c848edc2da2eca9df510514eda413d77514fc651f66672d",
+    "acquisition/outputs/00_project_setup/environment.json": "ccd08000bd023151b5efa150feab48538985f106618ebe795c417d1776697a99",
+    "acquisition/outputs/00_project_setup/professor_requirements.txt": "303797dc6493f54adb600d80573488cc15d854f2a3fbbd690e2e050e77a33efa",
+    "acquisition/outputs/00_project_setup/verification.json": "e55797663f7d987fb5b340826aa596b7dee948733d104b650babc5622ac4f727",
+    "acquisition/outputs/00_project_setup/workspace_inventory.json": "e706e621a5f145140fa5445cbcd3e54e696d6dbf96dadbd97f6e6295cdeb214a",
+    "acquisition/outputs/01_source_metadata/311_metadata.json": "5a3780edf2a54674aa42de4ac4517caf0169bac46d1043584655ae216a5ce417",
+    "acquisition/outputs/01_source_metadata/311_metadata_receipt.json": "834ee67de86c3155e57340c28e11a8c174f10d459e3829ce232a4b16f60c5f93",
+    "acquisition/outputs/01_source_metadata/api_requests.jsonl": "21e3323d8eb3782e000c5f2a00a39e9865f7c128c1d88f026daa5898d42304e4",
+    "acquisition/outputs/01_source_metadata/bins_dictionary.csv": "139b2a2e7725e17f7917d28cdbebc78d30c0e4115602a17778a3f7744b6e51a8",
+    "acquisition/outputs/01_source_metadata/bins_metadata.json": "0edc74b51b22792f416c0c012ffdecb31cbf0c5e78d2669be61c336ba4dd4239",
+    "acquisition/outputs/01_source_metadata/bins_metadata_receipt.json": "135b2ec6bd7921967c6919a35c391b21594381e4560b738eeb0b9c486b0dfbcb",
+    "acquisition/outputs/01_source_metadata/data_dictionary.csv": "85239ef7af3c4dfe83fb8d40140c4abb49d16a0df500a16023f2e9b20dec0c85",
+    "acquisition/outputs/01_source_metadata/initial_total.json": "3ead4788ff974df3584d4b922524a6c91dbbc12362e29bbe5475d723f4a82760",
+    "acquisition/outputs/01_source_metadata/initial_total_receipt.json": "c6fc0f248b42a34cd91e3dc4b6d4e15a5e4926a1bd9fcafc3023641e28b3d478",
+    "acquisition/outputs/01_source_metadata/sample_earliest.json": "2ac4d14fc2a1d9c7344526ab997ed35a5c302f8fe145ad15208bb5a55186e705",
+    "acquisition/outputs/01_source_metadata/sample_earliest_receipt.json": "3b100593c3735516862e2e43dbe53307fedc205a9df269383e137ccd90fc5f2e",
+    "acquisition/outputs/01_source_metadata/sample_latest.json": "b909daf15055c8547a21c24c67062c68c48857ae0b84b868fc1c153d1a7b1b05",
+    "acquisition/outputs/01_source_metadata/sample_latest_receipt.json": "d7947ef46fad46b43ba4ac07a8189fac06770bc7f236e0d6f5b6a39290b44df3",
+    "acquisition/outputs/01_source_metadata/source_metadata_summary.json": "44dab9205498dc099442c89a27331582ec53a7b7952a9af0782265958e8afb0f",
+    "acquisition/outputs/01_source_metadata/tonnage_dictionary.csv": "c106870e3c4b6f40f419054c7a108577536045463782347aaead18576ad9f160",
+    "acquisition/outputs/01_source_metadata/tonnage_metadata.json": "d6781a4afe39058dbe840fafe7101350e78580dfce96737c610120c4f24d3356",
+    "acquisition/outputs/01_source_metadata/tonnage_metadata_receipt.json": "2de20bc5965976e52f7a0e9c975a1c5c53c4404c42a868dadc78f1f18a9dc0d2",
+    "acquisition/outputs/02_complaint_categories/agency_category_inventory.csv": "03beef9e15863e5cf260356eb3d56a79414fbbe95c331f073c420a2b04e5463a",
+    "acquisition/outputs/02_complaint_categories/agency_category_inventory.json": "2f9ad1682e8386eff44cce868b2b4a1c79295b5f3d5191d815ac533a91129572",
+    "acquisition/outputs/02_complaint_categories/agency_category_inventory_page_000000.json": "2f9ad1682e8386eff44cce868b2b4a1c79295b5f3d5191d815ac533a91129572",
+    "acquisition/outputs/02_complaint_categories/agency_category_inventory_page_000000_receipt.json": "f00ee999de27a0db081fee154c25270c859e6663b8a91239a6a1aef1c995c11e",
+    "acquisition/outputs/02_complaint_categories/agency_inventory.csv": "72c470a112632f7a5ca10439b852bd0eb4a38607216bc3c0d5e29db8b3889a47",
+    "acquisition/outputs/02_complaint_categories/agency_inventory.json": "900f44b9aecae01d5e3b7fe6af9f315e3ecdd8830d16ae407be6789155a0dcc0",
+    "acquisition/outputs/02_complaint_categories/agency_inventory_page_000000.json": "900f44b9aecae01d5e3b7fe6af9f315e3ecdd8830d16ae407be6789155a0dcc0",
+    "acquisition/outputs/02_complaint_categories/agency_inventory_page_000000_receipt.json": "51a6fdf40b593232b6a0205b87b94ee7003f0ecc43e1a3d11345880a465cecbb",
+    "acquisition/outputs/02_complaint_categories/api_requests.jsonl": "968e5159d6978e03da1a7a37aed553caaabe88ba43bf5a1251f5760dd1148809",
+    "acquisition/outputs/02_complaint_categories/category_inventory.csv": "b1c2d4a20e98ef4fbccb5e6a2fd02097418e4e9d569f93be35cb368443057dd7",
+    "acquisition/outputs/02_complaint_categories/category_inventory.json": "162d64411c682b75620f34ab6795667a6689536bb9192e8da9954639adc4708d",
+    "acquisition/outputs/02_complaint_categories/category_inventory_page_000000.json": "162d64411c682b75620f34ab6795667a6689536bb9192e8da9954639adc4708d",
+    "acquisition/outputs/02_complaint_categories/category_inventory_page_000000_receipt.json": "f9b8841ea658f2b18a6c9a7706b4a0e9965f0efadfd72ebc919aae0dc9c4129c",
+    "acquisition/outputs/02_complaint_categories/completeness_check.json": "aa67691ab21da6eebd2f55dd171ae835a5dd145da71efbfc666e3a1c55203670",
+    "acquisition/outputs/02_complaint_categories/top_categories.png": "3f77fd7d2b94a909872bff9e8acae95832bcdc603552be39e41459fb661a2a51",
+    "acquisition/outputs/02_complaint_categories/total_after.json": "cf745f84eb98706e51548eb46cdab2f0a3650e63ff707b4ca6230b37902e7d98",
+    "acquisition/outputs/02_complaint_categories/total_after_receipt.json": "7e15ecca18ac194b30437b403e9d7a74d65ad29042da09568945873c94d2f03e",
+    "acquisition/outputs/02_complaint_categories/total_before.json": "cf745f84eb98706e51548eb46cdab2f0a3650e63ff707b4ca6230b37902e7d98",
+    "acquisition/outputs/02_complaint_categories/total_before_receipt.json": "8447cb641a7dac8c01755579f4ba68cf017e278cb3fcddef60d10f78e69bc95f",
+    "acquisition/outputs/03_complaint_descriptors/additional_details_completeness.json": "50b002dd063687142f872e1df64b8503c9705f82b9b93d6283c885606b7a80e6",
+    "acquisition/outputs/03_complaint_descriptors/additional_details_review_scope.json": "59249a83e51889e0fb4979e11df31c05df815757d222768ca03a691ffdc5f81f",
+    "acquisition/outputs/03_complaint_descriptors/additional_details_revised_total_control.json": "d6a8b901331de130ac1407222313f69cb8548e9ab28eddde19af2cd41d1e01e4",
+    "acquisition/outputs/03_complaint_descriptors/additional_details_revised_total_control_receipt.json": "cd3d7f3baf2f2465ba2c8957d04e4c21dcc78be14c8bbf9bddb4e6ccd023ba50",
+    "acquisition/outputs/03_complaint_descriptors/all_agency_category_descriptors.csv": "fc5b6485da0558a738cb4ee855887bcec840b26a4e698bc706be2c19c58c5bfb",
+    "acquisition/outputs/03_complaint_descriptors/all_agency_category_descriptors.json": "3048c1d498dd0111cc65ac4a4592c61d5c26b4b5ca5f234afc243a805224a23b",
+    "acquisition/outputs/03_complaint_descriptors/all_agency_category_descriptors_page_000000.json": "3048c1d498dd0111cc65ac4a4592c61d5c26b4b5ca5f234afc243a805224a23b",
+    "acquisition/outputs/03_complaint_descriptors/all_agency_category_descriptors_page_000000_receipt.json": "5d489f7bcfc8c525303475ff8df416a7af7387cc2008a6034f64cdd290512a90",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_00.json": "aad2285987f79a8dfc2eadc8a01b19bed979ef304e90f3ca88ad6761dbf43412",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_00_receipt.json": "ac11618f45cc27fe8ca071a93f02b3f146b46994533a622ebd2883277d0f75f6",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_01.json": "b091ebb42d0867071e8ca4bfc31d81275ac8098299c4a3faa233db60a83afa89",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_01_receipt.json": "1e684f8321fc0b09efc9f34cf315fec866243119a0182008d588b6335e732962",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_02.json": "e7bffd099e5ea5265c57c2b78966931f1aa713aa9f5de2a4efad61fc0b68b539",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_02_receipt.json": "70aacf5bc9a6b21b064d2de406c946e4ea372e8aa67973afe5eb6f6afde2e97e",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_03.json": "0992df11ff9dd53267d67ddcd4f7454fd6008120d0399b116cd73c2ad1ecad18",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_03_receipt.json": "eb1102ede164d8c27cdc715a9f7794b14167e02938a9e1cc37848ff337ed5cab",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_04.json": "294adac20b9f0218ae536289ff243dce549bc010b5c9d459830be5ce9d3ed680",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_04_receipt.json": "2288f636154917c23def79e6271178be7feae8f91ed46693fc1d76317464e364",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_05.json": "ad4dc2d1caf3c0d2adba23f75335d61e1e6593b8ed2f86826280b7cfff9cf03b",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_05_receipt.json": "9ec2c68240045062927626bc4ed8210f7b1ab6e03ae9ef7fa038e18872497881",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_06.json": "08f75cd6c59e314cd7e72226d05d49dc261f75da61b21d7c8fc881bd4096dc51",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_06_receipt.json": "f27f0a6fcd83118ea8fc1b97049aa0960c4f21c9931ce5186c53a0d361a84126",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_07.json": "ca337101eae39addc4e3b646c20b4cc389071d8435941533e8d92a6bf670c175",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_07_receipt.json": "b71ac3bef4224a52117b55b56435996a12f95e786788c5df299b4db379708344",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_08.json": "d8e0c884e30251b1596e616f0c44bab3fcd919ca20864a94f1233762a3d34631",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_08_receipt.json": "b4c9c4f88871d9dc5b970fdd59f7e8f9f7a2b48e5be988e4b26ed9854e6cad65",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_09.json": "03e8543a345a02d2785f683816337c04e07fa28e13c4638d8b3df0eda863e529",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_09_receipt.json": "fb7401d7021afd9d001658a3d8199ae837f8d13573607cd04b790a66afa6ed65",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_10.json": "12b71825e8845107c4f8f8558831a6647dd01d888a2b00d86464e87a16176208",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_10_receipt.json": "9c3513c6443727d8d7cafd47a8d15543d1299059565a2dd3cf6206bd59d173ee",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_11.json": "456fa3031462645b02e9f202b1248b30e24523f293b528ef9130193482cbad3e",
+    "acquisition/outputs/03_complaint_descriptors/ambiguous_sample_11_receipt.json": "2a063783d9164d097fa14da3e5d8bc5d7dff092d382ee64e794cf98e4ffccfcf",
+    "acquisition/outputs/03_complaint_descriptors/api_requests.jsonl": "d0def545c1bdb1a4045c617e2b9b5a434a56eee9bddaf77983cb13d7d7667e98",
+    "acquisition/outputs/03_complaint_descriptors/descriptor_completeness.json": "c353db0e5d0ac4e87b908889d9050b3c2d93051ac6d66d165a1bed70c282a047",
+    "acquisition/outputs/03_complaint_descriptors/descriptor_discovery_review.csv": "c3faeaca3e12c580259b0d27b35183a1c067f7e3aa37dc213f99010a811c89bf",
+    "acquisition/outputs/03_complaint_descriptors/descriptor_total_control.json": "3ead4788ff974df3584d4b922524a6c91dbbc12362e29bbe5475d723f4a82760",
+    "acquisition/outputs/03_complaint_descriptors/descriptor_total_control_receipt.json": "f6c28b6ee636db435c3f8a1807af50903495cf52376935f61264e5c4cae4e85e",
+    "acquisition/outputs/03_complaint_descriptors/selected_additional_details.csv": "2b06db8883f41e807befda6af4488194e09c2e66f9cbcb2dbdbd17a5ed44d636",
+    "acquisition/outputs/03_complaint_descriptors/selected_additional_details_page_000000.json": "57538f431521467edda04d8a2b756422340b5c17763af2c80adc7cc567314002",
+    "acquisition/outputs/03_complaint_descriptors/selected_additional_details_page_000000_receipt.json": "3d978a3ed1a5bafb756adc4e07a02375293ddb2e66740cfd8f55ae41febf0a53",
+    "acquisition/outputs/03_complaint_descriptors/selected_additional_details_revised.json": "89204489aaea3813c0e1695c928cc3453bcd3c6fcebddfd84919f52fcfe071cb",
+    "acquisition/outputs/03_complaint_descriptors/selected_additional_details_revised_page_000000.json": "093b4919941876b42c90b3ecd509d136a9a2e20cc15a3503e0b63da77138531e",
+    "acquisition/outputs/03_complaint_descriptors/selected_additional_details_revised_page_000000_receipt.json": "ca9fa75ed0fafb33efc4347d5a38c35313062dde489f0c2bbafa28af04dd166b",
+    "acquisition/outputs/03_complaint_descriptors/selected_additional_details_revised_page_010000.json": "6f6ab1723e0ba8ebad7da67d4cd8e0f993bf2b4e184f2489557ee4b2f6b1b987",
+    "acquisition/outputs/03_complaint_descriptors/selected_additional_details_revised_page_010000_receipt.json": "ca436c7a01fa8a63d277f511df705623d01d549f7e11188e894c9362aed5b6a6",
+    "acquisition/outputs/04_temporal_coverage/analysis_endpoint.json": "0e2d5c3a65c52ebe93721ec6d07987623dc6696c772e517a8ad8377f16363d5f",
+    "acquisition/outputs/04_temporal_coverage/api_requests.jsonl": "7df54510d5413e3e5cf8e049c8cf62a426b95ae199c611f3dd432d2581f0a74a",
+    "acquisition/outputs/04_temporal_coverage/candidate_periods.csv": "22229a9a012b510fb4033816f53c8f8d54338afa0c58d9c4cfcb73b98431e24b",
+    "acquisition/outputs/04_temporal_coverage/date_coverage.json": "062e51c1f20c00fbf0bbdc4635069b3827ef3211c7fce5950a8b936b00b59f23",
+    "acquisition/outputs/04_temporal_coverage/date_coverage_receipt.json": "2b5536642e8194fe72311134e2323f1bdb17f360bd271d4a0fd51246b5c48e1b",
+    "acquisition/outputs/04_temporal_coverage/monthly_completeness.json": "a2c9f5a6bea1b474d63b753eb7966b73cc6ed861449d036b0762cc1cd7ad43ab",
+    "acquisition/outputs/04_temporal_coverage/monthly_counts.csv": "3a462ef1b5adbb09b3d80cb6724a43868385dd785ddb269d64493a35ced205c5",
+    "acquisition/outputs/04_temporal_coverage/monthly_counts.json": "d40ac7b6a6e5900e7d0099b6251ce63fd4883295b2d24690e9152ec99c402be5",
+    "acquisition/outputs/04_temporal_coverage/monthly_counts_page_000000.json": "d40ac7b6a6e5900e7d0099b6251ce63fd4883295b2d24690e9152ec99c402be5",
+    "acquisition/outputs/04_temporal_coverage/monthly_counts_page_000000_receipt.json": "9c460d4b7fa5bfec26a9d81651329d6e1d446c3651c201353831a7e1693cecb3",
+    "acquisition/outputs/04_temporal_coverage/tonnage_calendar_gaps.json": "31677f13d67729b879fdf9785f9d68438c7a644bbd29f0c2b17f5631c6f17c40",
+    "acquisition/outputs/04_temporal_coverage/tonnage_coverage.json": "30b33ad0c78f87c6d9c7b7d7e8ebad2a9ded8ea3b4cdb23495bfa83350e8533e",
+    "acquisition/outputs/04_temporal_coverage/tonnage_month_coverage.csv": "e2b5f267b0ca567e27ec9fc37ddc9a47528413f5fb39a8e1217c9772fdb78685",
+    "acquisition/outputs/04_temporal_coverage/tonnage_months_with_non59_rows.csv": "64586375b117abc3d06d05acee7cb4be94e6ef3c61fc11e99b74fc3b21299e1d",
+    "acquisition/outputs/04_temporal_coverage/yearly_counts.csv": "f0602cbc312e8939cd72179009c29b91988c488a33365066b1a661b041cc1650",
+    "acquisition/outputs/05_geographical_compatibility/311_district_match_pilot.csv": "ff431349f025d321b93f5327f07daa9f3046ae95dae01ec8705509e346056dc8",
+    "acquisition/outputs/05_geographical_compatibility/api_requests.jsonl": "c21a4f5e4f95ab41ec88b7bb358c841bfa16ea5f22aac12bae03b1e3b8a0c450",
+    "acquisition/outputs/05_geographical_compatibility/bin_district_match_pilot.csv": "21568b1ee699526c7e93f7eca4b5915ddaea0093c60db058f5f7590cca87fca5",
+    "acquisition/outputs/05_geographical_compatibility/borough_board_inventory.csv": "46ba272b4377e28a5311381128d241141578e43f7f6cc29d4f3af086d7174b82",
+    "acquisition/outputs/05_geographical_compatibility/borough_board_inventory.json": "8e5c79c090310e748d0e45404748ec4813f350283dd3b87eb89f0f6bc5a37bcc",
+    "acquisition/outputs/05_geographical_compatibility/borough_board_inventory_page_000000.json": "8e5c79c090310e748d0e45404748ec4813f350283dd3b87eb89f0f6bc5a37bcc",
+    "acquisition/outputs/05_geographical_compatibility/borough_board_inventory_page_000000_receipt.json": "f0c4d3a0cc54158dcc11270644f61c0473de4af94ce7dd83720e8cb6c20a61b3",
+    "acquisition/outputs/05_geographical_compatibility/borough_inventory.csv": "f855821609165c00acf9a8a36e4c4cbe231fed119c773709b74597f324eab72c",
+    "acquisition/outputs/05_geographical_compatibility/borough_inventory.json": "0faf6b122baa2a3ca9147c7849c8b5bb3669114fe7c639d66b1e4164b1624540",
+    "acquisition/outputs/05_geographical_compatibility/borough_inventory_page_000000.json": "0faf6b122baa2a3ca9147c7849c8b5bb3669114fe7c639d66b1e4164b1624540",
+    "acquisition/outputs/05_geographical_compatibility/borough_inventory_page_000000_receipt.json": "8aa3a034804405fc357248a03650f78945491e6c2a7c36107b9a756fbbd64295",
+    "acquisition/outputs/05_geographical_compatibility/boundary_code_sample.json": "73d176d5d8ac1a116693e042f5e58304f15498c69a931ea99f5f1e103d739df4",
+    "acquisition/outputs/05_geographical_compatibility/boundary_code_sample_receipt.json": "3fc0817b01cbd1e56ea76acff69e9d7519437515b91705a5741accdf97c6dfec",
+    "acquisition/outputs/05_geographical_compatibility/boundary_code_validation.json": "9b797237a30e9ed03c15cdf46f28a9b2f6d98a261d4b3cf1233652b88bdb0d0e",
+    "acquisition/outputs/05_geographical_compatibility/boundary_count.json": "95c2e40556d363f80f925917836b99976754e29a488cbac822657c6af179e37f",
+    "acquisition/outputs/05_geographical_compatibility/boundary_count_receipt.json": "aadb1198713503fe2b19ec052332cbd06d2efbac010c986744c045f535f29ca0",
+    "acquisition/outputs/05_geographical_compatibility/dsny_geography_reference.html": "246dd518f881e1189a9a2028c88d67fcd1b3b30f3d9c01fa38974c64f2ec0862",
+    "acquisition/outputs/05_geographical_compatibility/dsny_geography_reference_receipt.json": "dde47f5e270e36887e5522f37eb759f97b181d009bc89f80b5f320f09be0936f",
+    "acquisition/outputs/05_geographical_compatibility/geographical_match_summary.json": "512700b06e00d7cd80f496f22743f3309865f7598d47e6efb2c6a10e92497071",
+    "acquisition/outputs/05_geographical_compatibility/initial_prefix_attempt_bin_district_match_pilot.csv": "a59251771c827940722944a734fe5c1f9ea936828da3c05fede5a58acc3dd433",
+    "acquisition/outputs/05_geographical_compatibility/initial_prefix_attempt_geographical_match_summary.json": "824ed50b4fcbf595f2d7df01c50718b62998ecd4023f0a79c106c61e4c53d67c",
+    "acquisition/outputs/05_geographical_compatibility/suggested_boundary_metadata.json": "713426c00b7dcf3965b8fce9479e86960ccd0c66b24a1395bfcc4f322adc702a",
+    "acquisition/outputs/05_geographical_compatibility/suggested_boundary_metadata_receipt.json": "2fe918a47a5b219141811c2d995fcaf4db0c59185fe2ae138b999a4f86541ffa",
+    "acquisition/outputs/05_geographical_compatibility/tonnage_district_inventory.csv": "e8eb61fac59fd1ee807183267e865fd13ae89635515e20f0f90027ca557fae0a",
+    "acquisition/outputs/06_data_quality_and_update_behavior/311_changes_reference.html": "e7f53854f9029ba18e116ad72aeabeaca7d364ed98d07ce8b5e3d7b56af62ace",
+    "acquisition/outputs/06_data_quality_and_update_behavior/311_changes_reference_receipt.json": "7acaa2e2bd2b0b715f2ad14f090483daf8be15cc6b5c4d4d6d6547592713af14",
+    "acquisition/outputs/06_data_quality_and_update_behavior/alternate_total_state_check.json": "e3d4f41af30c3e64da20efdc4c0ba85b1dc2a591f20c4e4d54925701f9eb63cf",
+    "acquisition/outputs/06_data_quality_and_update_behavior/alternate_total_state_check_receipt.json": "0a0c1e70d665eae278137dee3b28a5e6dfb7c84099564331c330fb07cd15566e",
+    "acquisition/outputs/06_data_quality_and_update_behavior/api_requests.jsonl": "721048c6060cfd67a9738f354de4f9ca0a6f641a7c59587c8fe518e497ad1e3e",
+    "acquisition/outputs/06_data_quality_and_update_behavior/closure_before_creation.json": "35f8330393270e61a3d04453ca9b1d816c5a585054892be933768a3ffe8afb16",
+    "acquisition/outputs/06_data_quality_and_update_behavior/closure_before_creation_receipt.json": "1b61c95632ad8ad5f1c0f52dc48542e2d4939d4e7697b43ff2742e84b531ad0b",
+    "acquisition/outputs/06_data_quality_and_update_behavior/coordinate_range_violations.json": "b6574f3cba68e4e80969d4d6a8d9415c99b87eb4fb7bb65ab003cb5817c4db4a",
+    "acquisition/outputs/06_data_quality_and_update_behavior/coordinate_range_violations_receipt.json": "7f0a3af80df4c199f2a5ee2be1565a3ce56be1ccd909286266ed6c9e07e00bc8",
+    "acquisition/outputs/06_data_quality_and_update_behavior/creation_after_investigation_date.json": "b6574f3cba68e4e80969d4d6a8d9415c99b87eb4fb7bb65ab003cb5817c4db4a",
+    "acquisition/outputs/06_data_quality_and_update_behavior/creation_after_investigation_date_receipt.json": "7550e472462e4c44078f7ba9e2aee69ff8d025d6e85f88a5973e4fac4dd16fbf",
+    "acquisition/outputs/06_data_quality_and_update_behavior/full_source_nonnull_counts.json": "3ab4fb6cc138aa3a03c4d060a3cecf5b3931f532fc4a0c7015aae897457e2d2e",
+    "acquisition/outputs/06_data_quality_and_update_behavior/full_source_nonnull_counts_receipt.json": "f3cc3d20ea3b2d86d576dc19093a34c88a6d0c955d500583057b368af2076b6e",
+    "acquisition/outputs/06_data_quality_and_update_behavior/identifier_uniqueness.json": "a27184224dcf67e42547f2db713801d96c8fd9c73c878877a2053cdf06c44a11",
+    "acquisition/outputs/06_data_quality_and_update_behavior/identifier_uniqueness_receipt.json": "27e0f7c4a4c21074c452881d3d9ff719a704c9860a3206e9ee2bb52d29b26217",
+    "acquisition/outputs/06_data_quality_and_update_behavior/keyset_first_page.json": "12c3123645a28bcdeedbbc9b7f59a3a5f804d30307072b8e3e21d3191791497b",
+    "acquisition/outputs/06_data_quality_and_update_behavior/keyset_first_page_receipt.json": "1198992ef4aa78d938deb346ee3f07c5da0ad285a0662a1c988f1c1ab1b4d0b1",
+    "acquisition/outputs/06_data_quality_and_update_behavior/keyset_second_page.json": "07a4bd77079a214d5e32c9678c5eff915cb27c61cafd0eb14bcde487a34117d7",
+    "acquisition/outputs/06_data_quality_and_update_behavior/keyset_second_page_receipt.json": "410535bac7b9a4871e8f9b6a91f38c4ad6935bf7059fcaac858fbf39d8195055",
+    "acquisition/outputs/06_data_quality_and_update_behavior/limit_reference.html": "1843d79173f144fc8a6e19753359970111d242b70cc0d2e949d52b497113b096",
+    "acquisition/outputs/06_data_quality_and_update_behavior/limit_reference_receipt.json": "212b44549f7f6add15b9f2f916f57d0e354159625a4b82b0cd896b56a8c38782",
+    "acquisition/outputs/06_data_quality_and_update_behavior/metadata_after.json": "5a3780edf2a54674aa42de4ac4517caf0169bac46d1043584655ae216a5ce417",
+    "acquisition/outputs/06_data_quality_and_update_behavior/metadata_after_receipt.json": "29ff94c290a48347918b588b5b1f7e841df34303af9b7d732d2c5b12fae50a76",
+    "acquisition/outputs/06_data_quality_and_update_behavior/metadata_update_comparison.json": "03ceef1a484ea502f7e4b68455292a7408dda0ff924023c1a3936e1daf9b079f",
+    "acquisition/outputs/06_data_quality_and_update_behavior/missingness.csv": "568ef3a36c5655e572e703c74ca820267fce9ab75fd55ffab331ee660535821a",
+    "acquisition/outputs/06_data_quality_and_update_behavior/older_requests_with_recent_system_updates.json": "d1cb350c21b4c4d2e79c0c64d53d784831438cc12c864551d673bf8ff63e3683",
+    "acquisition/outputs/06_data_quality_and_update_behavior/older_requests_with_recent_system_updates_receipt.json": "0c266e874feb868ff8f33e08d07b4b6172bdd8f35fe8d870654d4a53629211ab",
+    "acquisition/outputs/06_data_quality_and_update_behavior/paging_reference.html": "ec8d9b7697f6a8b8a91b67a463c1435c5510bf9322d7a8fdc1cda337380902dc",
+    "acquisition/outputs/06_data_quality_and_update_behavior/paging_reference_receipt.json": "a100703e4abc325cccd7631ac66990cf24d75eea161205f38caff1fdec2099c6",
+    "acquisition/outputs/06_data_quality_and_update_behavior/quality_checks.json": "491e8256b952bd0feb4887e236b9ba548a49144c857e8a3b85a4b967db13537c",
+    "acquisition/outputs/06_data_quality_and_update_behavior/quality_sample_500.json": "18c95ee41e301eee96485c9c0e6f73a1929532fa8b44c77eefc65c1d55d363aa",
+    "acquisition/outputs/06_data_quality_and_update_behavior/quality_sample_500_receipt.json": "f46093ef907481a718b9ee42863c82c7d31448d47a7d38bc7b9de10e5d85e42c",
+    "acquisition/outputs/06_data_quality_and_update_behavior/status_inventory.csv": "383db47e0353cc0aaa0bb75aad95532821f30a8313065a80905bed27239f2158",
+    "acquisition/outputs/06_data_quality_and_update_behavior/status_inventory.json": "e82dbb4f0b4353390bd1377cbe5578785dd52c5f6d6b0833889aaa95d8e0a7c1",
+    "acquisition/outputs/06_data_quality_and_update_behavior/status_inventory_page_000000.json": "e82dbb4f0b4353390bd1377cbe5578785dd52c5f6d6b0833889aaa95d8e0a7c1",
+    "acquisition/outputs/06_data_quality_and_update_behavior/status_inventory_page_000000_receipt.json": "22a1a85c0f15248e6a9ef8ede9fe653c0bde927fdece6598366851ef1a456d09",
+    "acquisition/outputs/06_data_quality_and_update_behavior/system_fields_reference.html": "be350f838209fc41aa72aa74e35d44918b479ccab7afa2b4c473b88bfe3dac9f",
+    "acquisition/outputs/06_data_quality_and_update_behavior/system_fields_reference_receipt.json": "8ff374364bfe631c2683960e58e32589aa66d1f5216c317d98499bcaaf6944a9",
+    "acquisition/outputs/06_data_quality_and_update_behavior/system_timestamp_filter_test.json": "8615677ec0f50bce9b34009069c3a0b005638858733e9560cebb2baa1fb63e94",
+    "acquisition/outputs/06_data_quality_and_update_behavior/system_timestamp_filter_test_receipt.json": "1d87be34ab3bf8229a88cc5127dbd2a41365d6dd21970e67fbc0e88b32cd0c9e",
+    "acquisition/outputs/06_data_quality_and_update_behavior/system_timestamp_sample.json": "3d6dcf819ff24ff4619b1bb8eedd962ba4e5d91509fd865c3a04556b13077692",
+    "acquisition/outputs/06_data_quality_and_update_behavior/system_timestamp_sample_receipt.json": "948dbaab5a2f383e7dea36f68e5718c5373dd3f6332d29c77251c98bb0767434",
+    "acquisition/outputs/06_data_quality_and_update_behavior/tokens_reference.html": "031a9a6495c5f7de16f5b0d53a48ca2f6870ffe052f5e69fc4a7984a23a5bc50",
+    "acquisition/outputs/06_data_quality_and_update_behavior/tokens_reference_receipt.json": "caafe2401239fb545a574782795aea9ab7c2d9ea77757c29495165cefa714b23",
+    "acquisition/outputs/06_data_quality_and_update_behavior/update_capability_tests.json": "145356971a1f64d103384445e92a8be95b69970596e8394b44382f3c8e649f71",
+    "acquisition/outputs/07_extraction_strategy/agency_category_classification.csv": "4003de208a01fdc8da6a8276f253872c27ca6208bd0fe1c24d60098aad2c9ecb",
+    "acquisition/outputs/07_extraction_strategy/all_dsny_monthly.csv": "7b8336f13baaa4f09a70c27fcd9ab15a0339c179df409c608158b4bf7d79bee6",
+    "acquisition/outputs/07_extraction_strategy/all_dsny_monthly.json": "704e4f785eb8c9180fa75fcadb8611724eed38b08f15f3b60b5cf09722e90366",
+    "acquisition/outputs/07_extraction_strategy/all_dsny_monthly_page_000000.json": "704e4f785eb8c9180fa75fcadb8611724eed38b08f15f3b60b5cf09722e90366",
+    "acquisition/outputs/07_extraction_strategy/all_dsny_monthly_page_000000_receipt.json": "92cccaa2c4e30b727c811af994a2e2ecb4a5934a946b732d330e6a74f62a6806",
+    "acquisition/outputs/07_extraction_strategy/all_dsny_period_count.json": "184c854b5b23cd043a3a968952fd1148f58177c779fa513b2b6f4a2d1d6b741a",
+    "acquisition/outputs/07_extraction_strategy/all_dsny_period_count_receipt.json": "9921d95d20fbd6e523a3b3de3361ce80a03f17f8345c3ebf18ab6ab8793d4aa8",
+    "acquisition/outputs/07_extraction_strategy/all_dsny_size_sample.json": "86b4382254806ac222edf52744cd893227c8daa0d1f36c908da61afcbe5542c5",
+    "acquisition/outputs/07_extraction_strategy/all_dsny_size_sample_receipt.json": "3938f5b3527758977064f3e38d2a6d312ab07db75db66597972cbd9c0232802a",
+    "acquisition/outputs/07_extraction_strategy/all_scenario_monthly_counts.csv": "8ecf03df6ab9a1ba827c6c87666e8a5cec7977cca1e23b1958b2d64e0c1a7c6a",
+    "acquisition/outputs/07_extraction_strategy/api_requests.jsonl": "85bb68cf20f8a171237a93ef318e4070ea453b116985f7aa1a7c756b655d21db",
+    "acquisition/outputs/07_extraction_strategy/classification_summary.csv": "8839edeb956118247749fddbef2a643052c64f8e25daefb560e8938587010fe5",
+    "acquisition/outputs/07_extraction_strategy/conservative_review_monthly.csv": "3de76c3748c099b1e42c7bea4fa3576fd7f9496146a3a8b922fc18a35365688c",
+    "acquisition/outputs/07_extraction_strategy/conservative_review_monthly.json": "a27619163ce0f686925e7cd0adabf09797c5189318cf20c3b0cce0abcc17759a",
+    "acquisition/outputs/07_extraction_strategy/conservative_review_monthly_page_000000.json": "a27619163ce0f686925e7cd0adabf09797c5189318cf20c3b0cce0abcc17759a",
+    "acquisition/outputs/07_extraction_strategy/conservative_review_monthly_page_000000_receipt.json": "bed4bfe3204cc7d1bf59b9e2f74773a92fcdd2d3721e01babbdb334bb03de40a",
+    "acquisition/outputs/07_extraction_strategy/conservative_review_period_count.json": "cff45f6571acd3135643af474343a64b0438de41f30767928e6a68e3cd9cc6c3",
+    "acquisition/outputs/07_extraction_strategy/conservative_review_period_count_receipt.json": "bea35572b09c0b7292a76d3b31187f8ceafb2f8d0fedeba49d3f349cefd236be",
+    "acquisition/outputs/07_extraction_strategy/conservative_review_size_sample.json": "86b4382254806ac222edf52744cd893227c8daa0d1f36c908da61afcbe5542c5",
+    "acquisition/outputs/07_extraction_strategy/conservative_review_size_sample_receipt.json": "2fe2433624a06c2923a7f11cc8c5fdb59da662e09d2ff2d9891dfff3663e68eb",
+    "acquisition/outputs/07_extraction_strategy/descriptor_classification.csv": "3a5d63300c4cec30c819403fc48748e24d37d5eb6fb7d81e70db6e61bf243d28",
+    "acquisition/outputs/07_extraction_strategy/direct_cross_agency_monthly.csv": "1051b71db54ebec4a4f8737f821576e3c09df563488101e494a0bf46c8997343",
+    "acquisition/outputs/07_extraction_strategy/direct_cross_agency_monthly.json": "839a3b4c10a2b7fcebab01c66d5ca85af5760048362db56bbaadc68fc5a8b34e",
+    "acquisition/outputs/07_extraction_strategy/direct_cross_agency_monthly_page_000000.json": "839a3b4c10a2b7fcebab01c66d5ca85af5760048362db56bbaadc68fc5a8b34e",
+    "acquisition/outputs/07_extraction_strategy/direct_cross_agency_monthly_page_000000_receipt.json": "3569e4180af944664c59d2e5d3ee16d53dded8693bee6c8f6c926d67af1fd486",
+    "acquisition/outputs/07_extraction_strategy/direct_cross_agency_period_count.json": "206ff07fcab44003b7622fad257b682996ba4df0f1b258020c598bc6b3371c77",
+    "acquisition/outputs/07_extraction_strategy/direct_cross_agency_period_count_receipt.json": "9c2db029523cdc7110e7f525d344e6a67306cf878f0c30e9b73d4cfd5500e2c4",
+    "acquisition/outputs/07_extraction_strategy/direct_cross_agency_size_sample.json": "bdbda29f73de9a170d141332a7d6bbe8993c6c33fadd933a5ef0b8a52d3a5114",
+    "acquisition/outputs/07_extraction_strategy/direct_cross_agency_size_sample_receipt.json": "9dd8d11d1fde9cbdae950cba4d18b4ff0aedb41a315d72fe9a790051a80012fe",
+    "acquisition/outputs/07_extraction_strategy/direct_plus_indirect_monthly.csv": "36b2927bda2ebf88602a64b6ef616d2af5fa4f0b6fd1eb5b0da28a936349fa68",
+    "acquisition/outputs/07_extraction_strategy/direct_plus_indirect_monthly.json": "f0e43879ed86c75fbdbf6201344c3c178d9549ca415a412d16b59c97ea961f90",
+    "acquisition/outputs/07_extraction_strategy/direct_plus_indirect_monthly_page_000000.json": "f0e43879ed86c75fbdbf6201344c3c178d9549ca415a412d16b59c97ea961f90",
+    "acquisition/outputs/07_extraction_strategy/direct_plus_indirect_monthly_page_000000_receipt.json": "24361beff5aa0374e730162ba12129ec07fa85576ffb86f9530673d7680a0f01",
+    "acquisition/outputs/07_extraction_strategy/direct_plus_indirect_period_count.json": "e1bed683d077cc7c68b932c610e183456856a2e361c0b18dddb00281fd114f79",
+    "acquisition/outputs/07_extraction_strategy/direct_plus_indirect_period_count_receipt.json": "be953a3f206438d5a7b1d3c9e3b17a9d642ecd6b801fe39a0dc2ac1e926d40d1",
+    "acquisition/outputs/07_extraction_strategy/direct_plus_indirect_size_sample.json": "7ab1bc35df59ee0391c1e7c59757da7fcd81e0076ce9c18b451bedf4d6d46f02",
+    "acquisition/outputs/07_extraction_strategy/direct_plus_indirect_size_sample_receipt.json": "2f386f1ee680c7faa223657e1b7d489a6321c09d0af314b5d47729a77b2e4b21",
+    "acquisition/outputs/07_extraction_strategy/included_non_dsny_evidence.csv": "e466e23124d139f90eb77b3d2ee5343efe97dfb1d16e8fa8685d9bbc60872419",
+    "acquisition/outputs/07_extraction_strategy/proposed_scenario_filters.json": "0debcc64259849b68af178aa8a5f48afd079de7aa37a31705be00fd46dcefd57",
+    "acquisition/outputs/07_extraction_strategy/recommended_borough_board_counts.csv": "79801ad1b37001a25a6dc324abbf9813326b6a47bd6f71cece0adb3fbe36a339",
+    "acquisition/outputs/07_extraction_strategy/recommended_borough_board_counts.json": "ba52b563a9d5d2e79d6978a660fdac7cc4cf697f76556fd1ebfeec9176492b5e",
+    "acquisition/outputs/07_extraction_strategy/recommended_borough_board_counts_page_000000.json": "ba52b563a9d5d2e79d6978a660fdac7cc4cf697f76556fd1ebfeec9176492b5e",
+    "acquisition/outputs/07_extraction_strategy/recommended_borough_board_counts_page_000000_receipt.json": "4597da657923a1af3d354a4a3cd71572e06f53d95778f95470c7558cb15a19d9",
+    "acquisition/outputs/07_extraction_strategy/recommended_category_year_counts.csv": "81d093620019b08d5126161398a3b0f76231ed2a30c8c0818bf24eaa86448b21",
+    "acquisition/outputs/07_extraction_strategy/recommended_category_year_counts.json": "06ff172cb368ef0dfeac11c46c9d38a4290d99a9a8bba8be47dc84519a019403",
+    "acquisition/outputs/07_extraction_strategy/recommended_category_year_counts_page_000000.json": "06ff172cb368ef0dfeac11c46c9d38a4290d99a9a8bba8be47dc84519a019403",
+    "acquisition/outputs/07_extraction_strategy/recommended_category_year_counts_page_000000_receipt.json": "8539c2e95f7d0f5d2368c4777c8af0bbef0c024e27596e6bc01210e5796e6551",
+    "acquisition/outputs/07_extraction_strategy/recommended_direct_plus_demand_monthly.csv": "9df7338b533456b0ac909ff8dc3dcd88fc548927fa0308fd89cf039068f0e144",
+    "acquisition/outputs/07_extraction_strategy/recommended_direct_plus_demand_monthly.json": "d3aec5679d5e4727b2fea5dd0bba35e77c1cbebc06ea30684b8d04505b5d0a5b",
+    "acquisition/outputs/07_extraction_strategy/recommended_direct_plus_demand_monthly_page_000000.json": "d3aec5679d5e4727b2fea5dd0bba35e77c1cbebc06ea30684b8d04505b5d0a5b",
+    "acquisition/outputs/07_extraction_strategy/recommended_direct_plus_demand_monthly_page_000000_receipt.json": "855d7dd90a15e687ff6700e22840770541d85e432e18e5593c5f2afd6f55d694",
+    "acquisition/outputs/07_extraction_strategy/recommended_direct_plus_demand_period_count.json": "cacbb0a0d907d0c1c00dfab225d2fd510f9dc3a5c9755d24ef6ae109e893531c",
+    "acquisition/outputs/07_extraction_strategy/recommended_direct_plus_demand_period_count_receipt.json": "fd2592372eea9bd52e68a99fdc1d7ced360537efbb231fb5d235a21fc0213dad",
+    "acquisition/outputs/07_extraction_strategy/recommended_direct_plus_demand_size_sample.json": "bdbda29f73de9a170d141332a7d6bbe8993c6c33fadd933a5ef0b8a52d3a5114",
+    "acquisition/outputs/07_extraction_strategy/recommended_direct_plus_demand_size_sample_receipt.json": "5e3c89f9b2680aa00b4929cf19a86f018283354f90c3141f03bc59e804e70cda",
+    "acquisition/outputs/07_extraction_strategy/recommended_geography_validation.csv": "87fad8fd6923ae0009e215c431ef1df7f35549d1e97fbd9958119be328ce48ce",
+    "acquisition/outputs/07_extraction_strategy/reviewed_descriptor_evidence.csv": "b0910fc73b3736df7b0591b4f2589398fe1e41e12f04605598c19bb78c647179",
+    "acquisition/outputs/07_extraction_strategy/scenario_comparison.csv": "f3186c264ef50e3e25f42874c045add366e2b4f5933910fda7c34ccb270a6bdf",
+    "acquisition/outputs/07_extraction_strategy/scenario_counts.csv": "0267fbeba72c1c5dd8986d9775f07d4532e5b2b945ef550320c4d029814bb711",
+    "acquisition/outputs/07_extraction_strategy/scenario_period_comparison.csv": "9f5431f92b59ea1287e48a7b5f18628f54153b5ab5435fe8de98dbd432ccc949",
+    "acquisition/outputs/07_extraction_strategy/storage_estimates.csv": "8c175ba0d7923c7362c304c53f222965be84641bc91f1c4af2df110bb7a5721e",
+    "acquisition/outputs/acquisition_validation.json": "bcc3276eb81a32f28c5e9db8f9b52679b38b87795db9fa434b818839996e84de",
+    "acquisition/outputs/consolidate_executed.py": "fe8c5f158a763f6bb30ca42679138d9453e15b9f442e8fef0604b687d05de370",
+    "acquisition/outputs/extraction_requests.jsonl": "55def16f93b30891de4963166f499445fbadf276e1a302d1a85f3f44edf35e13",
+    "acquisition/outputs/extraction_sample.json": "594d6d843b682b66a78af4ac47a4f58db7d84e30f19da14fa47378f865ac9bcd",
+    "acquisition/outputs/extraction_sample_validation.json": "b5abe472338000c9f43c4e95b2a2bdfcb76c59a3999d9b4fa2ac1fb70a903561",
+    "acquisition/outputs/finalize_acquisition.py": "d3946bb97c39a9724e44409b81d6b7df25c9a540235c24db511de91714972934",
+    "acquisition/outputs/original_investigation.zip": "6038628814f978f729de3be4e0798cd2a330f5e2edb90349afb9c803964d03d4",
+    "acquisition/outputs/project_brief.txt": "859e5392006d31a51f3314e2feef4c9abc5784359f14b35241d7ac571b59b0a2",
+    "acquisition/README.md": "b712a07f8999c5b77f1674c1564bf7368cf7bd3c14f29901281e732091946aa6",
+    "acquisition/source_investigation.ipynb": "faac8c6d6f7a443e1a8079b56fba322b3b2f42a6f71dbca65dd28f7713e39b6c",
+    "AGENTS.md": "3cb8bb11ee66bb21398eac811a44e159b1c44d248ebb5965b111454266800784",
+    "cleaning/before_after/01_leaves_numeric_parsing.csv": "be43357ad5cd02502081554cc9ab1745d1335dd31e1bde529af6671699dbcafa",
+    "cleaning/before_after/02_city_standardization.csv": "376a9a8a71578e41d8ab9c0dc14de386d2b99a70fa2c9f39b6506c0b6ac48c52",
+    "cleaning/before_after/03_valid_closure_duration.csv": "17f32f0c06fc2e28c59e88e2469f3eda1dc2192a252b33da776b86db511d1c46",
+    "cleaning/before_after/closure_duration_counts.csv": "5385cecb6ec541dbdb27d5a16b92ca49436a33cfba8ba01d177531360be00292",
+    "cleaning/before_after/field_types_and_missingness.csv": "e814e78bf98b935a0233791c30033c23263abde8aa090a320d1cad0c5400dd39",
+    "cleaning/before_after/tonnage_reporting_availability.csv": "a57fc64f76c9819b513858e71e3aa78b3f7c7f8e3e44057644a4e7cee47026ba",
+    "cleaning/cleaning_functions.py": "0947f6a4e364182fae8a52f202387bd5b1436066a1f546cc583b28ff3617abd6",
+    "cleaning/cleaning_log.csv": "4f4aa57d86a81fa4757e8c9676846e89a565696222c3bdacc1669f891eef4fca",
+    "cleaning/cleaning_results.json": "056fc8013f4a08e56f0f2e8826185ab27be14f9731e2bdef4dc649ad462af0fc",
+    "cleaning/data_cleaning.ipynb": "8bd7ec2ed9b30788cc4c3d8ce629b15f706e33b0b87aad2b724ad8525f42b306",
+    "cleaning/data_profiling.ipynb": "980d4a9dd70824ce4f80407b29d2d483bfa530c09f1c7543c5b1b1b70ddc6219",
+    "cleaning/executed_code_archive.zip": "2d1eddefc5a5c86a3e23ae33cf8ca6304a9b9e65c3ba8be4acbf2402eb3417a5",
+    "cleaning/profiling_summary.json": "f498145c0f5e2c477ab1557ec290180bbd19f1153c101c641bb0e231b6c7fd13",
+    "cleaning/README.md": "49b554bb60b4ef344e9c7f9f6ec97eb6d9e8eb9588fac25a0cf4c81fabc8e547",
+    "cleaning.zip": "d5eba55a11ae27d88e178c612b06d50ba978340a794211b5c533e115fbe554cb",
+    "data/clean/service_requests/manifest.json": "15faa048641fca539296a92b708ac45e303a89a7cbf74225624dfdc2b8d90ee5",
+    "Intro to Data Science \u2013 Sustainability Data Project.docx": "4a6e5dcfbc6487038746532ec9a4f8b05bad6174c4e9490aab49fb79122224f9",
+    "PROJECT_LOG.md": "4229786cbbc6b9bd5dbb017a62631c5eb85fe59cfc1512b0447d07e0db531e25",
+    "README.md": "599031f2f5ac07aab27c28676d75e01c29b9a0f460389d326ed98d5afe613cc9",
+    "requirements.txt": "43b4a996143b7c4865c3a25479d99dd6ff398fec525c68b360951cdfec2b04b8",
+    "REQUIREMENTS_TRACKER.md": "69c8a3508b9dd3553603a912dc2c4580cafcdd64db66f07e57a53e54a1d3566c"
+  },
+  "old_cleaning_results": {
+    "tonnage": {
+      "rows": 25355,
+      "bytes": 7979343,
+      "districts": 59,
+      "unmatched": 0,
+      "leaves_corrected": 26
+    },
+    "bins": {
+      "rows": 76,
+      "bytes": 9266,
+      "districts": 25,
+      "unmatched": 0,
+      "repeated_group_rows": 7
+    },
+    "311": {
+      "cleaner_version": "1.1",
+      "started_utc": "2026-11-25T22:11:15.612947+00:00",
+      "finished_utc": "2026-11-25T22:14:24.204193+00:00",
+      "partitions": [
+        {
+          "month": "2022-01",
+          "rows": 31664,
+          "bytes": 69085442,
+          "sha256": "bb0bbce7021495dafe67f69a32eae3468cc0f8c50aa94df717be608197ce06a3"
+        },
+        {
+          "month": "2022-02",
+          "rows": 29309,
+          "bytes": 63960896,
+          "sha256": "dcc064148b4e824c06e68ddcdac5b99d032e9deb994dd854d5f9a82249880662"
+        },
+        {
+          "month": "2022-03",
+          "rows": 20852,
+          "bytes": 45569857,
+          "sha256": "eb4f59ca91b59c84895dc16608d78ffabfb184f47579359ac3148cc7c89a6420"
+        },
+        {
+          "month": "2022-04",
+          "rows": 13837,
+          "bytes": 30288511,
+          "sha256": "ea28ed7eb0f05aa43fe001c42497eb4853aac15fa4cbc552f642b80b06abbb79"
+        },
+        {
+          "month": "2022-05",
+          "rows": 15836,
+          "bytes": 34676259,
+          "sha256": "3589f6f457802a78d8058c62d91cbbe09b74dd1dd6b0b305d36a95b8c376edbe"
+        },
+        {
+          "month": "2022-06",
+          "rows": 18804,
+          "bytes": 41238155,
+          "sha256": "d149ea1fe3f533002075191239e4c5f10463023dfe9cce5557d04a5e2e9a7fa3"
+        },
+        {
+          "month": "2022-07",
+          "rows": 20068,
+          "bytes": 44031866,
+          "sha256": "c6b0babcec5d18448d209383dee92590147be99d8c54a09551530b5ab57bbdfd"
+        },
+        {
+          "month": "2022-08",
+          "rows": 19933,
+          "bytes": 43642378,
+          "sha256": "75d557018694af0e53fa28f5012efd5bbabcda604d657e1b62bd9f1916ea2b9b"
+        },
+        {
+          "month": "2022-09",
+          "rows": 18194,
+          "bytes": 39793851,
+          "sha256": "65d1b935a0cc1e2ead1727b34942166c677a33cba1d4be2a17bb517bd59b320c"
+        },
+        {
+          "month": "2022-10",
+          "rows": 16811,
+          "bytes": 36912066,
+          "sha256": "25f05f9108694421d979a3345d86af3c2af44230d3739e174d1a1d0bffbef400"
+        },
+        {
+          "month": "2022-11",
+          "rows": 16342,
+          "bytes": 35928505,
+          "sha256": "e76a96c4ca484a1594e3a376776af575c355ec28890793b8b9fe4b8f89048fb4"
+        },
+        {
+          "month": "2022-12",
+          "rows": 14589,
+          "bytes": 31931541,
+          "sha256": "44358ad4e1d7b3dc76c84787d79af334ac92fc889d7ff62caf66430306478ebc"
+        },
+        {
+          "month": "2023-01",
+          "rows": 15489,
+          "bytes": 33860713,
+          "sha256": "a29d1b2eed40f94e211d05b8285c3e09b9fd858c4ff0070cda11af8c90c8b3cd"
+        },
+        {
+          "month": "2023-02",
+          "rows": 12254,
+          "bytes": 26841705,
+          "sha256": "ec9d4fbf5898abc0008f27435eab4ded430ef50cfce4e99b0a6253fbcaff6f32"
+        },
+        {
+          "month": "2023-03",
+          "rows": 14667,
+          "bytes": 32058321,
+          "sha256": "4fd2321c0c2f5e1ebd63e9313adacd6b13b4e46bbd0afa709f801a5e6fe9504b"
+        },
+        {
+          "month": "2023-04",
+          "rows": 16674,
+          "bytes": 36444214,
+          "sha256": "c633a3ab1bdc141718c6761f1b2e41996690cdda8493524f5f365b1a99f687d6"
+        },
+        {
+          "month": "2023-05",
+          "rows": 19615,
+          "bytes": 42907343,
+          "sha256": "1ccf783de729157035c081ffd13e349418f4340bad46682f6c93c686d4846e76"
+        },
+        {
+          "month": "2023-06",
+          "rows": 20553,
+          "bytes": 44964921,
+          "sha256": "40b08a62722d0f13cdd51a91f2c029eea92b8fdb6e77a2620e809b8731d40264"
+        },
+        {
+          "month": "2023-07",
+          "rows": 23803,
+          "bytes": 52067519,
+          "sha256": "f80aaaf75ebefa29157881921ace6d18555001934ed57e0866a0f7512dc66266"
+        },
+        {
+          "month": "2023-08",
+          "rows": 23132,
+          "bytes": 50599155,
+          "sha256": "cfbdcb01e2158d6c56c7e8a2a1ec36ab199ee5c08df679841cf38e977a7279de"
+        },
+        {
+          "month": "2023-09",
+          "rows": 21163,
+          "bytes": 46262134,
+          "sha256": "b5def32447bbdd45eac5fdb6b7e064f149f119fd517a8b8e0e73bb648075c280"
+        },
+        {
+          "month": "2023-10",
+          "rows": 20462,
+          "bytes": 44756613,
+          "sha256": "933238ebb273fecb6726f8e708a8f484745f2e0ba1f8534b81dfddb868b33240"
+        },
+        {
+          "month": "2023-11",
+          "rows": 16066,
+          "bytes": 35175243,
+          "sha256": "8c793b7089451bafeac9f99af57d49d3c31ada4200226279d78177f7de8ab6c5"
+        },
+        {
+          "month": "2023-12",
+          "rows": 14618,
+          "bytes": 32040661,
+          "sha256": "29d642adaeb74cba027e183fb83477d9671590a36d9572662dbde0074890c4dc"
+        },
+        {
+          "month": "2024-01",
+          "rows": 13379,
+          "bytes": 29335589,
+          "sha256": "5451a80b9010737dd669404695829db18fed93074d0d0914313d4cb3d617d0f6"
+        },
+        {
+          "month": "2024-02",
+          "rows": 11914,
+          "bytes": 26098797,
+          "sha256": "946c0f2adeb67e8c7355c5d474fe38b0c754b4c370195d9d66f237cc69c9e24e"
+        },
+        {
+          "month": "2024-03",
+          "rows": 14036,
+          "bytes": 30756556,
+          "sha256": "793fa8ce07c6ee30bd3fd40d03a7eecf993b5de33d88d5c06c416a87aa4fef98"
+        },
+        {
+          "month": "2024-04",
+          "rows": 14395,
+          "bytes": 31546293,
+          "sha256": "24cc56cbf0b73a65169bbe24e37e75a9193a8d538535fafd1c5e9e7d0ba9dd79"
+        },
+        {
+          "month": "2024-05",
+          "rows": 16406,
+          "bytes": 35944696,
+          "sha256": "70f491aab4debb944b8f53c514f2669f152b2362892a47bf694c1fa86c90d3d7"
+        },
+        {
+          "month": "2024-06",
+          "rows": 19004,
+          "bytes": 41656931,
+          "sha256": "035a879a7a126f62006d04206743e7b292b9737b08e3d63690d2dddadc22922d"
+        },
+        {
+          "month": "2024-07",
+          "rows": 21078,
+          "bytes": 46198584,
+          "sha256": "fcd188d4768712c6162561c526fe0bd8466f0eae4775e527717a7ee9bb26c4c7"
+        },
+        {
+          "month": "2024-08",
+          "rows": 20453,
+          "bytes": 44855958,
+          "sha256": "e82714f1d083f1ac72a50a2583456a126e213b8f180dfee4bc5469cb2e59968d"
+        },
+        {
+          "month": "2024-09",
+          "rows": 20735,
+          "bytes": 45528927,
+          "sha256": "2ec140a6c544ae655eab27cd80c9f3042bcc9197f4b5c743be06fbd2eab82a0a"
+        },
+        {
+          "month": "2024-10",
+          "rows": 18565,
+          "bytes": 40836100,
+          "sha256": "5b220c818d2dc607489ac71ce59a03e210ac7d56dbbaa77d22ee410f79557b09"
+        },
+        {
+          "month": "2024-11",
+          "rows": 14827,
+          "bytes": 32663040,
+          "sha256": "14666b90e755bc59cf6c43cf6c19088df9707e860d2db5d6ee89a5a7ac2624e7"
+        },
+        {
+          "month": "2024-12",
+          "rows": 14188,
+          "bytes": 31251656,
+          "sha256": "0fe09fb874c6976c300cf302a7721adaa53e8d3e6a41728142305098c7f1d08d"
+        },
+        {
+          "month": "2025-01",
+          "rows": 14732,
+          "bytes": 32470463,
+          "sha256": "a50f9a4afdc62da31cad3eb283a841250ab311cd06a1abb8772bc7b9b906dd05"
+        },
+        {
+          "month": "2025-02",
+          "rows": 12487,
+          "bytes": 27513637,
+          "sha256": "971e3a4f97424a29d289be8d3d498ad964f2aff7ae5cb50f8b67c617c10871d3"
+        },
+        {
+          "month": "2025-03",
+          "rows": 17043,
+          "bytes": 37462259,
+          "sha256": "8c201612ae11c1d4b41dfe7e9ed06c4802ac00a81a41289b64bd2f58f4d172f4"
+        },
+        {
+          "month": "2025-04",
+          "rows": 20121,
+          "bytes": 44272461,
+          "sha256": "5315b3e90928a25c476a23b525febdf4ccaa04948b556ab1c73424f2f4a11cb3"
+        },
+        {
+          "month": "2025-05",
+          "rows": 19022,
+          "bytes": 41817650,
+          "sha256": "46af6ed7cd067a479d091506bf89219296c23ef5a9a1bdb4751befc043cd4ee7"
+        },
+        {
+          "month": "2025-06",
+          "rows": 20575,
+          "bytes": 45071400,
+          "sha256": "ee53e15c74079d40cfd79ebe1283a0c8ee1a296f3d6d0a7a750a813b841984c6"
+        },
+        {
+          "month": "2025-07",
+          "rows": 22803,
+          "bytes": 50082946,
+          "sha256": "81194d4756000060f56d6517e676aca7cf20576de675e0828b110a2197c23b63"
+        },
+        {
+          "month": "2025-08",
+          "rows": 21160,
+          "bytes": 46174772,
+          "sha256": "a231db8ab7722a6cc7b03bca42037b87ccb409b68496cde57d7a859933ac31ce"
+        },
+        {
+          "month": "2025-09",
+          "rows": 19820,
+          "bytes": 43526233,
+          "sha256": "2f3ba7de7b8903e3f3a1d52c0208a6c04928d0468c96d88a576947f33d2b93c1"
+        },
+        {
+          "month": "2025-10",
+          "rows": 16980,
+          "bytes": 37349494,
+          "sha256": "995cb07126ecd27de216e44ceafe4cc3ea7c25570a8907785aadb30b7c30eda4"
+        },
+        {
+          "month": "2025-11",
+          "rows": 13574,
+          "bytes": 29919442,
+          "sha256": "8ab66c84d8e953d624392b734d123a5aff35f269b8d1d918accf964779b79cc5"
+        },
+        {
+          "month": "2025-12",
+          "rows": 13237,
+          "bytes": 29189905,
+          "sha256": "33ae3875792ec77f01e33c0d6a47aa0b470f14e85af1adad3b7e797c707af497"
+        },
+        {
+          "month": "2026-01",
+          "rows": 12556,
+          "bytes": 27708713,
+          "sha256": "4c0471ed941964f382b22a45d4e47caeea4b2fc6c6266ea52984010d79e00ce1"
+        },
+        {
+          "month": "2026-02",
+          "rows": 12066,
+          "bytes": 26638154,
+          "sha256": "e4fa248d217ff82af19f1d91f58fcc2bbd6da65551e8fe0d35865fd5edfe0d05"
+        },
+        {
+          "month": "2026-03",
+          "rows": 20398,
+          "bytes": 44793918,
+          "sha256": "1913ad5c88fa157c25cccc211d4602403c276fe6c41756879abe6a98137943dc"
+        },
+        {
+          "month": "2026-04",
+          "rows": 17593,
+          "bytes": 38709397,
+          "sha256": "b73ccd58e798214c99785fa446bd8158409a06111645d5faf6a573d9f8947ec4"
+        },
+        {
+          "month": "2026-05",
+          "rows": 17901,
+          "bytes": 39389199,
+          "sha256": "0ffac09e868fcfeac72a3a7bb061ca4bf55b3b37a6ea27b5d4e3d204f8a672c4"
+        },
+        {
+          "month": "2026-06",
+          "rows": 20939,
+          "bytes": 46139396,
+          "sha256": "01d420590baddc1fe53729c07ae01239f43cb70f0f23d8836cf81cf08eb1401b"
+        },
+        {
+          "month": "2026-07",
+          "rows": 21849,
+          "bytes": 48096673,
+          "sha256": "3c2b262bc82bece0ba230ce5f1fea1af36d27fb0bf5969c740f02dc5b3260bcb"
+        },
+        {
+          "month": "2026-08",
+          "rows": 21997,
+          "bytes": 48386744,
+          "sha256": "740139d999bc8a816f89ac00ddd185caa0288550536d27f82a5c8d98de2d362d"
+        },
+        {
+          "month": "2026-09",
+          "rows": 21352,
+          "bytes": 47008182,
+          "sha256": "9a10985a22d3533455ff91cd91cbe1ac7ba6e9d802a3dc67b959774a5385ee8c"
+        },
+        {
+          "month": "2026-10",
+          "rows": 19440,
+          "bytes": 42866416,
+          "sha256": "55c5a26582d7f9bd22f0cea84ab2431f9baa5e31ef34dce50bc20bedc4f678e2"
+        }
+      ],
+      "rows": 1051360,
+      "bytes": 2306298450,
+      "distinct_keys": 1051360,
+      "raw_and_profiling_hashes_unchanged": true,
+      "flags": {
+        "district_unassigned": 15990,
+        "zip_format_invalid": 2,
+        "closed_before_created": 2,
+        "resolution_before_created": 11725,
+        "closed_status_missing_date": 0,
+        "nonclosed_status_with_date": 1988,
+        "coordinate_pair_missing": 12831,
+        "closure_duration_valid": 1037900,
+        "is_unresolved": 11466,
+        "scope_review_required": 0
+      },
+      "request_kinds": {
+        "service_demand": 88124,
+        "adverse_complaint": 962529,
+        "mixed_or_unspecified": 707
+      },
+      "duration_summary": {
+        "before_naive_durations": 1039890,
+        "before_negative_durations": 2,
+        "after_valid_closure_durations": 1037900,
+        "after_negative_durations": 0
+      },
+      "identifier_types": "strings",
+      "date_storage": "ISO NYC local wall time; parse to database timestamps explicitly"
+    },
+    "tests": [
+      {
+        "test": "CSV/API aliases match",
+        "passed": true
+      },
+      {
+        "test": "Future month accepted",
+        "passed": true
+      },
+      {
+        "test": "Comma grammar parsed",
+        "passed": true
+      },
+      {
+        "test": "Malformed grouping flagged and preserved",
+        "passed": true
+      },
+      {
+        "test": "Missing versus zero",
+        "passed": true
+      },
+      {
+        "test": "Negative quantity retained for review",
+        "passed": true
+      },
+      {
+        "test": "Invalid bin counts remain nullable",
+        "passed": true
+      },
+      {
+        "test": "Bin mapping does not depend on date",
+        "passed": true
+      },
+      {
+        "test": "Incremental inventory context flags repeated key",
+        "passed": true
+      },
+      {
+        "test": "No records discarded",
+        "passed": true
+      },
+      {
+        "test": "ZIP remains string with leading zero",
+        "passed": true
+      },
+      {
+        "test": "Valid closure duration is two hours",
+        "passed": true
+      },
+      {
+        "test": "Demand is not adverse complaint",
+        "passed": true
+      },
+      {
+        "test": "Negative closure duration excluded",
+        "passed": true
+      },
+      {
+        "test": "Special district not assigned",
+        "passed": true
+      },
+      {
+        "test": "Invalid date retained and flagged",
+        "passed": true
+      },
+      {
+        "test": "Unknown future category retained for review",
+        "passed": true
+      },
+      {
+        "test": "Unresolved dated request excluded from durations",
+        "passed": true
+      },
+      {
+        "test": "Timezone-aware timestamps normalized to NYC",
+        "passed": true
+      },
+      {
+        "test": "District universe contains 59 unique codes",
+        "passed": true
+      },
+      {
+        "test": "Verified park-name equivalent mapped with provenance",
+        "passed": true
+      },
+      {
+        "test": "Oversized and nonfinite counts retained as invalid",
+        "passed": true
+      },
+      {
+        "test": "Reserved field collision does not silently lose input",
+        "passed": true
+      },
+      {
+        "test": "Multi-step canonicalization preserves earliest source text",
+        "passed": true
+      },
+      {
+        "test": "New source field cannot silently overwrite a derived district key",
+        "passed": true
+      }
+    ],
+    "profiling_and_raw_sha256": {
+      "data/raw/waste_tonnage.csv": "ab356953f31b010b7b8eb2f930b201fa8f2f7804e04094422ed49ef500306c64",
+      "data/raw/recycling_bins.csv": "69c96766ccee3a8b7b2adfea06620bda2da30bad5fdfca218bfa829698576d90",
+      "data/raw/service_requests/2022-01.jsonl": "ef583c8acb55697aa5ffb63cb448387febedd8325529604ca3e7b9762ca36d30",
+      "data/raw/service_requests/2022-02.jsonl": "534a3250145d558c2d66ff4deb776bc010f7d46a4ee57a2f7d4b0c2a315db5a1",
+      "data/raw/service_requests/2022-03.jsonl": "c3378de3767d2d68f97d4d1eb5b2751174bec8e2ae65a4673f4d683469bc6758",
+      "data/raw/service_requests/2022-04.jsonl": "863ae1d3796e997d70f8bf124fe997b9a9c2831ced4e5f66f4507c8981b79b83",
+      "data/raw/service_requests/2022-05.jsonl": "eaa535ca8650e3327d2ab94ec12dd7dc0be52572c39dbee59d270bd5a3bad7bb",
+      "data/raw/service_requests/2022-06.jsonl": "133fcd7bff59437ff61cc89a328d59f9e6560ecaaccbcac4ae863041963bf0ae",
+      "data/raw/service_requests/2022-07.jsonl": "8443a5c8d6dc8db2b0c11768dbd87b1c7b1cb815eca2fa59e64092744a085da6",
+      "data/raw/service_requests/2022-08.jsonl": "87fddfceca1ea9562ed1bf2e2ed7b1264bcb57d63aa6e2c3dfdee93ac82b3e55",
+      "data/raw/service_requests/2022-09.jsonl": "7d270ca0104eec0312ef34ef115e72e2861574e4530c126b0b404f1e89ee8ab5",
+      "data/raw/service_requests/2022-10.jsonl": "53eb4655dd4bec23e0d7efd7eb09e29d6e7c934d6c20b5aef052128e8d6318ec",
+      "data/raw/service_requests/2022-11.jsonl": "1a0529d69eee41dba630877a1e4536f25f8e9ca2c5a03590528009d579cec190",
+      "data/raw/service_requests/2022-12.jsonl": "af49b1211caef6ec069269b2ec94356e8b74c1fa9ccf1c8175a0a8459f16c917",
+      "data/raw/service_requests/2023-01.jsonl": "697ab2dfbad126c4161998dbd5dcec73c633597ffd9c4debc0a2622fb06b4583",
+      "data/raw/service_requests/2023-02.jsonl": "2cd2e8699049c7152263e0136b2734917f8d7fddc8aa76904914e8cbf49348db",
+      "data/raw/service_requests/2023-03.jsonl": "1baf5378f5387e52ef57ff3ba205813d878d6ec5739b2b68a4e734200076caee",
+      "data/raw/service_requests/2023-04.jsonl": "e496b351fff8a267491fade0b3fef2a1a9d8269e9b35027a7db09b5260f5a959",
+      "data/raw/service_requests/2023-05.jsonl": "ba35443eefe18f172af6541f94fe6b3ad887807d8c352369e63791a55d54d3b1",
+      "data/raw/service_requests/2023-06.jsonl": "c7b8b0468ac536f15c3cc06a09ee4f71d11ce2db75c101c6c23b377e788b0567",
+      "data/raw/service_requests/2023-07.jsonl": "5f1d744af50ddc90dcbed62369b155cea12fcb98c75c9dfb3070607e88ff12e4",
+      "data/raw/service_requests/2023-08.jsonl": "665d299ee36605977ee804b6fe0e44d02e1aed2d8e1183e2e558c47f560f7600",
+      "data/raw/service_requests/2023-09.jsonl": "64973d0a72a8afda94bf589e9b51a473c897b6a3e530bd97af4d0a2be10f9c42",
+      "data/raw/service_requests/2023-10.jsonl": "d7fba0c121383d4e84e68a86738fba04eb1bbac5e7e753e6beaad7ae075da0f6",
+      "data/raw/service_requests/2023-11.jsonl": "d55acaa2bad06114f67137b00fff7521cc908fbcaae6b1a28b04cbdfada14719",
+      "data/raw/service_requests/2023-12.jsonl": "67ec8e98f57244acf1f5c4fe0f0e1b55590d2a2167197868d5df2da942ed6271",
+      "data/raw/service_requests/2024-01.jsonl": "33e9f7d3531fc08e61c751907e8cfbc6d73af48a4cb8248ac9180c2b0fcd3007",
+      "data/raw/service_requests/2024-02.jsonl": "2dd92061430d2d90d09dea4bea7ef4ba38ba3614855ebf0d2418d72a2a6850a1",
+      "data/raw/service_requests/2024-03.jsonl": "30df62e172ce04f4d999d73bcee910b89409f4c160e9c5a167cc0de6a30c2dd4",
+      "data/raw/service_requests/2024-04.jsonl": "aa7172f16fc655bd725392b5b0bf593ce54b33a285a2df6a07422e35d50f68db",
+      "data/raw/service_requests/2024-05.jsonl": "56af3b4b8b72575ea79f6978edb0433ca30cbbf4ce5d3a4eb31566342406754e",
+      "data/raw/service_requests/2024-06.jsonl": "6b277728844e77785dcd5c697c76be42d221be4774c11059172a912e927a7751",
+      "data/raw/service_requests/2024-07.jsonl": "33ec1e90b20110e411a147a9c62daf35085f7bea49b38b93131a498ec8db9e5b",
+      "data/raw/service_requests/2024-08.jsonl": "99264841f265915273aa3c1382d00e579882974762ea08413221cc1f736da1c1",
+      "data/raw/service_requests/2024-09.jsonl": "3ab610db6ad7393e8722c2b5b889327343d6952fd69399cbfd73578daf288818",
+      "data/raw/service_requests/2024-10.jsonl": "831bd4d886b2ad3c6f84a2091be885d2af1dc44c1e9529ff58d9bc04b41f25e8",
+      "data/raw/service_requests/2024-11.jsonl": "60b0725b7e4473b928acd311925c38f2b7372e71e7c9580e5c029c960539fb93",
+      "data/raw/service_requests/2024-12.jsonl": "7822b204972b0e05bc23ca82777ed0be80cba6937572e15a6732017c3645b382",
+      "data/raw/service_requests/2025-01.jsonl": "d71afaca9172ebca77cbe3a72aec9a887d64b324c81ec849bd62e04d393ebcd0",
+      "data/raw/service_requests/2025-02.jsonl": "d0911997c13a74529c91eddb96690587b08f9b3a6c47e57c3cacba39ef0e86ed",
+      "data/raw/service_requests/2025-03.jsonl": "96a712e970399a1a598fea14f730daa8bffd20558540d011d72262375bbafa14",
+      "data/raw/service_requests/2025-04.jsonl": "09f661bbd42970b4aeff00c6eefbf62f327fb2e0b19ece888ee1a36513f750c2",
+      "data/raw/service_requests/2025-05.jsonl": "eef38f5bc266346bbdf9792d7073bf4e2a063191e872f39cacd73cb9c4b90c61",
+      "data/raw/service_requests/2025-06.jsonl": "335e8bb5f0eb3e87577d6698fb1e3876ee7caadeb85a5d6ee253bea23e815999",
+      "data/raw/service_requests/2025-07.jsonl": "878b5b4713f7c38894ed582712b869f30e52423b8d3d5ee66b9d794af0338183",
+      "data/raw/service_requests/2025-08.jsonl": "1f8d395a376469b21b58ab334a2d2e95a9ce85027205c44ff90bb5b98e9de5f9",
+      "data/raw/service_requests/2025-09.jsonl": "4a7a4885d1ccf9ed2302c6a429e47574b4ba31ea7886b72cdf2a40d877a68ee0",
+      "data/raw/service_requests/2025-10.jsonl": "0bb160510cb8aa22b565bb70e2788c66e6f9442d81c5d75badf5016fd98c4609",
+      "data/raw/service_requests/2025-11.jsonl": "86436907b40df692b2c25c1dedd8b96beccd3b6fac1f65f4f3d60dcd55063efb",
+      "data/raw/service_requests/2025-12.jsonl": "ba005c08ba0068ae410c3aec7dc3b0aa705698274888698eef53274842682d78",
+      "data/raw/service_requests/2026-01.jsonl": "7f618a9027013c95366401559e0a2bf382fdd5fe9d03885a62f40fea8de73e56",
+      "data/raw/service_requests/2026-02.jsonl": "e7681bf9d92b5382c32b45ca06af6b3a6e85f697f09f7d01a2173db4d79e5cb1",
+      "data/raw/service_requests/2026-03.jsonl": "c20566d75b92bf76fa270db2c538ddd61d51bc4191c3d48033b0f6d46e115660",
+      "data/raw/service_requests/2026-04.jsonl": "95d3c2bddfcd3a24fb199638ed8eb1164f7553f4455510a2d90c4f138dcf1916",
+      "data/raw/service_requests/2026-05.jsonl": "0fad772ccb4cf0543c8a97cc9ab4064d9e34ea5f4c8d105e470d0c1ba5b4df7d",
+      "data/raw/service_requests/2026-06.jsonl": "64f07ff49f55d736e9a38ce87100f1cd0b8e22ed379b16e07a248f9df99dec01",
+      "data/raw/service_requests/2026-07.jsonl": "59928932e97db0447122f8bdf43961b0047fd699d4c12208ad96425258af98a2",
+      "data/raw/service_requests/2026-08.jsonl": "cc9c5bbed495aedd513632057ec8a19a5c39fadaa56e2b06cb0fd3e8f74791ed",
+      "data/raw/service_requests/2026-09.jsonl": "cb5ba22e701355dda1eb7d3a056b1666df72180de70031583a976721b4a626ce",
+      "data/raw/service_requests/2026-10.jsonl": "8d19070071ac1b0235589c0e044052081f7713859a15f2e0a08801f216c8b5e1",
+      "cleaning/data_profiling.ipynb": "980d4a9dd70824ce4f80407b29d2d483bfa530c09f1c7543c5b1b1b70ddc6219",
+      "cleaning/profiling_summary.json": "f498145c0f5e2c477ab1557ec290180bbd19f1153c101c641bb0e231b6c7fd13"
+    },
+    "validation_passed": true,
+    "independent_quantities_match_source": true,
+    "final_validation_passed": true
+  }
+}

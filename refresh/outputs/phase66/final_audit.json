@@ -1,0 +1,32 @@
+{
+  "tests_passed": 84,
+  "controls": 24,
+  "database_regressions": 28,
+  "acquisition_regressions": 32,
+  "protected_files": 1204,
+  "unchanged_protected_files": 1201,
+  "intentional_changes": [
+    "integration/integration.py",
+    "refresh/database_updates.py",
+    "refresh/README.md"
+  ],
+  "integration_calculations_unchanged": true,
+  "powerbi_and_actual_outputs_unchanged": true,
+  "actual_connections": false,
+  "full_volume_executed": false,
+  "scheduler_configured": false,
+  "servers_stopped": true,
+  "source_sha256": {
+    "refresh/workflow.py": "25c9c95ccf5d13f1071edd4a8923ef024301f87a3b652c5cea4393faf6044136",
+    "refresh/database_updates.py": "4c13bf4a5a2b5b3e37599a2408c7b1378296f49d8948171a6aca1af053f2f0fa",
+    "integration/integration.py": "ea7a244497f51b53684dca006f76fb76248318bee15ac7de6116cd31d92d0d9b",
+    "refresh/test_deployment.py": "59b53e54e1a7ec420435619d4fcbe673e41f3f0955f6e6dfb9f6aa86e3160eff",
+    "refresh/deployment_validation.ipynb": "228c2394a3f5f653f74df7deca39797d6e8217174a3eb97b793ca929f04f7963",
+    "refresh/README.md": "b7748add06a0c1ba1367afaacd46f32e321203bc2d12c819d2449b92ae5f23ae",
+    "README.md": "7dfa4f23d63571fc80d89f9d42b3cce2ed9bea6e55dbe3c237dcae3d76852e00",
+    "PROJECT_LOG.md": "55791c9e83ddf7b1017b851180772620fc73bcda9679f2346180e9a75603cfd3",
+    "REQUIREMENTS_TRACKER.md": "534269dfb3a48cecf69f5c1ae28c33cd47a4f6433f0d6ea1c781e899f60a31f4",
+    "AGENTS.md": "5eee156488a19c19b97ba92eef028cd32c2b1173603f4df2bc21eaf3cd111149"
+  },
+  "final_source_archive_sha256": "96a15fc2ee8bcf3940d00835a47d7e1b4ad22a55ef5e5718cabd1e18c76110b2"
+}

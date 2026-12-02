@@ -1,0 +1,30 @@
+{
+  "isolated_database_tests": 26,
+  "acquisition_regression_tests": 32,
+  "success": true,
+  "code_sha256": {
+    "refresh/database_updates.py": "d060d51f9da0b9a62e8cba1d26fd8c48f0246c7abaec66832be82d300075ebd5",
+    "refresh/test_database_updates.py": "cb312d9146bd704c8a31cb00cb138880fefacb3a6a7e98255416cc2ab19d3b09",
+    "integration/integration.py": "d0d8f4124863c2ba1d69d55ccb0b0fbc9a7711741ed57e226e143281dd860f0d"
+  },
+  "unchanged_integration_functions": [
+    "require",
+    "digest",
+    "json_value",
+    "save_json",
+    "months_between",
+    "monthly_pipeline",
+    "read_postgres",
+    "read_mongo",
+    "verify_sources",
+    "request_rows",
+    "integrate",
+    "write_csv",
+    "main"
+  ],
+  "protected_files_checked": 667,
+  "historical_data_unchanged": true,
+  "actual_database_connections": false,
+  "full_volume_deployment_verified": false,
+  "publication_or_powerbi_authorized": false
+}

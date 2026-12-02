@@ -1,0 +1,2400 @@
+[{
+  "total_adverse_requests": 1,
+  "eligible_closed_requests": 1,
+  "mean_closure_hours": 1158.9155555555556,
+  "district_key": "BRONX-02",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 3,
+  "eligible_closed_requests": 3,
+  "mean_closure_hours": 370.212962962963,
+  "district_key": "BRONX-03",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 4,
+  "eligible_closed_requests": 4,
+  "mean_closure_hours": 312.93875,
+  "district_key": "MANHATTAN-10",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 34,
+  "eligible_closed_requests": 34,
+  "mean_closure_hours": 304.95270424836605,
+  "district_key": "BROOKLYN-07",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 2,
+  "eligible_closed_requests": 2,
+  "mean_closure_hours": 287.7148611111111,
+  "district_key": "BRONX-05",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 5,
+  "eligible_closed_requests": 5,
+  "mean_closure_hours": 226.1496111111111,
+  "district_key": "BRONX-06",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 3,
+  "eligible_closed_requests": 3,
+  "mean_closure_hours": 212.18583333333333,
+  "district_key": "BRONX-10",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 9,
+  "eligible_closed_requests": 9,
+  "mean_closure_hours": 199.0170987654321,
+  "district_key": "BRONX-04",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 8,
+  "eligible_closed_requests": 8,
+  "mean_closure_hours": 198.08368055555553,
+  "district_key": "QUEENS-14",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 8,
+  "eligible_closed_requests": 8,
+  "mean_closure_hours": 180.37451388888888,
+  "district_key": "BRONX-07",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 7,
+  "eligible_closed_requests": 7,
+  "mean_closure_hours": 152.94718253968253,
+  "district_key": "BRONX-12",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 20,
+  "eligible_closed_requests": 20,
+  "mean_closure_hours": 148.59672222222224,
+  "district_key": "QUEENS-11",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 9,
+  "eligible_closed_requests": 9,
+  "mean_closure_hours": 129.78339506172838,
+  "district_key": "BRONX-09",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 34,
+  "eligible_closed_requests": 34,
+  "mean_closure_hours": 125.33308823529411,
+  "district_key": "BROOKLYN-01",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 6,
+  "eligible_closed_requests": 6,
+  "mean_closure_hours": 122.49064814814814,
+  "district_key": "BRONX-08",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 10,
+  "eligible_closed_requests": 10,
+  "mean_closure_hours": 119.63111111111111,
+  "district_key": "BROOKLYN-08",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 9,
+  "eligible_closed_requests": 9,
+  "mean_closure_hours": 118.25962962962961,
+  "district_key": "BRONX-01",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 34,
+  "eligible_closed_requests": 34,
+  "mean_closure_hours": 115.4781045751634,
+  "district_key": "BROOKLYN-06",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 22,
+  "eligible_closed_requests": 22,
+  "mean_closure_hours": 105.76532828282829,
+  "district_key": "BROOKLYN-02",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 6,
+  "eligible_closed_requests": 6,
+  "mean_closure_hours": 105.2698611111111,
+  "district_key": "BRONX-11",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 17,
+  "eligible_closed_requests": 17,
+  "mean_closure_hours": 103.73153594771242,
+  "district_key": "BROOKLYN-12",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 24,
+  "eligible_closed_requests": 24,
+  "mean_closure_hours": 98.82318287037037,
+  "district_key": "BROOKLYN-03",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 7,
+  "eligible_closed_requests": 7,
+  "mean_closure_hours": 94.39571428571428,
+  "district_key": "BROOKLYN-09",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 14,
+  "eligible_closed_requests": 14,
+  "mean_closure_hours": 90.51374999999999,
+  "district_key": "BROOKLYN-10",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 9,
+  "eligible_closed_requests": 9,
+  "mean_closure_hours": 85.95021604938272,
+  "district_key": "BROOKLYN-17",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 14,
+  "eligible_closed_requests": 14,
+  "mean_closure_hours": 79.76680555555556,
+  "district_key": "BROOKLYN-04",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 18,
+  "eligible_closed_requests": 18,
+  "mean_closure_hours": 79.55038580246914,
+  "district_key": "BROOKLYN-11",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 9,
+  "eligible_closed_requests": 9,
+  "mean_closure_hours": 78.44922839506174,
+  "district_key": "BROOKLYN-14",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 24,
+  "eligible_closed_requests": 24,
+  "mean_closure_hours": 77.81474537037037,
+  "district_key": "QUEENS-10",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 15,
+  "eligible_closed_requests": 15,
+  "mean_closure_hours": 75.42553703703703,
+  "district_key": "BROOKLYN-05",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 10,
+  "eligible_closed_requests": 10,
+  "mean_closure_hours": 75.14877777777778,
+  "district_key": "BROOKLYN-18",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 20,
+  "eligible_closed_requests": 20,
+  "mean_closure_hours": 72.71369444444444,
+  "district_key": "QUEENS-09",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 2,
+  "eligible_closed_requests": 2,
+  "mean_closure_hours": 71.82972222222222,
+  "district_key": "MANHATTAN-11",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 27,
+  "eligible_closed_requests": 27,
+  "mean_closure_hours": 65.01442386831276,
+  "district_key": "QUEENS-07",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 16,
+  "eligible_closed_requests": 16,
+  "mean_closure_hours": 64.98737847222222,
+  "district_key": "QUEENS-02",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 29,
+  "eligible_closed_requests": 29,
+  "mean_closure_hours": 64.9283908045977,
+  "district_key": "QUEENS-12",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 12,
+  "eligible_closed_requests": 12,
+  "mean_closure_hours": 62.687013888888885,
+  "district_key": "MANHATTAN-09",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 24,
+  "eligible_closed_requests": 24,
+  "mean_closure_hours": 60.69001157407408,
+  "district_key": "QUEENS-01",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 17,
+  "eligible_closed_requests": 17,
+  "mean_closure_hours": 58.861225490196084,
+  "district_key": "QUEENS-13",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 26,
+  "eligible_closed_requests": 26,
+  "mean_closure_hours": 56.740309829059825,
+  "district_key": "BROOKLYN-15",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 7,
+  "eligible_closed_requests": 7,
+  "mean_closure_hours": 54.99281746031746,
+  "district_key": "BROOKLYN-16",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 9,
+  "eligible_closed_requests": 9,
+  "mean_closure_hours": 54.679783950617285,
+  "district_key": "QUEENS-08",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 9,
+  "eligible_closed_requests": 9,
+  "mean_closure_hours": 52.09388888888889,
+  "district_key": "MANHATTAN-04",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 14,
+  "eligible_closed_requests": 14,
+  "mean_closure_hours": 52.02422619047619,
+  "district_key": "MANHATTAN-05",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 20,
+  "eligible_closed_requests": 20,
+  "mean_closure_hours": 50.302736111111116,
+  "district_key": "MANHATTAN-02",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 17,
+  "eligible_closed_requests": 17,
+  "mean_closure_hours": 48.96297385620915,
+  "district_key": "STATEN ISLAND-02",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 16,
+  "eligible_closed_requests": 16,
+  "mean_closure_hours": 47.76095486111111,
+  "district_key": "QUEENS-03",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 28,
+  "eligible_closed_requests": 28,
+  "mean_closure_hours": 46.47645833333333,
+  "district_key": "QUEENS-05",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 17,
+  "eligible_closed_requests": 17,
+  "mean_closure_hours": 39.743039215686274,
+  "district_key": "STATEN ISLAND-03",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 23,
+  "eligible_closed_requests": 23,
+  "mean_closure_hours": 39.24890096618358,
+  "district_key": "MANHATTAN-07",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 8,
+  "eligible_closed_requests": 8,
+  "mean_closure_hours": 38.50857638888889,
+  "district_key": "MANHATTAN-06",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 3,
+  "eligible_closed_requests": 3,
+  "mean_closure_hours": 38.169074074074075,
+  "district_key": "MANHATTAN-12",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 13,
+  "eligible_closed_requests": 13,
+  "mean_closure_hours": 36.772179487179486,
+  "district_key": "MANHATTAN-03",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 13,
+  "eligible_closed_requests": 13,
+  "mean_closure_hours": 35.674807692307695,
+  "district_key": "QUEENS-06",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 16,
+  "eligible_closed_requests": 16,
+  "mean_closure_hours": 35.34284722222222,
+  "district_key": "STATEN ISLAND-01",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 16,
+  "eligible_closed_requests": 16,
+  "mean_closure_hours": 32.88678819444444,
+  "district_key": "MANHATTAN-08",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 5,
+  "eligible_closed_requests": 5,
+  "mean_closure_hours": 27.338166666666666,
+  "district_key": "QUEENS-04",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 3,
+  "eligible_closed_requests": 3,
+  "mean_closure_hours": 22.368425925925923,
+  "district_key": "BROOKLYN-13",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 8,
+  "eligible_closed_requests": 8,
+  "mean_closure_hours": 19.24076388888889,
+  "district_key": "MANHATTAN-01",
+  "agency_code": "DOT",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 70,
+  "eligible_closed_requests": 70,
+  "mean_closure_hours": 489.9653690476191,
+  "district_key": null,
+  "agency_code": "DOT",
+  "district_unassigned": true,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 107,
+  "eligible_closed_requests": 107,
+  "mean_closure_hours": 7459.2342808930425,
+  "district_key": "QUEENS-14",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 76,
+  "eligible_closed_requests": 72,
+  "mean_closure_hours": 7407.31526234568,
+  "district_key": "QUEENS-08",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 4,
+  "eligible_closed_pct": 94.73684210526315
+},
+{
+  "total_adverse_requests": 69,
+  "eligible_closed_requests": 69,
+  "mean_closure_hours": 6496.821421095008,
+  "district_key": "QUEENS-13",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 58,
+  "eligible_closed_requests": 51,
+  "mean_closure_hours": 5031.6723039215685,
+  "district_key": "QUEENS-11",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 7,
+  "eligible_closed_pct": 87.93103448275862
+},
+{
+  "total_adverse_requests": 19,
+  "eligible_closed_requests": 19,
+  "mean_closure_hours": 4748.814590643275,
+  "district_key": "QUEENS-10",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 95,
+  "eligible_closed_requests": 91,
+  "mean_closure_hours": 4480.206101953602,
+  "district_key": "QUEENS-05",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 4,
+  "eligible_closed_pct": 95.78947368421052
+},
+{
+  "total_adverse_requests": 6,
+  "eligible_closed_requests": 6,
+  "mean_closure_hours": 4257.98125,
+  "district_key": "QUEENS-09",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 29,
+  "eligible_closed_requests": 28,
+  "mean_closure_hours": 4191.865744047619,
+  "district_key": "QUEENS-03",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 96.55172413793103
+},
+{
+  "total_adverse_requests": 56,
+  "eligible_closed_requests": 55,
+  "mean_closure_hours": 4001.0621313131314,
+  "district_key": "QUEENS-12",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 98.21428571428571
+},
+{
+  "total_adverse_requests": 92,
+  "eligible_closed_requests": 91,
+  "mean_closure_hours": 3905.8175763125764,
+  "district_key": "QUEENS-06",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 98.91304347826086
+},
+{
+  "total_adverse_requests": 231,
+  "eligible_closed_requests": 229,
+  "mean_closure_hours": 3733.2877365356626,
+  "district_key": "QUEENS-01",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 2,
+  "eligible_closed_pct": 99.13419913419914
+},
+{
+  "total_adverse_requests": 110,
+  "eligible_closed_requests": 110,
+  "mean_closure_hours": 3456.973090909091,
+  "district_key": "QUEENS-07",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 66,
+  "eligible_closed_requests": 66,
+  "mean_closure_hours": 2411.245627104377,
+  "district_key": "QUEENS-02",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 102,
+  "eligible_closed_requests": 101,
+  "mean_closure_hours": 1581.0325687568757,
+  "district_key": "MANHATTAN-07",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 99.01960784313727
+},
+{
+  "total_adverse_requests": 61,
+  "eligible_closed_requests": 60,
+  "mean_closure_hours": 1021.4763472222222,
+  "district_key": "QUEENS-04",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 98.36065573770492
+},
+{
+  "total_adverse_requests": 18,
+  "eligible_closed_requests": 18,
+  "mean_closure_hours": 950.8103549382716,
+  "district_key": "BRONX-10",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 40,
+  "eligible_closed_requests": 40,
+  "mean_closure_hours": 798.8783333333333,
+  "district_key": "BROOKLYN-06",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 116,
+  "eligible_closed_requests": 116,
+  "mean_closure_hours": 657.8235368773946,
+  "district_key": "BROOKLYN-05",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 273,
+  "eligible_closed_requests": 273,
+  "mean_closure_hours": 654.5422323972324,
+  "district_key": "BROOKLYN-01",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 112,
+  "eligible_closed_requests": 112,
+  "mean_closure_hours": 588.5297718253968,
+  "district_key": "BROOKLYN-10",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 80,
+  "eligible_closed_requests": 80,
+  "mean_closure_hours": 582.5183159722222,
+  "district_key": "BRONX-08",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 82,
+  "eligible_closed_requests": 82,
+  "mean_closure_hours": 570.6835907859079,
+  "district_key": "BRONX-06",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 25,
+  "eligible_closed_requests": 25,
+  "mean_closure_hours": 559.8751333333333,
+  "district_key": "BRONX-02",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 115,
+  "eligible_closed_requests": 114,
+  "mean_closure_hours": 517.7067227095516,
+  "district_key": "MANHATTAN-11",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 99.1304347826087
+},
+{
+  "total_adverse_requests": 32,
+  "eligible_closed_requests": 32,
+  "mean_closure_hours": 489.17200520833336,
+  "district_key": "BROOKLYN-09",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 137,
+  "eligible_closed_requests": 137,
+  "mean_closure_hours": 483.60202757502026,
+  "district_key": "BRONX-07",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 142,
+  "eligible_closed_requests": 142,
+  "mean_closure_hours": 475.90859937402195,
+  "district_key": "BROOKLYN-03",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 4,
+  "eligible_closed_requests": 4,
+  "mean_closure_hours": 472.0863194444445,
+  "district_key": "BROOKLYN-17",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 171,
+  "eligible_closed_requests": 171,
+  "mean_closure_hours": 452.6881124106563,
+  "district_key": "BRONX-04",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 126,
+  "eligible_closed_requests": 126,
+  "mean_closure_hours": 440.94805335097004,
+  "district_key": "BROOKLYN-07",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 47,
+  "eligible_closed_requests": 47,
+  "mean_closure_hours": 439.61688534278966,
+  "district_key": "BROOKLYN-15",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 98,
+  "eligible_closed_requests": 98,
+  "mean_closure_hours": 418.00208049886623,
+  "district_key": "BROOKLYN-16",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 200,
+  "eligible_closed_requests": 200,
+  "mean_closure_hours": 416.2207152777778,
+  "district_key": "BROOKLYN-12",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 87,
+  "eligible_closed_requests": 87,
+  "mean_closure_hours": 414.97826947637293,
+  "district_key": "BROOKLYN-04",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 79,
+  "eligible_closed_requests": 79,
+  "mean_closure_hours": 414.5005414908579,
+  "district_key": "BRONX-09",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 55,
+  "eligible_closed_requests": 55,
+  "mean_closure_hours": 395.1024090909091,
+  "district_key": "BROOKLYN-11",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 84,
+  "eligible_closed_requests": 84,
+  "mean_closure_hours": 385.51324074074074,
+  "district_key": "BROOKLYN-02",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 38,
+  "eligible_closed_requests": 38,
+  "mean_closure_hours": 383.68087719298245,
+  "district_key": "BRONX-01",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 34,
+  "eligible_closed_requests": 34,
+  "mean_closure_hours": 377.41018790849677,
+  "district_key": "BROOKLYN-14",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 142,
+  "eligible_closed_requests": 142,
+  "mean_closure_hours": 375.4469014084507,
+  "district_key": "BROOKLYN-18",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 122,
+  "eligible_closed_requests": 120,
+  "mean_closure_hours": 352.66853240740744,
+  "district_key": "MANHATTAN-02",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 2,
+  "eligible_closed_pct": 98.36065573770492
+},
+{
+  "total_adverse_requests": 25,
+  "eligible_closed_requests": 25,
+  "mean_closure_hours": 346.33723333333336,
+  "district_key": "BROOKLYN-08",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 113,
+  "eligible_closed_requests": 113,
+  "mean_closure_hours": 294.45038348082596,
+  "district_key": "BROOKLYN-13",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 29,
+  "eligible_closed_requests": 29,
+  "mean_closure_hours": 260.98684865900384,
+  "district_key": "BRONX-03",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 13,
+  "eligible_closed_requests": 13,
+  "mean_closure_hours": 214.93301282051283,
+  "district_key": "BRONX-11",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 69,
+  "eligible_closed_requests": 69,
+  "mean_closure_hours": 208.5520692431562,
+  "district_key": "BRONX-05",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 85,
+  "eligible_closed_requests": 85,
+  "mean_closure_hours": 196.02678758169935,
+  "district_key": "MANHATTAN-09",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 17,
+  "eligible_closed_requests": 17,
+  "mean_closure_hours": 191.6543954248366,
+  "district_key": "BRONX-12",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 34,
+  "eligible_closed_requests": 34,
+  "mean_closure_hours": 169.69991013071896,
+  "district_key": "MANHATTAN-08",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 67,
+  "eligible_closed_requests": 66,
+  "mean_closure_hours": 163.4704713804714,
+  "district_key": "MANHATTAN-06",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 98.50746268656717
+},
+{
+  "total_adverse_requests": 94,
+  "eligible_closed_requests": 94,
+  "mean_closure_hours": 149.76695626477542,
+  "district_key": "MANHATTAN-10",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 36,
+  "eligible_closed_requests": 36,
+  "mean_closure_hours": 134.68599537037036,
+  "district_key": "MANHATTAN-04",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 46,
+  "eligible_closed_requests": 46,
+  "mean_closure_hours": 122.97927536231883,
+  "district_key": "MANHATTAN-01",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 148,
+  "eligible_closed_requests": 147,
+  "mean_closure_hours": 121.00426870748298,
+  "district_key": "MANHATTAN-12",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 99.32432432432432
+},
+{
+  "total_adverse_requests": 211,
+  "eligible_closed_requests": 210,
+  "mean_closure_hours": 118.9103425925926,
+  "district_key": "MANHATTAN-03",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 99.52606635071089
+},
+{
+  "total_adverse_requests": 13,
+  "eligible_closed_requests": 13,
+  "mean_closure_hours": 116.44982905982906,
+  "district_key": "MANHATTAN-05",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 84,
+  "eligible_closed_requests": 84,
+  "mean_closure_hours": 100.85843915343915,
+  "district_key": "STATEN ISLAND-03",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 38,
+  "eligible_closed_requests": 38,
+  "mean_closure_hours": 75.35309941520468,
+  "district_key": "STATEN ISLAND-01",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 27,
+  "eligible_closed_requests": 26,
+  "mean_closure_hours": 29.548365384615387,
+  "district_key": "STATEN ISLAND-02",
+  "agency_code": "DPR",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 96.29629629629629
+},
+{
+  "total_adverse_requests": 345,
+  "eligible_closed_requests": 343,
+  "mean_closure_hours": 1924.3023696145126,
+  "district_key": null,
+  "agency_code": "DPR",
+  "district_unassigned": true,
+  "excluded_from_duration": 2,
+  "eligible_closed_pct": 99.42028985507247
+},
+{
+  "total_adverse_requests": 1752,
+  "eligible_closed_requests": 1725,
+  "mean_closure_hours": 172.80250853462158,
+  "district_key": "BRONX-03",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 27,
+  "eligible_closed_pct": 98.45890410958904
+},
+{
+  "total_adverse_requests": 2465,
+  "eligible_closed_requests": 2447,
+  "mean_closure_hours": 167.89851223720657,
+  "district_key": "BRONX-10",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 18,
+  "eligible_closed_pct": 99.26977687626774
+},
+{
+  "total_adverse_requests": 5572,
+  "eligible_closed_requests": 5473,
+  "mean_closure_hours": 155.40542460970013,
+  "district_key": "BROOKLYN-05",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 99,
+  "eligible_closed_pct": 98.22325915290739
+},
+{
+  "total_adverse_requests": 1551,
+  "eligible_closed_requests": 1539,
+  "mean_closure_hours": 145.70780467114287,
+  "district_key": "BRONX-06",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 12,
+  "eligible_closed_pct": 99.22630560928434
+},
+{
+  "total_adverse_requests": 3008,
+  "eligible_closed_requests": 2990,
+  "mean_closure_hours": 138.37344583797844,
+  "district_key": "BROOKLYN-17",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 18,
+  "eligible_closed_pct": 99.40159574468085
+},
+{
+  "total_adverse_requests": 4053,
+  "eligible_closed_requests": 4019,
+  "mean_closure_hours": 131.64135992922508,
+  "district_key": "BRONX-12",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 34,
+  "eligible_closed_pct": 99.16111522329139
+},
+{
+  "total_adverse_requests": 2115,
+  "eligible_closed_requests": 2029,
+  "mean_closure_hours": 118.00353855210557,
+  "district_key": "QUEENS-14",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 86,
+  "eligible_closed_pct": 95.93380614657211
+},
+{
+  "total_adverse_requests": 5918,
+  "eligible_closed_requests": 5878,
+  "mean_closure_hours": 117.59414710218897,
+  "district_key": "BROOKLYN-01",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 40,
+  "eligible_closed_pct": 99.32409597837108
+},
+{
+  "total_adverse_requests": 3522,
+  "eligible_closed_requests": 3492,
+  "mean_closure_hours": 112.53520173094056,
+  "district_key": "BROOKLYN-04",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 30,
+  "eligible_closed_pct": 99.14821124361158
+},
+{
+  "total_adverse_requests": 5790,
+  "eligible_closed_requests": 5713,
+  "mean_closure_hours": 111.20377457844683,
+  "district_key": "BROOKLYN-03",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 77,
+  "eligible_closed_pct": 98.67012089810018
+},
+{
+  "total_adverse_requests": 2014,
+  "eligible_closed_requests": 1979,
+  "mean_closure_hours": 108.1789284711695,
+  "district_key": "BRONX-07",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 35,
+  "eligible_closed_pct": 98.26216484607745
+},
+{
+  "total_adverse_requests": 2408,
+  "eligible_closed_requests": 2364,
+  "mean_closure_hours": 105.3409830325249,
+  "district_key": "BRONX-09",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 44,
+  "eligible_closed_pct": 98.17275747508306
+},
+{
+  "total_adverse_requests": 1742,
+  "eligible_closed_requests": 1689,
+  "mean_closure_hours": 104.04629037563319,
+  "district_key": "BROOKLYN-16",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 53,
+  "eligible_closed_pct": 96.95752009184845
+},
+{
+  "total_adverse_requests": 2015,
+  "eligible_closed_requests": 1986,
+  "mean_closure_hours": 101.88238418932528,
+  "district_key": "BRONX-01",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 29,
+  "eligible_closed_pct": 98.56079404466502
+},
+{
+  "total_adverse_requests": 1545,
+  "eligible_closed_requests": 1509,
+  "mean_closure_hours": 98.90453004197039,
+  "district_key": "BRONX-05",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 36,
+  "eligible_closed_pct": 97.66990291262137
+},
+{
+  "total_adverse_requests": 3389,
+  "eligible_closed_requests": 3352,
+  "mean_closure_hours": 95.04090791567224,
+  "district_key": "MANHATTAN-10",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 37,
+  "eligible_closed_pct": 98.90823251696665
+},
+{
+  "total_adverse_requests": 2780,
+  "eligible_closed_requests": 2766,
+  "mean_closure_hours": 94.78434954205832,
+  "district_key": "BROOKLYN-02",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 14,
+  "eligible_closed_pct": 99.49640287769785
+},
+{
+  "total_adverse_requests": 3279,
+  "eligible_closed_requests": 3210,
+  "mean_closure_hours": 94.11143328141225,
+  "district_key": "BROOKLYN-18",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 69,
+  "eligible_closed_pct": 97.89569990850869
+},
+{
+  "total_adverse_requests": 2858,
+  "eligible_closed_requests": 2826,
+  "mean_closure_hours": 91.6177445545333,
+  "district_key": "BROOKLYN-08",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 32,
+  "eligible_closed_pct": 98.88033589923023
+},
+{
+  "total_adverse_requests": 5689,
+  "eligible_closed_requests": 5630,
+  "mean_closure_hours": 86.51429124728637,
+  "district_key": "STATEN ISLAND-01",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 59,
+  "eligible_closed_pct": 98.96291088064686
+},
+{
+  "total_adverse_requests": 1808,
+  "eligible_closed_requests": 1777,
+  "mean_closure_hours": 86.24971112361658,
+  "district_key": "BRONX-11",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 31,
+  "eligible_closed_pct": 98.28539823008849
+},
+{
+  "total_adverse_requests": 2630,
+  "eligible_closed_requests": 2610,
+  "mean_closure_hours": 83.78034003831418,
+  "district_key": "BROOKLYN-10",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 20,
+  "eligible_closed_pct": 99.23954372623575
+},
+{
+  "total_adverse_requests": 3156,
+  "eligible_closed_requests": 2681,
+  "mean_closure_hours": 82.29919785320568,
+  "district_key": "BRONX-04",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 475,
+  "eligible_closed_pct": 84.94930291508238
+},
+{
+  "total_adverse_requests": 4231,
+  "eligible_closed_requests": 4181,
+  "mean_closure_hours": 82.1384515931861,
+  "district_key": "QUEENS-13",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 50,
+  "eligible_closed_pct": 98.81824627747578
+},
+{
+  "total_adverse_requests": 1026,
+  "eligible_closed_requests": 1017,
+  "mean_closure_hours": 75.21470883863215,
+  "district_key": "BRONX-02",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 9,
+  "eligible_closed_pct": 99.12280701754386
+},
+{
+  "total_adverse_requests": 6023,
+  "eligible_closed_requests": 5884,
+  "mean_closure_hours": 73.41908315393913,
+  "district_key": "QUEENS-12",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 139,
+  "eligible_closed_pct": 97.69217997675577
+},
+{
+  "total_adverse_requests": 2332,
+  "eligible_closed_requests": 2319,
+  "mean_closure_hours": 73.00500035935029,
+  "district_key": "BROOKLYN-09",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 13,
+  "eligible_closed_pct": 99.44253859348198
+},
+{
+  "total_adverse_requests": 1950,
+  "eligible_closed_requests": 1947,
+  "mean_closure_hours": 67.94676040061633,
+  "district_key": "MANHATTAN-06",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 3,
+  "eligible_closed_pct": 99.84615384615385
+},
+{
+  "total_adverse_requests": 5356,
+  "eligible_closed_requests": 5144,
+  "mean_closure_hours": 67.2131109059098,
+  "district_key": "STATEN ISLAND-03",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 212,
+  "eligible_closed_pct": 96.04182225541449
+},
+{
+  "total_adverse_requests": 1716,
+  "eligible_closed_requests": 1704,
+  "mean_closure_hours": 65.04652011606677,
+  "district_key": "BRONX-08",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 12,
+  "eligible_closed_pct": 99.3006993006993
+},
+{
+  "total_adverse_requests": 1473,
+  "eligible_closed_requests": 1470,
+  "mean_closure_hours": 64.8708082010582,
+  "district_key": "MANHATTAN-09",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 3,
+  "eligible_closed_pct": 99.79633401221996
+},
+{
+  "total_adverse_requests": 2453,
+  "eligible_closed_requests": 2445,
+  "mean_closure_hours": 63.269294592138145,
+  "district_key": "MANHATTAN-08",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 8,
+  "eligible_closed_pct": 99.67386873216469
+},
+{
+  "total_adverse_requests": 4801,
+  "eligible_closed_requests": 4753,
+  "mean_closure_hours": 62.84976424246674,
+  "district_key": "QUEENS-01",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 48,
+  "eligible_closed_pct": 99.0002082899396
+},
+{
+  "total_adverse_requests": 2798,
+  "eligible_closed_requests": 2780,
+  "mean_closure_hours": 58.63471632693845,
+  "district_key": "QUEENS-08",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 18,
+  "eligible_closed_pct": 99.3566833452466
+},
+{
+  "total_adverse_requests": 1923,
+  "eligible_closed_requests": 1901,
+  "mean_closure_hours": 57.14947965982816,
+  "district_key": "MANHATTAN-11",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 22,
+  "eligible_closed_pct": 98.85595423816953
+},
+{
+  "total_adverse_requests": 2599,
+  "eligible_closed_requests": 2592,
+  "mean_closure_hours": 56.54187842935528,
+  "district_key": "MANHATTAN-03",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 7,
+  "eligible_closed_pct": 99.73066564063102
+},
+{
+  "total_adverse_requests": 2109,
+  "eligible_closed_requests": 2099,
+  "mean_closure_hours": 54.597977740723096,
+  "district_key": "QUEENS-11",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 10,
+  "eligible_closed_pct": 99.5258416311048
+},
+{
+  "total_adverse_requests": 3842,
+  "eligible_closed_requests": 3793,
+  "mean_closure_hours": 54.542279198523595,
+  "district_key": "BROOKLYN-06",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 49,
+  "eligible_closed_pct": 98.7246225923998
+},
+{
+  "total_adverse_requests": 3107,
+  "eligible_closed_requests": 3039,
+  "mean_closure_hours": 54.17254131475997,
+  "district_key": "STATEN ISLAND-02",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 68,
+  "eligible_closed_pct": 97.81139362729321
+},
+{
+  "total_adverse_requests": 3667,
+  "eligible_closed_requests": 3624,
+  "mean_closure_hours": 53.634871152195245,
+  "district_key": "BROOKLYN-15",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 43,
+  "eligible_closed_pct": 98.8273793291519
+},
+{
+  "total_adverse_requests": 1003,
+  "eligible_closed_requests": 993,
+  "mean_closure_hours": 53.48552310618776,
+  "district_key": "MANHATTAN-01",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 10,
+  "eligible_closed_pct": 99.00299102691925
+},
+{
+  "total_adverse_requests": 3237,
+  "eligible_closed_requests": 3226,
+  "mean_closure_hours": 53.1630777708893,
+  "district_key": "BROOKLYN-12",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 11,
+  "eligible_closed_pct": 99.66017917825147
+},
+{
+  "total_adverse_requests": 2668,
+  "eligible_closed_requests": 2649,
+  "mean_closure_hours": 51.83880615326538,
+  "district_key": "MANHATTAN-12",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 19,
+  "eligible_closed_pct": 99.28785607196401
+},
+{
+  "total_adverse_requests": 3224,
+  "eligible_closed_requests": 3200,
+  "mean_closure_hours": 50.435208940972224,
+  "district_key": "BROOKLYN-11",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 24,
+  "eligible_closed_pct": 99.25558312655087
+},
+{
+  "total_adverse_requests": 3308,
+  "eligible_closed_requests": 3294,
+  "mean_closure_hours": 49.56034380692167,
+  "district_key": "BROOKLYN-07",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 14,
+  "eligible_closed_pct": 99.57678355501814
+},
+{
+  "total_adverse_requests": 4821,
+  "eligible_closed_requests": 4815,
+  "mean_closure_hours": 48.42933102572978,
+  "district_key": "QUEENS-05",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 6,
+  "eligible_closed_pct": 99.8755444928438
+},
+{
+  "total_adverse_requests": 2309,
+  "eligible_closed_requests": 2278,
+  "mean_closure_hours": 47.96405631157936,
+  "district_key": "QUEENS-02",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 31,
+  "eligible_closed_pct": 98.65742745777393
+},
+{
+  "total_adverse_requests": 2647,
+  "eligible_closed_requests": 2639,
+  "mean_closure_hours": 45.73066113005768,
+  "district_key": "MANHATTAN-07",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 8,
+  "eligible_closed_pct": 99.69777106157915
+},
+{
+  "total_adverse_requests": 3736,
+  "eligible_closed_requests": 3731,
+  "mean_closure_hours": 45.68182018523482,
+  "district_key": "MANHATTAN-04",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 5,
+  "eligible_closed_pct": 99.86616702355461
+},
+{
+  "total_adverse_requests": 1306,
+  "eligible_closed_requests": 1288,
+  "mean_closure_hours": 43.91941036922015,
+  "district_key": "BROOKLYN-13",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 18,
+  "eligible_closed_pct": 98.6217457886677
+},
+{
+  "total_adverse_requests": 2938,
+  "eligible_closed_requests": 2895,
+  "mean_closure_hours": 43.55824141239685,
+  "district_key": "QUEENS-10",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 43,
+  "eligible_closed_pct": 98.5364193328795
+},
+{
+  "total_adverse_requests": 2844,
+  "eligible_closed_requests": 2808,
+  "mean_closure_hours": 42.65357975229503,
+  "district_key": "MANHATTAN-05",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 36,
+  "eligible_closed_pct": 98.73417721518987
+},
+{
+  "total_adverse_requests": 4750,
+  "eligible_closed_requests": 4690,
+  "mean_closure_hours": 42.051870705993835,
+  "district_key": "QUEENS-07",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 60,
+  "eligible_closed_pct": 98.73684210526315
+},
+{
+  "total_adverse_requests": 3585,
+  "eligible_closed_requests": 3568,
+  "mean_closure_hours": 41.63368429247633,
+  "district_key": "BROOKLYN-14",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 17,
+  "eligible_closed_pct": 99.5258019525802
+},
+{
+  "total_adverse_requests": 3158,
+  "eligible_closed_requests": 3149,
+  "mean_closure_hours": 39.54008521223669,
+  "district_key": "QUEENS-03",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 9,
+  "eligible_closed_pct": 99.71500949968335
+},
+{
+  "total_adverse_requests": 5294,
+  "eligible_closed_requests": 5290,
+  "mean_closure_hours": 38.97124936988028,
+  "district_key": "MANHATTAN-02",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 4,
+  "eligible_closed_pct": 99.92444276539479
+},
+{
+  "total_adverse_requests": 2515,
+  "eligible_closed_requests": 2502,
+  "mean_closure_hours": 36.767063016253665,
+  "district_key": "QUEENS-09",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 13,
+  "eligible_closed_pct": 99.4831013916501
+},
+{
+  "total_adverse_requests": 1612,
+  "eligible_closed_requests": 1588,
+  "mean_closure_hours": 29.39092954100196,
+  "district_key": "QUEENS-04",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 24,
+  "eligible_closed_pct": 98.51116625310173
+},
+{
+  "total_adverse_requests": 1616,
+  "eligible_closed_requests": 1612,
+  "mean_closure_hours": 28.222717466225532,
+  "district_key": "QUEENS-06",
+  "agency_code": "DSNY",
+  "district_unassigned": false,
+  "excluded_from_duration": 4,
+  "eligible_closed_pct": 99.75247524752476
+},
+{
+  "total_adverse_requests": 2486,
+  "eligible_closed_requests": 2411,
+  "mean_closure_hours": 417.57495068897185,
+  "district_key": null,
+  "agency_code": "DSNY",
+  "district_unassigned": true,
+  "excluded_from_duration": 75,
+  "eligible_closed_pct": 96.98310539018503
+},
+{
+  "total_adverse_requests": 23,
+  "eligible_closed_requests": 23,
+  "mean_closure_hours": 3436.603091787439,
+  "district_key": "MANHATTAN-01",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 145,
+  "eligible_closed_requests": 145,
+  "mean_closure_hours": 2471.7491877394637,
+  "district_key": "MANHATTAN-02",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 306,
+  "eligible_closed_requests": 306,
+  "mean_closure_hours": 2196.276771060276,
+  "district_key": "MANHATTAN-03",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 345,
+  "eligible_closed_requests": 341,
+  "mean_closure_hours": 2145.4659962528513,
+  "district_key": "MANHATTAN-08",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 4,
+  "eligible_closed_pct": 98.84057971014492
+},
+{
+  "total_adverse_requests": 171,
+  "eligible_closed_requests": 170,
+  "mean_closure_hours": 1960.2518970588235,
+  "district_key": "MANHATTAN-06",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 99.41520467836257
+},
+{
+  "total_adverse_requests": 209,
+  "eligible_closed_requests": 207,
+  "mean_closure_hours": 1892.8731387546966,
+  "district_key": "MANHATTAN-04",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 2,
+  "eligible_closed_pct": 99.04306220095694
+},
+{
+  "total_adverse_requests": 373,
+  "eligible_closed_requests": 373,
+  "mean_closure_hours": 1676.6934122728626,
+  "district_key": "MANHATTAN-07",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 383,
+  "eligible_closed_requests": 379,
+  "mean_closure_hours": 1650.48361330988,
+  "district_key": "MANHATTAN-11",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 4,
+  "eligible_closed_pct": 98.9556135770235
+},
+{
+  "total_adverse_requests": 755,
+  "eligible_closed_requests": 747,
+  "mean_closure_hours": 1417.5555272943625,
+  "district_key": "MANHATTAN-10",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 8,
+  "eligible_closed_pct": 98.94039735099338
+},
+{
+  "total_adverse_requests": 147,
+  "eligible_closed_requests": 147,
+  "mean_closure_hours": 1397.289045729403,
+  "district_key": "MANHATTAN-05",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 213,
+  "eligible_closed_requests": 213,
+  "mean_closure_hours": 1345.0738093375066,
+  "district_key": "QUEENS-05",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 501,
+  "eligible_closed_requests": 500,
+  "mean_closure_hours": 1302.300223888889,
+  "district_key": "MANHATTAN-09",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 99.8003992015968
+},
+{
+  "total_adverse_requests": 332,
+  "eligible_closed_requests": 332,
+  "mean_closure_hours": 1283.7087700803213,
+  "district_key": "QUEENS-01",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 804,
+  "eligible_closed_requests": 799,
+  "mean_closure_hours": 1238.0894875538868,
+  "district_key": "MANHATTAN-12",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 5,
+  "eligible_closed_pct": 99.37810945273633
+},
+{
+  "total_adverse_requests": 34,
+  "eligible_closed_requests": 34,
+  "mean_closure_hours": 1171.2604411764707,
+  "district_key": "QUEENS-11",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 126,
+  "eligible_closed_requests": 125,
+  "mean_closure_hours": 1135.9879422222223,
+  "district_key": "QUEENS-02",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 99.20634920634922
+},
+{
+  "total_adverse_requests": 307,
+  "eligible_closed_requests": 307,
+  "mean_closure_hours": 1076.2505492218604,
+  "district_key": "BROOKLYN-04",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 218,
+  "eligible_closed_requests": 217,
+  "mean_closure_hours": 1073.2372171018944,
+  "district_key": "BRONX-02",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 99.54128440366972
+},
+{
+  "total_adverse_requests": 169,
+  "eligible_closed_requests": 167,
+  "mean_closure_hours": 1072.5648087159016,
+  "district_key": "QUEENS-09",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 2,
+  "eligible_closed_pct": 98.81656804733728
+},
+{
+  "total_adverse_requests": 76,
+  "eligible_closed_requests": 76,
+  "mean_closure_hours": 1058.4588925438597,
+  "district_key": "QUEENS-10",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 195,
+  "eligible_closed_requests": 195,
+  "mean_closure_hours": 1047.2332735042735,
+  "district_key": "BRONX-10",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 323,
+  "eligible_closed_requests": 318,
+  "mean_closure_hours": 1039.494250524109,
+  "district_key": "BRONX-09",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 5,
+  "eligible_closed_pct": 98.45201238390094
+},
+{
+  "total_adverse_requests": 504,
+  "eligible_closed_requests": 504,
+  "mean_closure_hours": 1039.2351840828924,
+  "district_key": "BROOKLYN-03",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 218,
+  "eligible_closed_requests": 218,
+  "mean_closure_hours": 1023.4968246687054,
+  "district_key": "QUEENS-06",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 192,
+  "eligible_closed_requests": 190,
+  "mean_closure_hours": 997.4267295321638,
+  "district_key": "BROOKLYN-02",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 2,
+  "eligible_closed_pct": 98.95833333333334
+},
+{
+  "total_adverse_requests": 356,
+  "eligible_closed_requests": 355,
+  "mean_closure_hours": 971.2313153364631,
+  "district_key": "BRONX-12",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 99.71910112359551
+},
+{
+  "total_adverse_requests": 414,
+  "eligible_closed_requests": 413,
+  "mean_closure_hours": 946.3509960990045,
+  "district_key": "BRONX-03",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 99.7584541062802
+},
+{
+  "total_adverse_requests": 231,
+  "eligible_closed_requests": 231,
+  "mean_closure_hours": 933.9483104858105,
+  "district_key": "QUEENS-07",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 205,
+  "eligible_closed_requests": 204,
+  "mean_closure_hours": 922.1001906318083,
+  "district_key": "QUEENS-03",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 99.51219512195122
+},
+{
+  "total_adverse_requests": 374,
+  "eligible_closed_requests": 373,
+  "mean_closure_hours": 918.9803872505213,
+  "district_key": "BRONX-01",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 99.73262032085562
+},
+{
+  "total_adverse_requests": 66,
+  "eligible_closed_requests": 66,
+  "mean_closure_hours": 910.254515993266,
+  "district_key": "STATEN ISLAND-02",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 100,
+  "eligible_closed_requests": 100,
+  "mean_closure_hours": 880.9619861111112,
+  "district_key": "STATEN ISLAND-03",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 473,
+  "eligible_closed_requests": 472,
+  "mean_closure_hours": 879.1783709981169,
+  "district_key": "BROOKLYN-01",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 99.78858350951374
+},
+{
+  "total_adverse_requests": 223,
+  "eligible_closed_requests": 223,
+  "mean_closure_hours": 876.0514175386148,
+  "district_key": "QUEENS-12",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 199,
+  "eligible_closed_requests": 199,
+  "mean_closure_hours": 854.3966401451703,
+  "district_key": "QUEENS-04",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 237,
+  "eligible_closed_requests": 235,
+  "mean_closure_hours": 852.1244243498817,
+  "district_key": "BROOKLYN-16",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 2,
+  "eligible_closed_pct": 99.15611814345992
+},
+{
+  "total_adverse_requests": 479,
+  "eligible_closed_requests": 477,
+  "mean_closure_hours": 838.9681691125087,
+  "district_key": "BROOKLYN-08",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 2,
+  "eligible_closed_pct": 99.58246346555325
+},
+{
+  "total_adverse_requests": 249,
+  "eligible_closed_requests": 247,
+  "mean_closure_hours": 836.6974887539361,
+  "district_key": "BRONX-11",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 2,
+  "eligible_closed_pct": 99.19678714859438
+},
+{
+  "total_adverse_requests": 584,
+  "eligible_closed_requests": 581,
+  "mean_closure_hours": 809.3773063683306,
+  "district_key": "BRONX-07",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 3,
+  "eligible_closed_pct": 99.48630136986301
+},
+{
+  "total_adverse_requests": 587,
+  "eligible_closed_requests": 585,
+  "mean_closure_hours": 750.9431761633429,
+  "district_key": "BRONX-05",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 2,
+  "eligible_closed_pct": 99.65928449744463
+},
+{
+  "total_adverse_requests": 286,
+  "eligible_closed_requests": 284,
+  "mean_closure_hours": 712.9037617370892,
+  "district_key": "QUEENS-08",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 2,
+  "eligible_closed_pct": 99.3006993006993
+},
+{
+  "total_adverse_requests": 227,
+  "eligible_closed_requests": 227,
+  "mean_closure_hours": 682.8050611845325,
+  "district_key": "BROOKLYN-06",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 156,
+  "eligible_closed_requests": 156,
+  "mean_closure_hours": 664.7981160968661,
+  "district_key": "STATEN ISLAND-01",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 380,
+  "eligible_closed_requests": 380,
+  "mean_closure_hours": 660.0193450292397,
+  "district_key": "BROOKLYN-05",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 205,
+  "eligible_closed_requests": 205,
+  "mean_closure_hours": 639.9416314363143,
+  "district_key": "BROOKLYN-10",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 450,
+  "eligible_closed_requests": 449,
+  "mean_closure_hours": 624.7554417223461,
+  "district_key": "BRONX-06",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 99.77777777777777
+},
+{
+  "total_adverse_requests": 418,
+  "eligible_closed_requests": 417,
+  "mean_closure_hours": 614.1532547295496,
+  "district_key": "BROOKLYN-09",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 99.76076555023924
+},
+{
+  "total_adverse_requests": 59,
+  "eligible_closed_requests": 59,
+  "mean_closure_hours": 608.4200706214689,
+  "district_key": "QUEENS-13",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 469,
+  "eligible_closed_requests": 469,
+  "mean_closure_hours": 578.1080306799337,
+  "district_key": "BROOKLYN-17",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 134,
+  "eligible_closed_requests": 134,
+  "mean_closure_hours": 572.5586712271974,
+  "district_key": "BROOKLYN-18",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 129,
+  "eligible_closed_requests": 129,
+  "mean_closure_hours": 553.8721813092162,
+  "district_key": "BROOKLYN-13",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 247,
+  "eligible_closed_requests": 247,
+  "mean_closure_hours": 549.0170332883491,
+  "district_key": "BROOKLYN-15",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 149,
+  "eligible_closed_requests": 149,
+  "mean_closure_hours": 544.5098061148396,
+  "district_key": "QUEENS-14",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 236,
+  "eligible_closed_requests": 236,
+  "mean_closure_hours": 518.3480084745763,
+  "district_key": "BRONX-08",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 272,
+  "eligible_closed_requests": 272,
+  "mean_closure_hours": 484.3544148284314,
+  "district_key": "BROOKLYN-11",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 255,
+  "eligible_closed_requests": 254,
+  "mean_closure_hours": 481.87686023622047,
+  "district_key": "BROOKLYN-12",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 99.6078431372549
+},
+{
+  "total_adverse_requests": 678,
+  "eligible_closed_requests": 673,
+  "mean_closure_hours": 450.42043998679213,
+  "district_key": "BROOKLYN-14",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 5,
+  "eligible_closed_pct": 99.26253687315634
+},
+{
+  "total_adverse_requests": 339,
+  "eligible_closed_requests": 337,
+  "mean_closure_hours": 440.6296983184966,
+  "district_key": "BROOKLYN-07",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 2,
+  "eligible_closed_pct": 99.41002949852508
+},
+{
+  "total_adverse_requests": 2111,
+  "eligible_closed_requests": 2111,
+  "mean_closure_hours": 371.2453905468709,
+  "district_key": "BRONX-04",
+  "agency_code": "HPD",
+  "district_unassigned": false,
+  "excluded_from_duration": 0,
+  "eligible_closed_pct": 100
+},
+{
+  "total_adverse_requests": 69,
+  "eligible_closed_requests": 68,
+  "mean_closure_hours": 1446.7710212418299,
+  "district_key": null,
+  "agency_code": "HPD",
+  "district_unassigned": true,
+  "excluded_from_duration": 1,
+  "eligible_closed_pct": 98.55072463768117
+}]

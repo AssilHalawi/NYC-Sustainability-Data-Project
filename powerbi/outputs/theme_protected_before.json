@@ -1,0 +1,7 @@
+{
+  "powerbi/connections.m": "679da6f802a2eeccbdf34c961bd0b3c690a411a09115ba053a11392c66ca494f",
+  "powerbi/measures.dax": "9ea4f700366e1ecc014fb7ef30828a73d1b60017db09f998540bd96185ba1d45",
+  "powerbi/NYC_Waste_Management.pbix": "01b8b6045987a31996bf2eebfd5a9bb65ffa1ad98f263fc9d63e2d223bcc14e0",
+  "powerbi/outputs/connections_before_folder_source.m": "0d7acdbb482f59305921a2c37cac4cd07e185dd9eb75417f7fb1df6734592a0c",
+  "integration/integration.py": "d26417c71a9f47874c6e5849d8a9408fec829451e01263fca3fed44fa60c0864"
+}

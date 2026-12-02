@@ -1,0 +1,6 @@
+scenario,start_inclusive,end_exclusive,monthly_sum,independent_count,exact_match
+all_dsny,2022-01-01T00:00:00,2026-11-01T00:00:00,1554026,1554026,True
+direct_cross_agency,2022-01-01T00:00:00,2026-11-01T00:00:00,981327,981327,True
+direct_plus_indirect,2022-01-01T00:00:00,2026-11-01T00:00:00,1241571,1241571,True
+conservative_review,2022-01-01T00:00:00,2026-11-01T00:00:00,1900344,1900344,True
+recommended_direct_plus_demand,2022-01-01T00:00:00,2026-11-01T00:00:00,1051360,1051360,True

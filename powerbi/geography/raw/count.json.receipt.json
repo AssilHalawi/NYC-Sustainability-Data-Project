@@ -1,0 +1,10 @@
+{
+  "url": "https://data.cityofnewyork.us/resource/5crt-au7u.json?%24select=count%28%2A%29",
+  "retrieved_utc": "2026-11-28T17:12:09.134378+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=utf-8",
+  "etag": "\"aW5kaWEuMzY1OTlfMl8yMThUR0dZdlAtOHV6NVBLcGFjREVFY0d2a3dFUQ-B6woCHGSBIxSMEUEpO0mokJWAVY--gzip--gzip\"",
+  "last_modified": "Mon, 02 Nov 2026 19:39:57 GMT",
+  "bytes": 17,
+  "sha256": "1850c2b4b333ed962be90de56cecdc386a50a7a04f6b3d6a5e7f1e64e8091a00"
+}

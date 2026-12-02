@@ -1,0 +1,26 @@
+period,scenario,start_inclusive,end_exclusive,count_from_monthly_groups
+2020 onward,all_dsny,2020-01-01,2026-11-01T00:00:00,2564083
+2020 onward,direct_cross_agency,2020-01-01,2026-11-01T00:00:00,1292923
+2020 onward,direct_plus_indirect,2020-01-01,2026-11-01T00:00:00,2223144
+2020 onward,conservative_review,2020-01-01,2026-11-01T00:00:00,3025610
+2020 onward,recommended_direct_plus_demand,2020-01-01,2026-11-01T00:00:00,1964188
+2022 onward,all_dsny,2022-01-01,2026-11-01T00:00:00,1554026
+2022 onward,direct_cross_agency,2022-01-01,2026-11-01T00:00:00,981327
+2022 onward,direct_plus_indirect,2022-01-01,2026-11-01T00:00:00,1241571
+2022 onward,conservative_review,2022-01-01,2026-11-01T00:00:00,1900344
+2022 onward,recommended_direct_plus_demand,2022-01-01,2026-11-01T00:00:00,1051360
+2023 onward,all_dsny,2023-01-01,2026-11-01T00:00:00,1248777
+2023 onward,direct_cross_agency,2023-01-01,2026-11-01T00:00:00,802283
+2023 onward,direct_plus_indirect,2023-01-01,2026-11-01T00:00:00,962578
+2023 onward,conservative_review,2023-01-01,2026-11-01T00:00:00,1523796
+2023 onward,recommended_direct_plus_demand,2023-01-01,2026-11-01T00:00:00,815121
+2024 onward,all_dsny,2024-01-01,2026-11-01T00:00:00,946748
+2024 onward,direct_cross_agency,2024-01-01,2026-11-01T00:00:00,593070
+2024 onward,direct_plus_indirect,2024-01-01,2026-11-01T00:00:00,700618
+2024 onward,conservative_review,2024-01-01,2026-11-01T00:00:00,1146120
+2024 onward,recommended_direct_plus_demand,2024-01-01,2026-11-01T00:00:00,596625
+Most recent complete year,all_dsny,2025-01-01,2026-01-01T00:00:00,326780
+Most recent complete year,direct_cross_agency,2025-01-01,2026-01-01T00:00:00,210613
+Most recent complete year,direct_plus_indirect,2025-01-01,2026-01-01T00:00:00,245798
+Most recent complete year,conservative_review,2025-01-01,2026-01-01T00:00:00,392433
+Most recent complete year,recommended_direct_plus_demand,2025-01-01,2026-01-01T00:00:00,211554

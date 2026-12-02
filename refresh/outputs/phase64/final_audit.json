@@ -1,0 +1,31 @@
+{
+  "status": "pass",
+  "isolated_database_tests": 28,
+  "acquisition_regression_tests": 32,
+  "code_sha256": {
+    "refresh/database_updates.py": "215f62558022070a5335f1e8c712a36651bb4dd08bd2096c2629a06cd1cc41e0",
+    "refresh/test_database_updates.py": "f6cc40b29bb402b4c0355fbeb071206ce7e57053927517708d4f473820dafcc9",
+    "integration/integration.py": "d0d8f4124863c2ba1d69d55ccb0b0fbc9a7711741ed57e226e143281dd860f0d"
+  },
+  "unchanged_preexisting_files": 667,
+  "intentional_existing_changes": [
+    "integration/integration.py",
+    "refresh/README.md"
+  ],
+  "ready_journals_independently_verified": 16,
+  "pending_states_kept_unauthorized": 2,
+  "servers_stopped": true,
+  "actual_databases_accessed": false,
+  "full_volume_deployment_verified": false,
+  "original_raw_clean_pbix_and_prior_evidence_unchanged": true,
+  "source_indexes": [
+    {
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    }
+  ],
+  "accounting_note": "Count rechecked after final README rewrite; previous closure count was measured immediately before that intentional documentation change.",
+  "final_source_archive": "final_source_and_receipts_corrected.zip"
+}

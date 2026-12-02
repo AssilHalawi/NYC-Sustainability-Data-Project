@@ -1,0 +1,11 @@
+{
+  "address": [
+    "127.0.0.1",
+    55433
+  ],
+  "dbpath": "C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\mongodb\\test-db",
+  "indexes": [
+    "_id_"
+  ],
+  "version": "9.0.4"
+}

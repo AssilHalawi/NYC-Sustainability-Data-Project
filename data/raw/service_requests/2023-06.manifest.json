@@ -1,0 +1,10 @@
+{
+  "month": "2023-06",
+  "rows": 20553,
+  "bytes": 24841970,
+  "sha256": "c7b8b0468ac536f15c3cc06a09ee4f71d11ce2db75c101c6c23b377e788b0567",
+  "source_count_before": 20553,
+  "source_count_after": 20553,
+  "scope_sha256": "f309807ab597e8aacf73e2e58c07f21beb05cf725f277b315a5ab44f57e2fcb1",
+  "validated_utc": "2026-11-25T21:19:34.386048+00:00"
+}

@@ -1,0 +1,1747 @@
+agency,complaint_type,descriptor,n
+3-1-1,Noise - Commercial,Loud Music/Party,1
+DCA,Consumer Complaint,Amusement Ride,8
+DCA,Consumer Complaint,Arcade,8
+DCA,Consumer Complaint,Auction House/Auctioneer,7
+DCA,Consumer Complaint,Bingo Hall,2
+DCA,Consumer Complaint,"Bodega, Deli, or Convenience Store",3
+DCA,Consumer Complaint,Bodega/Deli/Supermarket,3740
+DCA,Consumer Complaint,Booting Company,15
+DCA,Consumer Complaint,Car Dealer - Used,450
+DCA,Consumer Complaint,Car Rental,66
+DCA,Consumer Complaint,Car Wash,212
+DCA,Consumer Complaint,Cell Phone Store,31
+DCA,Consumer Complaint,Debt Collection Agency,70
+DCA,Consumer Complaint,Disabled Device Dealer,6
+DCA,Consumer Complaint,Domestic Employee,3
+DCA,Consumer Complaint,Door to Door Sales,19
+DCA,Consumer Complaint,Dry Cleaner,96
+DCA,Consumer Complaint,Electronics Repair Store,66
+DCA,Consumer Complaint,Electronics Store,32
+DCA,Consumer Complaint,Employment Agency,120
+DCA,Consumer Complaint,Financial Education Network,1
+DCA,Consumer Complaint,For-profit College,34
+DCA,Consumer Complaint,Funeral Home,28
+DCA,Consumer Complaint,Furniture Store,331
+DCA,Consumer Complaint,Gaming Cafe,7
+DCA,Consumer Complaint,Garage/Parking Lot,375
+DCA,Consumer Complaint,Gas Station,182
+DCA,Consumer Complaint,Going Out of Business,3
+DCA,Consumer Complaint,Grocery Store,2
+DCA,Consumer Complaint,Home Heating Oil Company,21
+DCA,Consumer Complaint,Home Improvement Contractor,236
+DCA,Consumer Complaint,Horse Drawn Carriage,5
+DCA,Consumer Complaint,Hotel,132
+DCA,Consumer Complaint,Immigration Services,6
+DCA,Consumer Complaint,Jewelry Appraiser,9
+DCA,Consumer Complaint,Laundry,317
+DCA,Consumer Complaint,Locksmith,39
+DCA,Consumer Complaint,Mail Order,69
+DCA,Consumer Complaint,Newsstand,11
+DCA,Consumer Complaint,Other,464
+DCA,Consumer Complaint,Pawn Broker,55
+DCA,Consumer Complaint,Pedicab,13
+DCA,Consumer Complaint,Pool/Billiard Hall,3
+DCA,Consumer Complaint,Pregnancy Services Center,5
+DCA,Consumer Complaint,Process Server,8
+DCA,Consumer Complaint,Professional Photographer,1
+DCA,Consumer Complaint,Public Event,2
+DCA,Consumer Complaint,Rental Hall,85
+DCA,Consumer Complaint,Restaurant,259
+DCA,Consumer Complaint,Retail Store,17563
+DCA,Consumer Complaint,Scale Dealer/Repairer,24
+DCA,Consumer Complaint,Scrap Metal Processor,9
+DCA,Consumer Complaint,Secondhand Dealer,27
+DCA,Consumer Complaint,Sidewalk Cafe,1705
+DCA,Consumer Complaint,Spanish Speaking Business,1
+DCA,Consumer Complaint,Stoop Line,200
+DCA,Consumer Complaint,Storage Warehouse,65
+DCA,Consumer Complaint,Street Fair Vendor,39
+DCA,Consumer Complaint,Tax Preparer,113
+DCA,Consumer Complaint,Ticket Broker,17
+DCA,Consumer Complaint,Tour Company,24
+DCA,Consumer Complaint,Tow Truck Company,329
+DCA,Consumer Complaint,Travel Agency,126
+DCA,Consumer Complaint,Used Gun Dealer,4
+DCA,Consumer Complaint,Utility Company,1
+DCA,Consumer Complaint,Vocational or Trade School,1
+DCWP,Consumer Complaint,Airline,12
+DCWP,Consumer Complaint,Amusement Ride,16
+DCWP,Consumer Complaint,Arcade,44
+DCWP,Consumer Complaint,Art Supply Store,43
+DCWP,Consumer Complaint,Auction House/Auctioneer,35
+DCWP,Consumer Complaint,Auction House or Auctioneer,29
+DCWP,Consumer Complaint,Automated Employment Decision Tool Use,11
+DCWP,Consumer Complaint,Bail Bond Agent,26
+DCWP,Consumer Complaint,"Barber Shop, Beauty Salon, or Nail Salon",1144
+DCWP,Consumer Complaint,Bingo Hall,20
+DCWP,Consumer Complaint,"Bodega, Deli, or Convenience Store",5107
+DCWP,Consumer Complaint,Bodega/Deli/Supermarket,3149
+DCWP,Consumer Complaint,Booting Company,607
+DCWP,Consumer Complaint,Cabaret,1
+DCWP,Consumer Complaint,Car Dealer - Used,2295
+DCWP,Consumer Complaint,Carpet and Flooring Business,43
+DCWP,Consumer Complaint,Car Rental,975
+DCWP,Consumer Complaint,Car Wash,4701
+DCWP,Consumer Complaint,Catering Establishment,55
+DCWP,Consumer Complaint,Cell Phone Store,1424
+DCWP,Consumer Complaint,"Clothing, Shoe, or Accessories Store",1314
+DCWP,Consumer Complaint,Construction Labor Provider,261
+DCWP,Consumer Complaint,Dealer in Products for the Disabled,214
+DCWP,Consumer Complaint,Debt Collection Agency,651
+DCWP,Consumer Complaint,Department Store or Megastore,644
+DCWP,Consumer Complaint,Disabled Device Dealer,42
+DCWP,Consumer Complaint,Domestic Employee,43
+DCWP,Consumer Complaint,Domestic Worker Employment Agency,7
+DCWP,Consumer Complaint,Door to Door Sales,94
+DCWP,Consumer Complaint,Drug Store or Pharmacy,1413
+DCWP,Consumer Complaint,Dry Cleaner,928
+DCWP,Consumer Complaint,E-Cigarette Sales,1176
+DCWP,Consumer Complaint,Electronics,53
+DCWP,Consumer Complaint,Electronics or Appliance Repair,267
+DCWP,Consumer Complaint,Electronics Repair Store,273
+DCWP,Consumer Complaint,Electronics Store,1937
+DCWP,Consumer Complaint,Employment Agency,822
+DCWP,Consumer Complaint,Entertainment Venue,1
+DCWP,Consumer Complaint,Financial Education Network,3
+DCWP,Consumer Complaint,For-profit College,127
+DCWP,Consumer Complaint,For-Profit College or University,87
+DCWP,Consumer Complaint,Funeral Home,207
+DCWP,Consumer Complaint,Furniture Store,2307
+DCWP,Consumer Complaint,Games of Chance,91
+DCWP,Consumer Complaint,Gaming Cafe,29
+DCWP,Consumer Complaint,Garage or Parking Lot,3521
+DCWP,Consumer Complaint,Garage/Parking Lot,2713
+DCWP,Consumer Complaint,Gas Station,1063
+DCWP,Consumer Complaint,Gas Station Convenience Store,376
+DCWP,Consumer Complaint,Gas Station Pumps,806
+DCWP,Consumer Complaint,General Vendor,218
+DCWP,Consumer Complaint,"Gift, Novelty, or Souvenir Store",215
+DCWP,Consumer Complaint,Going Out of Business,6
+DCWP,Consumer Complaint,Grocery Store,19
+DCWP,Consumer Complaint,Hardware Store,189
+DCWP,Consumer Complaint,Home Appliance Store,345
+DCWP,Consumer Complaint,Home Heating Oil Company,218
+DCWP,Consumer Complaint,Home Improvement Contractor,3800
+DCWP,Consumer Complaint,Horse-Drawn Cab,61
+DCWP,Consumer Complaint,Horse Drawn Carriage,38
+DCWP,Consumer Complaint,Hotel,573
+DCWP,Consumer Complaint,Hotel or Motel,1539
+DCWP,Consumer Complaint,Immigration Services,65
+DCWP,Consumer Complaint,Immigration Services Provider,72
+DCWP,Consumer Complaint,Jewelry Appraiser,30
+DCWP,Consumer Complaint,Jewelry Store,241
+DCWP,Consumer Complaint,Landlord or Real Estate Agent,843
+DCWP,Consumer Complaint,Laundromat,1578
+DCWP,Consumer Complaint,Laundry,1066
+DCWP,Consumer Complaint,Locksmith,363
+DCWP,Consumer Complaint,Mail Order,248
+DCWP,Consumer Complaint,Micromobility Device Store,29
+DCWP,Consumer Complaint,Mobile Food Vendor,8277
+DCWP,Consumer Complaint,Movie Theater,50
+DCWP,Consumer Complaint,Moving Company,187
+DCWP,Consumer Complaint,Newsstand,206
+DCWP,Consumer Complaint,Office Supply or Stationery Store,48
+DCWP,Consumer Complaint,Online or Mail Order,291
+DCWP,Consumer Complaint,Other,2290
+DCWP,Consumer Complaint,Other Store (Non-Food),6933
+DCWP,Consumer Complaint,Pawnbroker,183
+DCWP,Consumer Complaint,Pawn Broker,100
+DCWP,Consumer Complaint,Pedicab,794
+DCWP,Consumer Complaint,Pest Control Services,2
+DCWP,Consumer Complaint,Pet Store,94
+DCWP,Consumer Complaint,Photographic Services,3
+DCWP,Consumer Complaint,Pool/Billiard Hall,5
+DCWP,Consumer Complaint,Pool or Billiard Room,8
+DCWP,Consumer Complaint,Pregnancy Services Center,16
+DCWP,Consumer Complaint,Printing Services,7
+DCWP,Consumer Complaint,Process Server,201
+DCWP,Consumer Complaint,Professional Photographer,4
+DCWP,Consumer Complaint,Public Event,5
+DCWP,Consumer Complaint,Publishing Company,3
+DCWP,Consumer Complaint,Rental Hall,144
+DCWP,Consumer Complaint,Residential Rental Agency,402
+DCWP,Consumer Complaint,Restaurant,5251
+DCWP,Consumer Complaint,Retail Store,13528
+DCWP,Consumer Complaint,Scale Dealer or Repairer,58
+DCWP,Consumer Complaint,Scale Dealer/Repairer,140
+DCWP,Consumer Complaint,Scrap Metal Processor,139
+DCWP,Consumer Complaint,Secondhand Dealer,270
+DCWP,Consumer Complaint,Self-Storage Facility,42
+DCWP,Consumer Complaint,Shipping Company,430
+DCWP,Consumer Complaint,Sidewalk Cafe,20
+DCWP,Consumer Complaint,"Smoking, Cigar, or Vape Store",442
+DCWP,Consumer Complaint,Spanish Speaking Business,5
+DCWP,Consumer Complaint,Stoop Line,1467
+DCWP,Consumer Complaint,Stoop Line Stand,3253
+DCWP,Consumer Complaint,Storage Warehouse,1028
+DCWP,Consumer Complaint,Street Fair Vendor,2535
+DCWP,Consumer Complaint,Supermarket or Grocery Store,4101
+DCWP,Consumer Complaint,Tax Preparation Services,242
+DCWP,Consumer Complaint,Tax Preparer,468
+DCWP,Consumer Complaint,Third-Party Food Delivery Service,436
+DCWP,Consumer Complaint,Ticket Broker,110
+DCWP,Consumer Complaint,Ticket Seller,290
+DCWP,Consumer Complaint,Tobacco Sales,3573
+DCWP,Consumer Complaint,Tour Bus,114
+DCWP,Consumer Complaint,Tour Company,120
+DCWP,Consumer Complaint,Tour Guide,215
+DCWP,Consumer Complaint,Tow Truck Company,7748
+DCWP,Consumer Complaint,Travel Agency,423
+DCWP,Consumer Complaint,Used Car Dealer,2116
+DCWP,Consumer Complaint,Used Goods Dealer,403
+DCWP,Consumer Complaint,Used Gun Dealer,4
+DCWP,Consumer Complaint,Utility Company,1
+DCWP,Consumer Complaint,Vendor,7650
+DCWP,Consumer Complaint,Vocational or Trade School,10
+DCWP,Consumer Complaint,Wholesale Food Market,99
+DEP,Air Quality,Air: Dust,18
+DEP,Air Quality,"Air: Dust, Construction/Demolition (AE4)",6934
+DEP,Air Quality,"Air: Dust, Other (Use Comments) (AE5)",1189
+DEP,Air Quality,Air: Odor/Fumes,108
+DEP,Air Quality,"Air: Odor/Fumes, Dry Cleaners (AD1)",41
+DEP,Air Quality,"Air: Odor/Fumes, Other (Use Comments) (AD6)",19
+DEP,Air Quality,"Air: Odor/Fumes, Restaurant (AD2)",4350
+DEP,Air Quality,"Air: Odor/Fumes, Vehicle Idling (AD3)",37095
+DEP,Air Quality,"Air: Odor, Nail Salon (AD8)",640
+DEP,Air Quality,"Air: Odor, Sweet From Unknown Source (AZ1)",349
+DEP,Air Quality,Air: Other Air Problem (Use Comments) (AZZ),2063
+DEP,Air Quality,Air: Smoke,44
+DEP,Air Quality,"Air: Smoke, Chimney or vent (AS1)",4798
+DEP,Air Quality,"Air: Smoke, Other (Use Comments) (AA5)",1
+DEP,Air Quality,"Air: Smoke, Vehicular (AA4)",5809
+DEP,Air Quality,Asbestos Disturbance,534
+DEP,Air Quality,Chimney/Vent Smoke,191
+DEP,Air Quality,Dry Cleaner Odor,7
+DEP,Air Quality,Dust,75
+DEP,Air Quality,Dust from Construction,553
+DEP,Air Quality,Nail Salon Odor,37
+DEP,Air Quality,Other Air Problem,101
+DEP,Air Quality,Restaurant Odor,447
+DEP,Air Quality,Sweet Odor From Unknown Source,29
+DEP,Air Quality,Vehicle Exhaust Smoke,201
+DEP,Air Quality,Vehicle Idling Odor,2135
+DEP,Asbestos,Asbestos Complaint (B1),5681
+DEP,Dry Weather Discharge,From Outfall,9
+DEP,Green Infrastructure,Rain Garden,426
+DEP,Hazardous Material,Chemical Odor,572
+DEP,Hazardous Material,Chemical Safety,62
+DEP,Hazardous Material,Chemical Safety/Storage,46
+DEP,Hazardous Material,Chemical Spill,214
+DEP,Hazardous Material,Oil Spill Large,141
+DEP,Hazardous Material,Oil Spill Small,43
+DEP,Hazardous Materials,Chemical Odor (HD1),7225
+DEP,Hazardous Materials,Chemical Spill/Release (HA1),2184
+DEP,Hazardous Materials,Natural Gas Leak *For Dep Internal Use Only* (HF1),1
+DEP,Hazardous Materials,Oil Spill On Street,4
+DEP,Hazardous Materials,"Oil Spill On Street, Large (HQL)",1626
+DEP,Hazardous Materials,"Oil Spill On Street, Small (HQS)",780
+DEP,Hazardous Materials,Unsafe Chemical,2
+DEP,Hazardous Materials,"Unsafe Chemical, Abandoned (HC2)",750
+DEP,Hazardous Materials,"Unsafe Chemical, Storage (HC1)",617
+DEP,Industrial Waste,Chemical Spill,45
+DEP,Industrial Waste,Chemical Spill (IAC),341
+DEP,Industrial Waste,Color,27
+DEP,Industrial Waste,Concrete,92
+DEP,Industrial Waste,Concrete In Catch Basin (IEA),1055
+DEP,Industrial Waste,Gasoline Spill,19
+DEP,Industrial Waste,Gasoline Spill (IAA),61
+DEP,Industrial Waste,Grease,116
+DEP,Industrial Waste,Grease In Sewer/Catch Basin (IDG),1161
+DEP,Industrial Waste,Natural Gas In Sewer/Catch Basin (IFB),1
+DEP,Industrial Waste,Odor,111
+DEP,Industrial Waste,Odor In Sewer/Catch Basin (ICB),460
+DEP,Industrial Waste,Oil Spill Into Basin/Sewer - Large (IABL),273
+DEP,Industrial Waste,Oil Spill Into Basin/Sewer - Small (IABS),106
+DEP,Industrial Waste,Oil Spill Large,21
+DEP,Industrial Waste,Oil Spill Small,14
+DEP,Industrial Waste,OTHER INDUSTRIAL WASTE PROBLEM (USE COMMENTS) FOR DEP INTERNAL USE ONLY (IZ),221
+DEP,Industrial Waste,Sewage,8
+DEP,Industrial Waste,Wastewater,118
+DEP,Industrial Waste,Wastewater Into Catch Basin (IEB),1289
+DEP,Industrial Waste,Waterway-Color (IHD),184
+DEP,Industrial Waste,Waterway-Floatables (IHC),3
+DEP,Industrial Waste,Waterway-Oil/Gasoline (IHB),2
+DEP,Industrial Waste,Waterway-Sewage (IHA),132
+DEP,Internal Code,"Air: Odor/Fumes, Other (Use Comments)-For Dep Internal Use Only (YAD6)",1
+DEP,Internal Code,"Air: Odor/Fumes, Restaurant - For Dep Internal Use Only (YAD2)",1
+DEP,Internal Code,"Air: Smoke, Other (Use Comments)- For Dep Internal Use Only (YAA5)",1
+DEP,Internal Code,NOISE: AIR CONDITION/VENTILATION EQUIPMENT - FOR DEP INTERNAL USE ONLY (YNV1),2
+DEP,Internal Code,Noise: Construction Before/After Hours - For Dep Internal Use Only (YNM1),1
+DEP,Internal Code,Noise: Construction Equipment - For Dep Internal Use Only (YNC1),4
+DEP,Internal Code,Noise: Loud Music/Nighttime(Mark Date And Time) - For Dep Internal Use Only (YNP1),1
+DEP,Internal Code,Noise: Other Noise Sources (Use Comments) - For Dep Internal Use Only (YNZZ),7
+DEP,Internal Code,REPORTABLE DISCHARGE EVENT (FOR DEP INTERNAL USE ONLY),1
+DEP,Lead,Lead Kit,6038
+DEP,Lead,Lead Kit Request (Residential) (L10),83767
+DEP,Noise,Air Conditioner/Ventilation,1794
+DEP,Noise,Alarm,2602
+DEP,Noise,Animal Other Than Dog,143
+DEP,Noise,Boat,383
+DEP,Noise,Construction,9779
+DEP,Noise,Construction Equipment,2931
+DEP,Noise,Dog,3137
+DEP,Noise,Ice Cream Truck,403
+DEP,Noise,Jackhammer,1001
+DEP,Noise,Lawn Care Equipment,904
+DEP,Noise,Manufacturing Business/Plant,758
+DEP,Noise,Noise,120
+DEP,Noise,Noise: air condition/ventilation equipment (NV1),27584
+DEP,Noise,Noise: Alarms (NR3),36219
+DEP,Noise,"Noise, Barking Dog (NR5)",47088
+DEP,Noise,Noise: Boat(Engine,12
+DEP,Noise,"Noise: Boat(Engine,Music,Etc) (NR10)",2652
+DEP,Noise,Noise: Construction Before/After Hours (NM1),128667
+DEP,Noise,Noise: Construction Equipment (NC1),49362
+DEP,Noise,"Noise, Ice Cream Truck (NR4)",9615
+DEP,Noise,Noise: Jack Hammering (NC2),16004
+DEP,Noise,Noise:  lawn care equipment (NCL),6999
+DEP,Noise,Noise: Loud Music/Daytime (Mark Date And Time) (NN1),6
+DEP,Noise,Noise: Loud Music From Siebel System - For Dep Internal Use Only (NP21),2
+DEP,Noise,Noise: Manufacturing Noise (NK1),2979
+DEP,Noise,"Noise, Other Animals (NR6)",1897
+DEP,Noise,Noise: Other Noise Sources (Use Comments) (NZZ),141
+DEP,Noise,Noise: Private Carting Noise (NQ1),5538
+DEP,Noise,Noise: Vehicle (NR2),6
+DEP,Noise,Private Garbage Truck,462
+DEP,Plant,DRY WEATHER DISCHARGE - DWD,65
+DEP,Plant,Plants- Noise Related Problems (PN1),29
+DEP,Plant,Plants- Odor Related Problems (PO1),852
+DEP,Sewer,Catch Basin Clogged/Flooding (Use Comments) (SC),44222
+DEP,Sewer,Catch Basin Connection Broken *Dep Internal Use Only* (SC5),34
+DEP,Sewer,Catch Basin Grating Missing (SA4),1224
+DEP,Sewer,Catch Basin Search (SC2),4988
+DEP,Sewer,Catch Basin Sunken/Damaged/Raised (SC1),8434
+DEP,Sewer,Culvert Blocked/Needs Cleaning (SE),3748
+DEP,Sewer,DAMAGE STRUCTURE/RAILING (SRGDM),61
+DEP,Sewer,Defective/Missing Curb Piece (SC4),1776
+DEP,Sewer,Highway Flooding (SH),530
+DEP,Sewer,Manhole Cover Broken/Making Noise (SB),38
+DEP,Sewer,Manhole Cover Missing (Emergency) (SA3),6484
+DEP,Sewer,Manhole Overflow (Use Comments) (SA1),5933
+DEP,Sewer,Manhole Sunken/Damaged/Raised (SB1),52
+DEP,Sewer,Other Sewer Problem (Use Comments) (SZZ),3172
+DEP,Sewer,Plate Missing/Moved-Exposing Hole (SB4),2
+DEP,Sewer,Plate Noisy/Sunken/Raised (SB5),1
+DEP,Sewer,RAIN GARDEN DEBRIS (GIRGD),1385
+DEP,Sewer,RAIN GARDEN DEBRIS (SRGDBR),472
+DEP,Sewer,RAIN GARDEN FLOODING (SRGFLD),108
+DEP,Sewer,RAIN GARDEN PLANTING (GIRGP),455
+DEP,Sewer,RAIN GARDEN STRUCTURE (GIRGS),336
+DEP,Sewer,Sewer Backup (Use Comments) (SA),75647
+DEP,Sewer,Sewer Break (SBR),23
+DEP,Sewer,Sewer Odor (SA2),8467
+DEP,Sewer,Street Cave-In *Dep Internal Use Only* (SG1),25
+DEP,Sewer,Street Flooding (SJ),21362
+DEP,Sewer Maintenance,Backup,6012
+DEP,Sewer Maintenance,Catch Basin Clogged,5355
+DEP,Sewer Maintenance,Catch Basin Grate Missing,153
+DEP,Sewer Maintenance,Catch Basin Search,783
+DEP,Sewer Maintenance,Catch Basin Sunken,1189
+DEP,Sewer Maintenance,Culvert,343
+DEP,Sewer Maintenance,Curb Piece,180
+DEP,Sewer Maintenance,Flooding on Highway,100
+DEP,Sewer Maintenance,Flooding on Street,3149
+DEP,Sewer Maintenance,Manhole Cover Missing,830
+DEP,Sewer Maintenance,Manhole Overflow,1448
+DEP,Sewer Maintenance,Odor,1104
+DEP,SRDE,,4
+DEP,SRGOVG,,3
+DEP,Waste Water Treatment Plant,Noise,5
+DEP,Waste Water Treatment Plant,Odor,146
+DEP,Water Conservation,Fire Hydrant,521
+DEP,Water Conservation,Hose,23
+DEP,Water Conservation,Illegal Air Conditioning During Drought (CJO),1
+DEP,Water Conservation,Illegal Use Of A Hydrant (CIN),11473
+DEP,Water Conservation,Illegal Use Of Hose - Other (CCO),207
+DEP,Water Conservation,Illegal Use Of Hose - Private Residence,81
+DEP,Water Conservation,Illegal Use Of Hose - Private Residence (CCR),176
+DEP,Water Conservation,OTHER WATER WASTE PROBLEM (USE COMMENTS) FOR DEP INTERNAL USE ONLY (CZ),3
+DEP,Water Conservation,Roof Tank,54
+DEP,Water Conservation,Rooftank Leak Or Overflow (CKO),581
+DEP,Water Conservation,Wasting Faucets,2
+DEP,Water Conservation,"Wasting Faucets,Sinks,Etc., Private Residence (CA1)",40
+DEP,Water Conservation,"Wasting Faucets,Sinks,Flushometer,Urinal,Etc. - Other (CWO)",953
+DEP,Water Conservation,"Wasting Faucets,Sinks,Flushometer,Urinal,Etc. - Private Residence (CWR)",1251
+DEP,Water Conservation,Water Meter Broken/Leaking,527
+DEP,Water Conservation,Water Meter Broken/Leaking - Other (CMO),2662
+DEP,Water Conservation,Water Meter Broken/Leaking - Private Residence (CMR),8810
+DEP,Water Conservation,Water Meter Missing/Stolen,25
+DEP,Water Conservation,Water Meter Stolen/Missing - Other (CLO),83
+DEP,Water Conservation,Water Meter Stolen/Missing - Private Residence (CLR),258
+DEP,Water Conservation,Water Waste,107
+DEP,Water Maintenance,Dirty Water,3814
+DEP,Water Maintenance,Fire Hydrant Defective,1228
+DEP,Water Maintenance,Fire Hydrant Emergency,2215
+DEP,Water Maintenance,Fire Hydrant Fender Request,70
+DEP,Water Maintenance,Fire Hydrant Leaking,2672
+DEP,Water Maintenance,Fire Hydrant Leaning/Missing,785
+DEP,Water Maintenance,Fire Hydrant Lock Installation,2
+DEP,Water Maintenance,Fire Hydrant Lock Removal,1
+DEP,Water Maintenance,Fire Hydrant Open Request,1
+DEP,Water Maintenance,Fire Hydrant Running,5144
+DEP,Water Maintenance,Fire Hydrant Running Full,3480
+DEP,Water Maintenance,Fire Hydrant Valve Box,131
+DEP,Water Maintenance,High Water Pressure,11
+DEP,Water Maintenance,Leak,4047
+DEP,Water Maintenance,Low Pressure,461
+DEP,Water Maintenance,No Water,1140
+DEP,Water Maintenance,Water in Basement,719
+DEP,Water Maintenance,Water Main Break,2248
+DEP,Water Quality,Bwso Referral To Water Quality (For Dep Internal Use Only) (QBWSO),8
+DEP,Water Quality,"Clear Water With Organisms (Insects, Worms) (QE2)",119
+DEP,Water Quality,Clear Water With Other Particles (Use Comments) (QEZ),745
+DEP,Water Quality,Clear With Insects/Worms,5
+DEP,Water Quality,Clear With Particles,63
+DEP,Water Quality,Cloudy/Milky,47
+DEP,Water Quality,Cloudy Or Milky,1
+DEP,Water Quality,"Cloudy Or Milky, Other (Use Comments) (QBZ)",352
+DEP,Water Quality,Cloudy Or Milky Water (QB1),525
+DEP,Water Quality,Defective Sampling Station,8
+DEP,Water Quality,Defective Water Sampling Station (QSS),121
+DEP,Water Quality,Drinking Water Information,38
+DEP,Water Quality,Grease/Oil,15
+DEP,Water Quality,No Sampling Required,2
+DEP,Water Quality,"No Sampling Required, Requested Information (QG2)",672
+DEP,Water Quality,Odor/Taste,335
+DEP,Water Quality,"Oil, Grease In Water (QD1)",183
+DEP,Water Quality,Other Water Problem (Use Comments) (QZZ),8
+DEP,Water Quality,Taste/Odor,9
+DEP,Water Quality,"Taste/Odor, Bitter/Metallic (QA3)",1102
+DEP,Water Quality,"Taste/Odor, Chemical (QA2)",955
+DEP,Water Quality,"Taste/Odor, Chlorine (QA1)",760
+DEP,Water Quality,"Taste/Odor, Musty/Stale (QA4)",2071
+DEP,Water Quality,"Taste/Odor, Sewer (QA5)",757
+DEP,Water Quality,unknown odor/taste in drinking water (QA6),1361
+DEP,Water System,Caps & Chains Missing-Fire Dept Use Only (WKMC),2
+DEP,Water System,Defective Street Cut (WZZ1),8
+DEP,Water System,Defective Valve (For Dep Internal Use Only) (WV1),1
+DEP,Water System,Dirty Water (WE),59434
+DEP,Water System,Excessive Water In Basement (WEFB),6182
+DEP,Water System,Fire Hydrant Emergency (FHE),44321
+DEP,Water System,High Water Pressure (WHP),295
+DEP,Water System,Hydrant Defective (WC2),13476
+DEP,Water System,Hydrant Knocked Over/Missing (WC),8293
+DEP,Water System,Hydrant Leaking (WC1),36358
+DEP,Water System,Hydrant Locking Device Request (Use Comments) (WC5),2250
+DEP,Water System,Hydrant Running Full (WA4),66316
+DEP,Water System,Hydrant Running (WC3),64881
+DEP,Water System,Hyd Valve Box Cover Missing (WV2),1739
+DEP,Water System,Hyd Valve Box Defective - See Comments *For Dep Use Only* (WV3),2
+DEP,Water System,installation of hydrant side post (WHFP),244
+DEP,Water System,Leak (Use Comments) (WA2),60484
+DEP,Water System,LOW WATER PRESSURE - WLWP,9142
+DEP,Water System,Manhole Cover Broken/Making Noise *For Dep Internal Use Only* (WF1),1
+DEP,Water System,Manhole Cover Missing (Emergency) For Dep Internal Use Only (WF),10
+DEP,Water System,Manhole Sunken/Damaged/Raised *For Dep Internal Use Only* (WF2),1
+DEP,Water System,No Water (WNW),18817
+DEP,Water System,Other Water Problem (Use Comments) (WZZ),1987
+DEP,Water System,Possible Water Main Break (Use Comments) (WA1),26532
+DEP,Water System,Remove Hydrant Locking Device (WC6),61
+DEP,Water System,Request To Open A Hydrant (WC4),25
+DEP,ZTESTINT,ZTESTINT,6
+DEP,ZTESTINT,,1
+DFTA,Home Delivered Meal Complaint,N/A,12
+DFTA,Home Delivered Meal - Missed Delivery,N/A,2593
+DHS,Encampment,N/A,67924
+DHS,Encampment,,1
+DHS,Homeless Person Assistance,Chronic,17102
+DHS,Homeless Person Assistance,N/A,23547
+DHS,Homeless Person Assistance,Non-Chronic,46893
+DHS,Homeless Person Assistance,,158503
+DHS,Homeless Street Condition,N/A,1
+DOB,AHV Inspection Unit,After Hours Work - With An AHV Permit,907
+DOB,BEST/Site Safety,Demolition - Unsafe,2285
+DOB,BEST/Site Safety,Safety Netting/Guard Rails - Damaged/Inadequate/None (Over 6 Stories/75 Feet),716
+DOB,Boiler,Defective,26
+DOB,Boiler,No Permit/Not Registered,5
+DOB,Boiler,Not Working,10
+DOB,Boilers,Boiler - Defective/Inoperative/No Permit,22386
+DOB,Boilers,Boiler - Fumes/Smoke/Carbon Monoxide,1
+DOB,Borough Office,Construction Enforcement Work Order (DOB),14
+DOB,Borough Office,Restroom Non-Complaince With Local Law 79/16,185
+DOB,Building Condition,Commercial,19
+DOB,Building Condition,Residential,1
+DOB,Building Marshals office,Illegal Activity,4
+DOB,Building Marshals office,Unlicensed/Illegal/Improper Work In Progress,13
+DOB,Building Marshal's Office,Tenant Safety - Failure To Post/Distribute,4
+DOB,Building Marshal's Office,Tenant Safety Inspection,21
+DOB,Building Marshal's Office,Work Without Permits Watch List Compliance,1
+DOB,Building/Use,Illegal. Commercial Use In Resident Zone,10989
+DOB,Building/Use,Illegal Conversion Of Residential Building/Space,94460
+DOB,Building/Use,No Certificate Of Occupancy/Illegal/Contrary To CO,14345
+DOB,Building/Use,SRO - Illegal Work/No Permit/Change In Occupancy/Use,4483
+DOB,Building/Use,Zoning - Non-Conforming/Illegal Vehicle Storage,11557
+DOB,Construction Safety Enforcement,CSC - Monitoring Tracking,2110
+DOB,Construction Safety Enforcement,CSE - Sweep,2
+DOB,Construction Safety Enforcement,CSE - Tracking Compliance,17
+DOB,COVID-19 Non-essential Construction,Construction,7322
+DOB,Cranes and Derricks,Crane/Suspension Scaffold - No Permit/License/Cert./Unsafe/Illegal,602
+DOB,Dept of Investigations,Integrity Complaint Referral,187
+DOB,DOB Posted Notice or Order,Vacate Order,5
+DOB,Electrical,Con Edison Referral,1
+DOB,Electrical,Electrical Enforcement Work Order (DOB),1
+DOB,Electrical,Electrical Wiring Defective/Exposed,14540
+DOB,Elevator,Accident - Elevator,1
+DOB,Elevator,Amusement Ride Accident/Incident,1
+DOB,Elevator,Elevator - Dangerous Condition/Shaft Open/Unguarded,3
+DOB,Elevator,Elevator - Multiple Devices On Property,48292
+DOB,Elevator,Elevator - Single Device On Property/No Alternate Service,78674
+DOB,Emergency Response Team (ERT),After Hours Work - Illegal,21197
+DOB,Emergency Response Team (ERT),Lights From Parking Lot Shining On Building,2307
+DOB,Executive Inspections,Enforcement Work Order (DOB),9
+DOB,Facade Insp Safety Pgm,Facades Uunit Complaince Inspection,2
+DOB,Facades,Facade (LL11/98)- Unsafe Notification,3
+DOB,Forensic Engineering,Retaining Wall Tracking Complaint,1
+DOB,General Construction/Plumbing,Adjacent Buildings Not Protected,6376
+DOB,General Construction/Plumbing,Building Permit - None,69506
+DOB,General Construction/Plumbing,Building Shaking/Vibrating/Structural Stability,20902
+DOB,General Construction/Plumbing,"Building - Vacant, Open And Unguarded",7886
+DOB,General Construction/Plumbing,Cons - Contrary/Beyond Approved Plans/Permits,21382
+DOB,General Construction/Plumbing,Construction - Change Grade/Watercourse,1359
+DOB,General Construction/Plumbing,Curb Cut/Driveway/Carport - Illegal,17476
+DOB,General Construction/Plumbing,Debris - Excessive,9285
+DOB,General Construction/Plumbing,Debris - Falling Or In Danger Of Falling,6465
+DOB,General Construction/Plumbing,Deck Inspection,50
+DOB,General Construction/Plumbing,Demolition - No Permit,13
+DOB,General Construction/Plumbing,Egress - Doors Locked/Blocked/Improper/No Secondary Means,11141
+DOB,General Construction/Plumbing,Excavation Undermining Adjacent Building,1025
+DOB,General Construction/Plumbing,Failure to Comply with Vacate Order,1518
+DOB,General Construction/Plumbing,Failure To Maintain,5923
+DOB,General Construction/Plumbing,Fence - None/Inadequate,12990
+DOB,General Construction/Plumbing,Illegal Conversion Of Commercial Bldg/Space To Other Uses,1450
+DOB,General Construction/Plumbing,Inadequate Support Shoring,142
+DOB,General Construction/Plumbing,Landmark Bldg - Illegal Work,610
+DOB,General Construction/Plumbing,Material Storage - Unsafe,269
+DOB,General Construction/Plumbing,Posted Notice Or Order Removed/Tampered With,2276
+DOB,General Construction/Plumbing,Safety Inspection-Retaining Walls (May 2005),94
+DOB,General Construction/Plumbing,Safety Netting/Guard Rails - Damaged/Inadequate/None (6 Stories/75 Feet Or Less),1221
+DOB,General Construction/Plumbing,Safety Netting - None,1
+DOB,General Construction/Plumbing,Sidewalk Shed/Pipe Scafford - Inadequate Defective/None,21960
+DOB,General Construction/Plumbing,Site Conditions Endangering Workers,9138
+DOB,General Construction/Plumbing,Smoking Ban - Smoking on Construction Site,171
+DOB,General Construction/Plumbing,"Smoking Signs - ""No Smoking"" Signs Not Observed on Construction Site",91
+DOB,General Construction/Plumbing,Structural Stability Impacted - New Building Under Construction,567
+DOB,General Construction/Plumbing,Vent/Exhaust - Illegal/Improper,7711
+DOB,General Construction/Plumbing,Wall/Retaining Wall - Bulging/Cracked,3052
+DOB,General Construction/Plumbing,Working Contrary To Stop Work Order,14097
+DOB,Investigations and Discipline (IAD),Electrical - Unlicensed/Illegal/Improper Work In Progress,11
+DOB,Investigations and Discipline (IAD),Investigative Inspection,2894
+DOB,Investigations and Discipline (IAD),Plumbing Work - Unlicensed/Illegal/Improper Work In Progress,1255
+DOB,Miscellaneous Categories,Inspection Work Order (DOB),21
+DOB,Plumbing,Failure To Retain Water/Improper Drainage- (LL103/89),8406
+DOB,Plumbing,Gas Hook-Up/Piping - Illegal Or Defective,2906
+DOB,Plumbing,Plumbing-Defective/Leaking/Not Maintained,4059
+DOB,Plumbing,Plumbing Work - Illegal/No Permit/Standpipe/Sprinkler,4945
+DOB,Plumbing,Sprinkler System - Inadequate,858
+DOB,Quality of Life,Illegal Conversion No Access Follow - UP,1
+DOB,Real Time Enforcement,Local Law 188/17 Compliance Inspections - Active,2
+DOB,Real Time Enforcement,Work Without A Permit - Occupied Multiple Dwelling,34430
+DOB,Scaffold Safety,Suspended (Hanging) Scaffolds - No Pmt/Lic/Dangerous/Accident,1155
+DOB,Special Natural Area District (SNAD),Illegal Tree Removal/Topo. Change in SNAD,326
+DOB,Special Operations,Semi-Annual Homeless Shelter Inspection: Plumbing,1
+DOB,Special Operations,Special Operations Compliance Inspection,225
+DOB,Special Projects Inspection Team (SPIT),Adult Establishment,2036
+DOB,Special Projects Inspection Team (SPIT),Advertising Sign/Billboard/Posters/Flexible Fabric - Illegal,2975
+DOB,Special Projects Inspection Team (SPIT),Contrary To LL 58/87(Handicapped Access),19
+DOB,Special Projects Inspection Team (SPIT),Illegal Conversion Of Manufacturing/Industrial Space,206
+DOB,Special Projects Inspection Team (SPIT),Illegal Hotel Rooms In Residential Building,14525
+DOB,Special Projects Inspection Team (SPIT),Privately Owned Public Space/Non-Compliance,1780
+DOB,Special Projects Inspection Team (SPIT),Sign/Awning/Marquee - Illegal/No Permit,4871
+DOB,Special Projects Inspection Team (SPIT),Sign - In Danger Of Falling,449
+DOB,Stalled Sites,Stalled Construction Site,1
+DOB,Sustainability Enforcement,Sustainability Enforcement Work Order,1
+DOB,Unstable Building,Leaning,25
+DOB,Unstable Building,Shaking/Vibrating,60
+DOB,Water Drainage,Drain/Pipe Clogged,136
+DOE,School Maintenance,Air Conditioning Problem,1382
+DOE,School Maintenance,Asbestos,41
+DOE,School Maintenance,Broken Fence,48
+DOE,School Maintenance,Broken Lock,43
+DOE,School Maintenance,Broken Water Fountain,69
+DOE,School Maintenance,Broken Window,26
+DOE,School Maintenance,Graffiti,167
+DOE,School Maintenance,Heating Problem,1391
+DOE,School Maintenance,Lack of Supplies,109
+DOE,School Maintenance,Leaky Roof,59
+DOE,School Maintenance,Other School Condition,1535
+DOE,School Maintenance,Plumbing Problem,318
+DOE,School Maintenance,Poison Ivy,23
+DOE,School Maintenance,Rodents/Mice,1576
+DOE,School Maintenance,Snow/Ice,514
+DOE,School Maintenance,Unclean Condition,1482
+DOHMH,Animal Facility - No Permit,N/A,719
+DOHMH,Asbestos,N/A,3830
+DOHMH,ASBESTOS,N/A,1
+DOHMH,Beach/Pool/Sauna Complaint,Beach/Pool/Sauna Unpermitted,43
+DOHMH,Beach/Pool/Sauna Complaint,Beach/Pool Water,527
+DOHMH,Beach/Pool/Sauna Complaint,Facility Maintenance,558
+DOHMH,Beach/Pool/Sauna Complaint,Indoor Pool Over Capacity,19
+DOHMH,Beach/Pool/Sauna Complaint,Safety Equipment/Signs,309
+DOHMH,Bottled Water,Color,3
+DOHMH,Bottled Water,Illness/Injury,6
+DOHMH,Bottled Water,Odor,5
+DOHMH,Bottled Water,Other (Explain Below),19
+DOHMH,Bottled Water,Sediment,9
+DOHMH,Bottled Water,Taste,14
+DOHMH,Building Drinking Water Tank,Broken or Defective,30
+DOHMH,Building Drinking Water Tank,Unsanitary Condition,252
+DOHMH,Calorie Labeling,Failure to Post Calorie Information,58
+DOHMH,Construction Lead Dust,Coming into Apartment,2033
+DOHMH,Construction Lead Dust,Common Areas and Apartment,2399
+DOHMH,Construction Lead Dust,In Common Areas,2586
+DOHMH,Cooling Tower,Broken/Defective,111
+DOHMH,Cooling Tower,Unsanitary Condition,101
+DOHMH,Day Care,Day Care Facility,9588
+DOHMH,Day Care,Other,225
+DOHMH,Day Care,Summer Camp,676
+DOHMH,Day Care,Unlicensed Day Care,62
+DOHMH,Drinking Water,Illness Caused by Drinking Water,2094
+DOHMH,Face Covering Violation,Mandate Not Enforced,1799
+DOHMH,Food Establishment,Allergy Information,292
+DOHMH,Food Establishment,Bare Hands in Contact w/ Food,5457
+DOHMH,Food Establishment,Dishwashing/Utensils,582
+DOHMH,Food Establishment,Facility Construction,501
+DOHMH,Food Establishment,Food Contains Foreign Object,2883
+DOHMH,Food Establishment,Food Contaminated,4447
+DOHMH,Food Establishment,Food Preparation Location,879
+DOHMH,Food Establishment,Food Protection,1583
+DOHMH,Food Establishment,Food Spoiled,6314
+DOHMH,Food Establishment,Food Temperature,2071
+DOHMH,Food Establishment,Food Worker Activity,475
+DOHMH,Food Establishment,Food Worker Hygiene,2968
+DOHMH,Food Establishment,Food Worker Illness,310
+DOHMH,Food Establishment,Handwashing,620
+DOHMH,Food Establishment,Kitchen/Food Prep Area,2617
+DOHMH,Food Establishment,Letter Grading,4892
+DOHMH,Food Establishment,Lighting,25
+DOHMH,Food Establishment,Milk Not Pasteurized,16
+DOHMH,Food Establishment,No Permit or License,3724
+DOHMH,Food Establishment,Odor,1986
+DOHMH,Food Establishment,Permit/License/Certificate,687
+DOHMH,Food Establishment,Pesticide,178
+DOHMH,Food Establishment,Pet/Animal,5687
+DOHMH,Food Establishment,Plumbing,193
+DOHMH,Food Establishment,Rodents/Insects/Garbage,25260
+DOHMH,Food Establishment,Sewage,232
+DOHMH,Food Establishment,Sign,63
+DOHMH,Food Establishment,Sodium Warning,33
+DOHMH,Food Establishment,Toilet Facility,2077
+DOHMH,Food Establishment,Toxic Chemical/Material,192
+DOHMH,Food Establishment,Ventilation,280
+DOHMH,Food Establishment,Water,148
+DOHMH,Food Poisoning,1 or 2,15244
+DOHMH,Food Poisoning,3 or More,3258
+DOHMH,Harboring Bees/Wasps,Beekeeping - Honeybees,411
+DOHMH,Harboring Bees/Wasps,Bees/Wasps - Not a beekeper,2695
+DOHMH,Illegal Animal Kept as Pet,Farm Animal,553
+DOHMH,Illegal Animal Kept as Pet,Ferret,42
+DOHMH,Illegal Animal Kept as Pet,Iguana,11
+DOHMH,Illegal Animal Kept as Pet,Monkey,56
+DOHMH,Illegal Animal Kept as Pet,Other,777
+DOHMH,Illegal Animal Kept as Pet,Rooster,2193
+DOHMH,Illegal Animal Kept as Pet,Snake,141
+DOHMH,Illegal Animal Kept as Pet,Turtle Under 4 inches Long,23
+DOHMH,Illegal Animal Sold,Farm Animal,53
+DOHMH,Illegal Animal Sold,Ferret,5
+DOHMH,Illegal Animal Sold,Iguana,1
+DOHMH,Illegal Animal Sold,Monkey,13
+DOHMH,Illegal Animal Sold,Other,284
+DOHMH,Illegal Animal Sold,Rooster,13
+DOHMH,Illegal Animal Sold,Snake,27
+DOHMH,Illegal Animal Sold,Turtle Under 4 inches Long,271
+DOHMH,Indoor Air Quality,Chemical Vapors/Gases/Odors,17153
+DOHMH,Indoor Air Quality,Dry Cleaning Vapors (PERC),218
+DOHMH,Indoor Air Quality,Dust from construction,1
+DOHMH,Indoor Air Quality,Dust from Construction,4975
+DOHMH,Indoor Air Quality,Human Feces,1136
+DOHMH,Indoor Air Quality,N/A,3
+DOHMH,Indoor Air Quality,Other (Explain Below),8255
+DOHMH,Indoor Air Quality,Sewage Odor,7746
+DOHMH,Indoor Air Quality,Unsafe Mold Cleanup,495
+DOHMH,Indoor Air Quality,Ventilation,10076
+DOHMH,Indoor Sewage,Sewage Leak,3522
+DOHMH,Indoor Sewage,Sewage Odor,861
+DOHMH,Lifeguard,Absent,75
+DOHMH,Lifeguard,Inattentive,66
+DOHMH,Lifeguard,Not Certified,21
+DOHMH,Lifeguard,Too Few on Duty,31
+DOHMH,Mobile Food Vendor,Equipment,3453
+DOHMH,Mobile Food Vendor,Food Source/Protection,5522
+DOHMH,Mobile Food Vendor,Food Temperature,1722
+DOHMH,Mobile Food Vendor,Food Worker Activity,4825
+DOHMH,Mobile Food Vendor,Garbage,361
+DOHMH,Mobile Food Vendor,Insects / Pests,1567
+DOHMH,Mobile Food Vendor,Milk/Dairy Products,61
+DOHMH,Mobile Food Vendor,Permit/License/Certificate,4957
+DOHMH,Mobile Food Vendor,Placement,1149
+DOHMH,Mobile Food Vendor,Plumbing,414
+DOHMH,Mobile Food Vendor,Smoke/Odor,2801
+DOHMH,Mold,Loft Building,221
+DOHMH,Mold,N/A,1
+DOHMH,Mold,Public Complaint - Comm Location,2003
+DOHMH,Mold,Workplace - 10 or Less Staff,5
+DOHMH,MOLD,N/A,1
+DOHMH,Mosquitoes,Large Number of Mosquitoes,2993
+DOHMH,Non-Residential Heat,Inadequate or No Heat,6635
+DOHMH,Peeling Paint,Peeling Paint Inside Home,124
+DOHMH,Pet Sale,Animals Sold From Residence,237
+DOHMH,Pet Sale,Cat Sold,21
+DOHMH,Pet Sale,Dog Sold,38
+DOHMH,Pet Sale,Illegal Animal Sold,15
+DOHMH,Pet Sale,Inadequate Care,51
+DOHMH,Pet Sale,No Animal Handling Certificate,9
+DOHMH,Pet Sale,No Permit,21
+DOHMH,Pet Sale,Unsanitary Conditions,36
+DOHMH,Pet Shop,Dogs or Cats Not Sold,291
+DOHMH,Pet Shop,Dogs or Cats Sold,586
+DOHMH,Poison Ivy,N/A,986
+DOHMH,Private School Vaccine Mandate Non-Compliance,Staff Not Vaccinated,219
+DOHMH,Radioactive Material,Contamination Risk,74
+DOHMH,Radioactive Material,Material Stored Improperly,15
+DOHMH,Radioactive Material,User Unlicensed,20
+DOHMH,Rodent,Condition Attracting Rodents,45970
+DOHMH,Rodent,Mouse Sighting,17469
+DOHMH,Rodent,Rat Sighting,155226
+DOHMH,Rodent,Rodent Bite - PCS Only,56
+DOHMH,Rodent,Signs of Rodents,26937
+DOHMH,Smoking,Cigarette Vending Machine,50
+DOHMH,Smoking,Flavored Tobacco,131
+DOHMH,Smoking,Shisha,62
+DOHMH,Smoking,Smoking Violation,15472
+DOHMH,Smoking or Vaping,Allowed in Smoke Free Area,17133
+DOHMH,Smoking or Vaping,Ashtray in Smoke-Free Area,41
+DOHMH,Smoking or Vaping,Cigarette Vending Machine,1
+DOHMH,Smoking or Vaping,Flavored Tobacco,4
+DOHMH,Smoking or Vaping,Sign Inadequate,197
+DOHMH,Smoking or Vaping,Workplace Policy Not Provided or Inadequate,27
+DOHMH,Standing Water,Basement,114
+DOHMH,Standing Water,Bird Bath,43
+DOHMH,Standing Water,Building Foundation,230
+DOHMH,Standing Water,Container - Over 5 Gallons,713
+DOHMH,Standing Water,Container - Under 5 Gallons,130
+DOHMH,Standing Water,Flower Planters,104
+DOHMH,Standing Water,Fountain - Over 5 Gallons,90
+DOHMH,Standing Water,Fountain - Under 5 Gallons,14
+DOHMH,Standing Water,Other - Explain Below,2402
+DOHMH,Standing Water,Puddle in Ground,1351
+DOHMH,Standing Water,Puddle on Driveway,245
+DOHMH,Standing Water,Puddle on Roof,310
+DOHMH,Standing Water,Puddle on Sidewalk,635
+DOHMH,Standing Water,Roof Gutters,64
+DOHMH,Standing Water,Sewer or Drain,489
+DOHMH,Standing Water,Swimming Pool Cover,214
+DOHMH,Standing Water,Swimming Pool - Unmaintained,1876
+DOHMH,Standing Water,Tires,127
+DOHMH,Tanning,Child or Minor Tanning,3
+DOHMH,Tanning,Equipment Maintenance,4
+DOHMH,Tanning,Facility General,8
+DOHMH,Tanning,Injury or Illness from Tanning,5
+DOHMH,Tanning,Operator Not Present,1
+DOHMH,Tattooing,Dirty/Inadequate Eqp/Facility,441
+DOHMH,Tattooing,Minor Received Tattoo,191
+DOHMH,Tattooing,No Consent Form,59
+DOHMH,Tattooing,Tattoo Artist Unlicensed,615
+DOHMH,Tobacco or Non-Tobacco Sale,Banned Tobacco Flavors Sold,113
+DOHMH,Tobacco or Non-Tobacco Sale,Original Labels or Packaging Not Kept,127
+DOHMH,Tobacco or Non-Tobacco Sale,Shisha Sold to Minor,33
+DOHMH,Trans Fat,N/A,3
+DOHMH,Trapping Pigeon,N/A,1
+DOHMH,Unleashed Dog,Unleashed Dog in Public,10263
+DOHMH,Unlicensed Dog,License Violation,2
+DOHMH,Unsanitary Animal Facility,Animal Odor,305
+DOHMH,Unsanitary Animal Facility,Animal Waste,304
+DOHMH,Unsanitary Animal Pvt Property,Cat,4229
+DOHMH,Unsanitary Animal Pvt Property,Dog,9563
+DOHMH,Unsanitary Animal Pvt Property,Other Animal,2301
+DOHMH,Unsanitary Pigeon Condition,Pigeon Odor,715
+DOHMH,Unsanitary Pigeon Condition,Pigeon Waste,7967
+DOHMH,Vaccine Mandate Non-Compliance,Customer Proof of Vaccination Not Checked,6008
+DOHMH,Vaccine Mandate Non-Compliance,Employee Proof of Vaccination Not Checked,1068
+DOHMH,Vaccine Mandate Non-Compliance,Vaccine Rules Not Posted,323
+DOHMH,Window Guard,Inside Apartment,3
+DOHMH,Window Guard,Tenant Refusal,141
+DOHMH,X-Ray Machine/Equipment,Equipment Malfunction,7
+DOHMH,X-Ray Machine/Equipment,Exposure from Nearby Facility,11
+DOHMH,X-Ray Machine/Equipment,Exposure Unnecessary,102
+DOHMH,X-Ray Machine/Equipment,Facility Unregistered,33
+DOHMH,X-Ray Machine/Equipment,Overexposure During Treatment,3
+DOHMH,X-Ray Machine/Equipment,Technician Unlicensed,17
+DOITT,LinkNYC,Blocking Sidewalk,14
+DOITT,LinkNYC,Damaged/Defective,153
+DOITT,LinkNYC,Graffiti/Dirty Condition,11
+DOITT,LinkNYC,Touchscreen/Button Not Working,27
+DOITT,LinkNYC,WiFi/Internet Not Working/Slow,104
+DOITT,Public Payphone Complaint,Damaged Telephone,172
+DOITT,Public Payphone Complaint,Graffiti/Litter on Phone,127
+DOITT,Public Payphone Complaint,No Dial Tone,16
+DOITT,Public Payphone Complaint,Phone Blocking Sidewalk,45
+DOT,Bench,Damaged/Bent/Loose/Leaning,230
+DOT,Bench,Graffiti,15
+DOT,Bench,Missing,62
+DOT,Bike Rack,Abandoned Bike,805
+DOT,Bike Rack,Damaged/Bent/Loose/Leaning,541
+DOT,Bike Rack,Graffiti,10
+DOT,Bike Rack,Missing,128
+DOT,Bike Rack Condition,Bike Rack Repair,993
+DOT,Bike Rack Condition,Chained Bike,6
+DOT,Bridge Condition,American Flag,4
+DOT,Bridge Condition,Decorative Necklace Lighting,37
+DOT,Bridge Condition,"Dirt, Debris, Litter Complaint",364
+DOT,Bridge Condition,Fallen Debris from Bridge,76
+DOT,Bridge Condition,Fence,64
+DOT,Bridge Condition,Graffiti - Bridge,202
+DOT,Bridge Condition,Guard Rail - Bridge,60
+DOT,Bridge Condition,Pothole,1057
+DOT,Bridge Condition,Rough Pavement,224
+DOT,Bridge Condition,Snow on Overpass,104
+DOT,Broken Parking Meter,Bent/Loose,320
+DOT,Broken Parking Meter,Coin or Card Did Not Register,11597
+DOT,Broken Parking Meter,Credit Card Stuck in Meter,997
+DOT,Broken Parking Meter,Graffiti,635
+DOT,Broken Parking Meter,Missing/Stump,372
+DOT,Broken Parking Meter,No Receipt,8838
+DOT,Broken Parking Meter,Out of Order,11647
+DOT,Broken Parking Meter,Parking Card Stuck in Meter,190
+DOT,Broken Parking Meter,Relocation of Parking Meter,75
+DOT,Broken Parking Meter,Timer Defect - Fast/Fail,982
+DOT,Building Condition,Bikes in Buildings,44
+DOT,Bus Stop Shelter Complaint,Broken Glass,2515
+DOT,Bus Stop Shelter Complaint,Damaged Bench,306
+DOT,Bus Stop Shelter Complaint,Damaged Leg or Pole Bent,87
+DOT,Bus Stop Shelter Complaint,Damaged or Leaking Roof,16
+DOT,Bus Stop Shelter Complaint,Damaged or Missing Ad Box,105
+DOT,Bus Stop Shelter Complaint,Damaged Other,728
+DOT,Bus Stop Shelter Complaint,Dirty/Graffiti,2038
+DOT,Bus Stop Shelter Complaint,Lighting,1051
+DOT,Bus Stop Shelter Complaint,Sign Missing or Defective,407
+DOT,Bus Stop Shelter Complaint,Snow Removal Requested,1163
+DOT,Bus Stop Shelter Placement,New Bus Stop Shelter Placement,1186
+DOT,Bus Stop Shelter Placement,Relocation of Bus Stop Shelter,159
+DOT,Curb Condition,Broken Curb,30797
+DOT,Curb Condition,Curb Defect-Metal Protruding,3499
+DOT,Curb Condition,Curb Violation,39
+DOT,Curb Condition,Defacement,12695
+DOT,DEP Bridge Condition,Plate Condition - DEP,1
+DOT,DEP Highway Condition,Cave-in,12
+DOT,DEP Highway Condition,Defective Manhole Cover,8
+DOT,DEP Highway Condition,Failed Street Cut - DEP,4
+DOT,DEP Highway Condition,Plate Condition - DEP,4
+DOT,DEP Highway Condition,Ponding,2
+DOT,DEP Highway Condition,Sunken Pavement,6
+DOT,DEP Sidewalk Condition,Cave-in,8
+DOT,DEP Sidewalk Condition,Concrete Around Hydrant,2
+DOT,DEP Sidewalk Condition,Defective Catch Basin,4
+DOT,DEP Sidewalk Condition,Defective Hardware - DEP,2
+DOT,DEP Sidewalk Condition,Defective Manhole Cover,2
+DOT,DEP Sidewalk Condition,Plate Condition - DEP,2
+DOT,DEP Street Condition,Asphalt Around Manhole Cover,4
+DOT,DEP Street Condition,Asphalt Around Valve Box,2
+DOT,DEP Street Condition,Cave-in,490
+DOT,DEP Street Condition,Concrete Around Hydrant,3
+DOT,DEP Street Condition,Defective Catch Basin,68
+DOT,DEP Street Condition,Defective Hardware - DEP,13
+DOT,DEP Street Condition,Defective Manhole Cover,10
+DOT,DEP Street Condition,Depression,31
+DOT,DEP Street Condition,Failed Street Cut - DEP,3
+DOT,DEP Street Condition,Plate Condition - DEP,4
+DOT,DEP Street Condition,Ponding,8
+DOT,DEP Street Condition,Sunken Pavement,19
+DOT,E-Scooter,Damaged or Vandalized,34
+DOT,E-Scooter,Improperly Parked or Abandoned,2213
+DOT,E-Scooter,Parking Corral Not Maintained,64
+DOT,E-Scooter,Parking Corral Not Maintenance,5
+DOT,Ferry Complaint,Announcements,61
+DOT,Ferry Complaint,Cleanliness,132
+DOT,Ferry Complaint,Delays,500
+DOT,Ferry Complaint,Disruptive Passenger,77
+DOT,Ferry Complaint,General Complaint,756
+DOT,Ferry Complaint,Homeless Issue,72
+DOT,Ferry Complaint,Restrooms,122
+DOT,Ferry Inquiry,General Inquiry,60
+DOT,Ferry Inquiry,Lost and Found,2146
+DOT,Ferry Permit,Performance,4
+DOT,Highway Condition,Cave-in,1786
+DOT,Highway Condition,Concrete Barrier,64
+DOT,Highway Condition,Crash Cushion Defect,502
+DOT,Highway Condition,Dead Animal,1511
+DOT,Highway Condition,Debris,20
+DOT,Highway Condition,Graffiti - Highway,2211
+DOT,Highway Condition,Guard Rail - Highway,177
+DOT,Highway Condition,High Grass,835
+DOT,Highway Condition,Highway Fence,456
+DOT,Highway Condition,Litter,3583
+DOT,Highway Condition,Loose Plate,395
+DOT,Highway Condition,Painted Line/Marking,1173
+DOT,Highway Condition,Pothole - Highway,11919
+DOT,Highway Condition,Sign Blocked by Tree,71
+DOT,Highway Condition,Unsafe Worksite,508
+DOT,Highway Sign - Damaged,Construction,17
+DOT,Highway Sign - Damaged,Electronic Sign - Overhead,137
+DOT,Highway Sign - Damaged,Electronic Sign - Portable,7
+DOT,Highway Sign - Damaged,Exit/Route,248
+DOT,Highway Sign - Damaged,Other/Unknown,360
+DOT,Highway Sign - Damaged,Speed Limit,18
+DOT,Highway Sign - Dangling,Construction,10
+DOT,Highway Sign - Dangling,Exit/Route,87
+DOT,Highway Sign - Dangling,Other/Unknown,99
+DOT,Highway Sign - Dangling,Speed Limit,7
+DOT,Highway Sign - Missing,Construction,35
+DOT,Highway Sign - Missing,Exit/Route,124
+DOT,Highway Sign - Missing,Other/Unknown,199
+DOT,Highway Sign - Missing,Speed Limit,8
+DOT,Leaning Bar,Damaged/Bent/Loose/Leaning,7
+DOT,Leaning Bar,Graffiti,1
+DOT,Leaning Bar,Missing,4
+DOT,Municipal Parking Facility,"Dirt, Litter, Debris - Garage",27
+DOT,Municipal Parking Facility,"Dirt, Litter, Debris - Lot",74
+DOT,Municipal Parking Facility,General Maintenance,214
+DOT,Municipal Parking Facility,Lighting - Garage,14
+DOT,Municipal Parking Facility,Sign Defect - Garage,13
+DOT,Municipal Parking Facility,Sign Defect - Lot,17
+DOT,Municipal Parking Facility,Snow Removal,57
+DOT,Outdoor Dining,ADA Ramp Missing,23
+DOT,Outdoor Dining,Barrier Condition,3157
+DOT,Outdoor Dining,Platform Condition,4
+DOT,Outdoor Dining,Restaurant Status,1036
+DOT,Outdoor Dining,Sidewalk Zone Blocked,12711
+DOT,Outdoor Dining,Site Setup Condition,11518
+DOT,Outdoor Dining,Street Zone Blocked,2954
+DOT,Outdoor Dining,Table Not in Compliance,253
+DOT,Outdoor Dining,Unauthorized Restaurant,1419
+DOT,Outdoor Dining,Utility Cover Blocked,9
+DOT,Public Toilet,Broken Glass,2
+DOT,Public Toilet,Damaged Door,12
+DOT,Public Toilet,Damaged/Leaking Roof,1
+DOT,Public Toilet,Damaged Other,68
+DOT,Public Toilet,Damaged Safety Alert Buttons,2
+DOT,Public Toilet,Damaged Toilet/Sink,30
+DOT,Public Toilet,Dirty/Graffiti,47
+DOT,Public Toilet,Flooded,16
+DOT,Public Toilet,Lighting/Electrical,2
+DOT,Public Toilet,New Automatic Public Toilet Request,106
+DOT,Sidewalk Condition,Blocked - ATM,380
+DOT,Sidewalk Condition,Blocked - Construction,17697
+DOT,Sidewalk Condition,Broken Curb,1
+DOT,Sidewalk Condition,Broken Sidewalk,76470
+DOT,Sidewalk Condition,Canopy Complaint,433
+DOT,Sidewalk Condition,Cellar Door Defective,449
+DOT,Sidewalk Condition,Cellar Door New,10
+DOT,Sidewalk Condition,Cellar Door Open/Unprotected,601
+DOT,Sidewalk Condition,Defacement,70
+DOT,Sidewalk Condition,Defective Hardware,2615
+DOT,Sidewalk Condition,Dumpster - Construction Waste,1355
+DOT,Sidewalk Condition,Hydrant Defect,3
+DOT,Sidewalk Condition,Metal Protruding - Sign Stump,835
+DOT,Sidewalk Condition,Newspaper Box Complaint,1038
+DOT,Sidewalk Condition,Pedestrian Ramp Defective,3465
+DOT,Sidewalk Condition,Sidewalk CafÃ©,1
+DOT,Sidewalk Condition,Sidewalk Collapsed,4002
+DOT,Sidewalk Condition,Sidewalk Grating - Defective,1547
+DOT,Sidewalk Condition,Sidewalk Grating - Missing,269
+DOT,Sidewalk Condition,Sidewalk Staircase,607
+DOT,Sidewalk Condition,Sidewalk Violation,59382
+DOT,Sidewalk Condition,Unsafe Worksite,54
+DOT,SNW,,49
+DOT,Street Condition,Blocked - Construction,24540
+DOT,Street Condition,Cave-in,68305
+DOT,Street Condition,Crack Sealing,39
+DOT,Street Condition,Crash Cushion Defect,1600
+DOT,Street Condition,Defacement,48
+DOT,Street Condition,Defective Hardware,35008
+DOT,Street Condition,Depression Maintenance,382
+DOT,Street Condition,Dumpster - Causing Damage,1
+DOT,Street Condition,Dumpster - Construction Waste,3269
+DOT,Street Condition,Failed Street Repair,26555
+DOT,Street Condition,General Bad Condition,10
+DOT,Street Condition,Guard Rail - Street,850
+DOT,Street Condition,Guide Rail,1
+DOT,Street Condition,Hummock,371
+DOT,Street Condition,Line/Marking - After Repaving,3889
+DOT,Street Condition,Line/Marking - Faded,5510
+DOT,Street Condition,Maintenance Cover,39
+DOT,Street Condition,Plate Condition - Anti-Skid,286
+DOT,Street Condition,Plate Condition - Noisy,17307
+DOT,Street Condition,Plate Condition - Open,444
+DOT,Street Condition,Plate Condition - Shifted,3819
+DOT,Street Condition,Pothole,311577
+DOT,Street Condition,"Rough, Pitted or Cracked Roads",21096
+DOT,Street Condition,Strip Paving,16
+DOT,Street Condition,Suspected Street Cut,7
+DOT,Street Condition,Unsafe Worksite,355
+DOT,Street Condition,Wear & Tear,3780
+DOT,Street Light Condition,Bracket Arm Bent,60
+DOT,Street Light Condition,Bracket Arm Broken,95
+DOT,Street Light Condition,Bracket Arm Loose,120
+DOT,Street Light Condition,Bracket Arm Missing,244
+DOT,Street Light Condition,Control Panel Damaged,65
+DOT,Street Light Condition,Defective Streetlight,5
+DOT,Street Light Condition,Fire Alarm Lamp Cycling,5
+DOT,Street Light Condition,Fire Alarm Lamp Dayburning,2
+DOT,Street Light Condition,Fire Alarm Lamp Dim,3
+DOT,Street Light Condition,Fire Alarm Lamp Missing,13
+DOT,Street Light Condition,Fire Alarm Lamp Out,53
+DOT,Street Light Condition,Fire Globe Missing,24
+DOT,Street Light Condition,Fixture/Luminaire Damaged,1565
+DOT,Street Light Condition,Fixture/Luminaire Door Open,8060
+DOT,Street Light Condition,Fixture/Luminaire Hanging,5927
+DOT,Street Light Condition,Fixture/Luminaire Missing,958
+DOT,Street Light Condition,Fixture/Luminaire Out Of Position,7323
+DOT,Street Light Condition,Flood Light Lamp Cycling,224
+DOT,Street Light Condition,Flood Light Lamp Dayburning,56
+DOT,Street Light Condition,Flood Light Lamp Dim,42
+DOT,Street Light Condition,Flood Light Lamp Missing,52
+DOT,Street Light Condition,Flood Light Lamp Out,1144
+DOT,Street Light Condition,Foreign Attachment On Lamppost,777
+DOT,Street Light Condition,Foreign Attachment On Wood Pole,127
+DOT,Street Light Condition,Glassware Broken,188
+DOT,Street Light Condition,Glassware Hanging,289
+DOT,Street Light Condition,Glassware Missing,177
+DOT,Street Light Condition,Highway Sign Lighting Repair,2
+DOT,Street Light Condition,In-Line Fuse Missing,84
+DOT,Street Light Condition,Lamppost Base Door/Cover Damaged,1394
+DOT,Street Light Condition,Lamppost Base Door/Cover Missing,1049
+DOT,Street Light Condition,Lamppost Base Door/Cover Open,9338
+DOT,Street Light Condition,Lamppost Damaged,3046
+DOT,Street Light Condition,Lamppost Knocked Down,4386
+DOT,Street Light Condition,Lamppost Leaning,2691
+DOT,Street Light Condition,Lamppost Missing,2129
+DOT,Street Light Condition,Lamppost Wire Exposed,4264
+DOT,Street Light Condition,Multiple St Lts Dayburning,602
+DOT,Street Light Condition,Multiple Street Lights Out,5960
+DOT,Street Light Condition,New Con Ed Service Request,904
+DOT,Street Light Condition,Photocell (PEC) Missing,1748
+DOT,Street Light Condition,Street Light Cycling,6863
+DOT,Street Light Condition,Street Light Dayburning,4866
+DOT,Street Light Condition,Street Light Lamp Dim,3465
+DOT,Street Light Condition,Street Light Lamp Missing,2560
+DOT,Street Light Condition,Street Light Out,227225
+DOT,Street Light Condition,Time Clock Maladjusted,396
+DOT,Street Light Condition,Traffic Signal Light,4119
+DOT,Street Light Condition,Wood Pole Damaged,21
+DOT,Street Light Condition,Wood Pole Knocked Down,38
+DOT,Street Light Condition,Wood Pole Leaning,43
+DOT,Street Light Condition,Wood Pole Missing,9
+DOT,Street Light Condition,Wood Pole Wires Exposed,22
+DOT,Street Sign - Damaged,Bus Stop,2124
+DOT,Street Sign - Damaged,Construction,736
+DOT,Street Sign - Damaged,Detour,79
+DOT,Street Sign - Damaged,Do Not Block the Box,9
+DOT,Street Sign - Damaged,Do Not Enter,511
+DOT,Street Sign - Damaged,Honorary,33
+DOT,Street Sign - Damaged,No Idling,18
+DOT,Street Sign - Damaged,"No Parking, Standing, Stopping",6981
+DOT,Street Sign - Damaged,One Way,1732
+DOT,Street Sign - Damaged,Other/Unknown,9819
+DOT,Street Sign - Damaged,School Crossing,253
+DOT,Street Sign - Damaged,Speed Limit,383
+DOT,Street Sign - Damaged,St Name - Attached to Pole,4444
+DOT,Street Sign - Damaged,St Name - Over Intersection,224
+DOT,Street Sign - Damaged,Stop,4740
+DOT,Street Sign - Damaged,Street Cleaning - ASP,2549
+DOT,Street Sign - Damaged,Yield,218
+DOT,Street Sign - Dangling,Bus Stop,1159
+DOT,Street Sign - Dangling,Construction,106
+DOT,Street Sign - Dangling,Detour,90
+DOT,Street Sign - Dangling,Do Not Block the Box,8
+DOT,Street Sign - Dangling,Do Not Enter,371
+DOT,Street Sign - Dangling,Honorary,45
+DOT,Street Sign - Dangling,No Idling,13
+DOT,Street Sign - Dangling,"No Parking, Standing, Stopping",5142
+DOT,Street Sign - Dangling,One Way,1156
+DOT,Street Sign - Dangling,Other/Unknown,5611
+DOT,Street Sign - Dangling,School Crossing,335
+DOT,Street Sign - Dangling,Speed Limit,844
+DOT,Street Sign - Dangling,St Name - Attached to Pole,2791
+DOT,Street Sign - Dangling,St Name - Over Intersection,1252
+DOT,Street Sign - Dangling,Stop,3972
+DOT,Street Sign - Dangling,Street Cleaning - ASP,1923
+DOT,Street Sign - Dangling,Yield,155
+DOT,Street Sign - Missing,Bus Stop,1469
+DOT,Street Sign - Missing,Construction,319
+DOT,Street Sign - Missing,Detour,24
+DOT,Street Sign - Missing,Do Not Block the Box,9
+DOT,Street Sign - Missing,Do Not Enter,306
+DOT,Street Sign - Missing,Honorary,87
+DOT,Street Sign - Missing,No Idling,15
+DOT,Street Sign - Missing,"No Parking, Standing, Stopping",7328
+DOT,Street Sign - Missing,One Way,345
+DOT,Street Sign - Missing,Other/Unknown,6055
+DOT,Street Sign - Missing,School Crossing,194
+DOT,Street Sign - Missing,Speed Limit,228
+DOT,Street Sign - Missing,St Name - Attached to Pole,4592
+DOT,Street Sign - Missing,St Name - Over Intersection,182
+DOT,Street Sign - Missing,Stop,3495
+DOT,Street Sign - Missing,Street Cleaning - ASP,2331
+DOT,Street Sign - Missing,Yield,151
+DOT,Traffic Signal Condition,APS,6154
+DOT,Traffic Signal Condition,Base Door,3788
+DOT,Traffic Signal Condition,BBS Failure,170
+DOT,Traffic Signal Condition,Bike Signal,1196
+DOT,Traffic Signal Condition,Blank Out Matrix Sgn,573
+DOT,Traffic Signal Condition,Box Cover,80
+DOT,Traffic Signal Condition,Cable,4820
+DOT,Traffic Signal Condition,CMU Communication,238
+DOT,Traffic Signal Condition,Coax Cable,3
+DOT,Traffic Signal Condition,Conduit,279
+DOT,Traffic Signal Condition,Condulet Cover,18
+DOT,Traffic Signal Condition,Conflict Monitor,17
+DOT,Traffic Signal Condition,Controller,143697
+DOT,Traffic Signal Condition,Controller Cabinet,3694
+DOT,Traffic Signal Condition,Controller Flasher,86
+DOT,Traffic Signal Condition,Dead End Sign,2
+DOT,Traffic Signal Condition,Dead End Signal,103
+DOT,Traffic Signal Condition,Detector Sensor,22
+DOT,Traffic Signal Condition,Det-Sens Amplifier,1
+DOT,Traffic Signal Condition,Det-Sens Cabinet,6
+DOT,Traffic Signal Condition,Door,284
+DOT,Traffic Signal Condition,Door Lock,320
+DOT,Traffic Signal Condition,Dust Cover,45
+DOT,Traffic Signal Condition,Enclosure Cap,325
+DOT,Traffic Signal Condition,Ethernet Cable,6
+DOT,Traffic Signal Condition,Expressway Sign,1
+DOT,Traffic Signal Condition,EXPY Fixture,1
+DOT,Traffic Signal Condition,EZ PASS READER,2
+DOT,Traffic Signal Condition,Fixture(S),34
+DOT,Traffic Signal Condition,Flashing Hazard,100
+DOT,Traffic Signal Condition,Foundation,231
+DOT,Traffic Signal Condition,Hangers,58
+DOT,Traffic Signal Condition,In Conduit,243
+DOT,Traffic Signal Condition,In Post Base,564
+DOT,Traffic Signal Condition,Junction Box,846
+DOT,Traffic Signal Condition,Lane Control Signal,12
+DOT,Traffic Signal Condition,Lane Station,6
+DOT,Traffic Signal Condition,LED Lense,11447
+DOT,Traffic Signal Condition,LED Pedestrian Unit,6923
+DOT,Traffic Signal Condition,Mast Arm,372
+DOT,Traffic Signal Condition,Messenger,4
+DOT,Traffic Signal Condition,Mssg Sign Multi Lamp,2
+DOT,Traffic Signal Condition,On Messenger,609
+DOT,Traffic Signal Condition,On Structure,51
+DOT,Traffic Signal Condition,P.E. Cell,2
+DOT,Traffic Signal Condition,Pedestrian Sign,62
+DOT,Traffic Signal Condition,Pedestrian Signal,28689
+DOT,Traffic Signal Condition,Ped Flasher,1073
+DOT,Traffic Signal Condition,Ped Lamp,4996
+DOT,Traffic Signal Condition,Ped Lens,237
+DOT,Traffic Signal Condition,Ped Multiple Lamps,5114
+DOT,Traffic Signal Condition,Ped Visor,94
+DOT,Traffic Signal Condition,Post,6254
+DOT,Traffic Signal Condition,Push Button,404
+DOT,Traffic Signal Condition,Red Lt Camera Feed,2
+DOT,Traffic Signal Condition,Reflector/Louvre,59
+DOT,Traffic Signal Condition,Sidewalk Pull Box Co,32
+DOT,Traffic Signal Condition,Sign,88
+DOT,Traffic Signal Condition,Speed Board Sign,257
+DOT,Traffic Signal Condition,Stop Temporary,3
+DOT,Traffic Signal Condition,Street Light Feed,1343
+DOT,Traffic Signal Condition,Supervisory,3
+DOT,Traffic Signal Condition,Support Bracket,1843
+DOT,Traffic Signal Condition,Sway Bar,191
+DOT,Traffic Signal Condition,Telco Connection Blk,81
+DOT,Traffic Signal Condition,Temporary,683
+DOT,Traffic Signal Condition,Tie Rods,7
+DOT,Traffic Signal Condition,Time Switch,893
+DOT,Traffic Signal Condition,Traffic Camera,64
+DOT,Traffic Signal Condition,Transducer-Loop,16
+DOT,Traffic Signal Condition,Turn Signal,31
+DOT,Traffic Signal Condition,Underground,4086
+DOT,Traffic Signal Condition,Vehicle Signal,4836
+DOT,Traffic Signal Condition,Veh Sgnl Mult Lamps,4221
+DOT,Traffic Signal Condition,Veh Signal Head,9563
+DOT,Traffic Signal Condition,Veh Signal Lamp,21170
+DOT,Traffic Signal Condition,Veh Signal Lens,821
+DOT,Traffic Signal Condition,Veh Signal Sec Door,334
+DOT,Traffic Signal Condition,Veh Signal Visor,3174
+DOT,Traffic Signal Condition,Ver Mesage Sign RTPI,617
+DOT,Traffic Signal Condition,Warning Buzzer,49
+DOT,Traffic Signal Condition,Warning Signal,230
+DOT,Traffic Signal Condition,Warning Signal Lamp,219
+DOT,Traffic Signal Condition,Weather Head,25
+DOT,Traffic Signal Condition,Wireless,1852
+DOT,Traffic Signal Condition,Wireless Antenna,32
+DOT,Traffic Signal Condition,Wood Pole Equipment,22
+DOT,Tunnel Condition,"Dirt, Debris, Litter Complaint",9
+DOT,Tunnel Condition,Fallen Debris from Tunnel,10
+DOT,Tunnel Condition,Pothole - Tunnel,7
+DOT,Tunnel Condition,Rough Pavement,3
+DOT,Wayfinding,Broken/Cracked/Damaged Glass,15
+DOT,Wayfinding,Dirty/Graffiti/Stickers,9
+DOT,Wayfinding,Electronic Screen Bad/Wrong Info,9
+DOT,Wayfinding,Electronic Screen No Power,4
+DOT,Wayfinding,Loose/Leaning Sign,4
+DOT,Wayfinding,Map Bad/Wrong Info,3
+DOT,Wayfinding,Missing Glass Panel,2
+DOT,Wayfinding,Other Damage to Sign,11
+DPR,Animal in a Park,Animal Waste,1217
+DPR,Animal in a Park,Dead Animal,3396
+DPR,Animal in a Park,Dog Off Leash,17495
+DPR,Animal in a Park,Domestic Strays,1609
+DPR,Animal in a Park,Injured Wildlife,6261
+DPR,Animal in a Park,Removing Wildlife,1276
+DPR,Animal in a Park,Structure - Outdoors,1
+DPR,Animal in a Park,Unsafe Use of Playground,1
+DPR,Animal in a Park,Wildlife Sighting,1435
+DPR,Damaged Tree,Branch Cracked and Will Fall,48297
+DPR,Damaged Tree,Branch or Limb Has Fallen Down,102266
+DPR,Damaged Tree,Entire Tree Has Fallen Down,54956
+DPR,Damaged Tree,Tree Alive - in Poor Condition,22020
+DPR,Damaged Tree,Tree Leaning/Uprooted,25266
+DPR,Damaged Tree,Tree Trunk Split,3636
+DPR,Dead/Dying Tree,Planted Less Than 2 Years Ago,4696
+DPR,Dead/Dying Tree,Planted More Than 2 Years Ago,65187
+DPR,Illegal Tree Damage,Bicycle Chained to Tree,2974
+DPR,Illegal Tree Damage,Branches Damaged,10369
+DPR,Illegal Tree Damage,Roots Damaged,5539
+DPR,Illegal Tree Damage,Trunk Damaged,7478
+DPR,Illegal Tree Damage,Unauthorized Tree Pruning,1967
+DPR,Illegal Tree Damage,Unauthorized Tree Removal,4483
+DPR,Maintenance or Facility,Broken Glass,2041
+DPR,Maintenance or Facility,Garbage or Litter,33791
+DPR,Maintenance or Facility,Graffiti or Vandalism,8396
+DPR,Maintenance or Facility,Grass/Weeds,14496
+DPR,Maintenance or Facility,Hours of Operation,7994
+DPR,Maintenance or Facility,Recreation Center,2841
+DPR,Maintenance or Facility,Rodent Sighting,13819
+DPR,Maintenance or Facility,Snow or Ice,3900
+DPR,Maintenance or Facility,Structure - Indoors,4284
+DPR,Maintenance or Facility,Structure - Outdoors,48329
+DPR,Maintenance or Facility,Unsecured Facility,9785
+DPR,New Tree Request,For One Address,94475
+DPR,Overgrown Tree/Branches,Blocking Street,27652
+DPR,Overgrown Tree/Branches,Clear Street Light,5321
+DPR,Overgrown Tree/Branches,Dead Branches in Tree,22315
+DPR,Overgrown Tree/Branches,Hitting Building,50638
+DPR,Overgrown Tree/Branches,Hitting Phone/Cable Lines,8125
+DPR,Overgrown Tree/Branches,Hitting Power Lines,15994
+DPR,Overgrown Tree/Branches,Hitting Power/Phone Lines,4227
+DPR,Overgrown Tree/Branches,Traffic Sign or Signal Blocked,4089
+DPR,Root/Sewer/Sidewalk Condition,Affecting Sewer or Foundation,2700
+DPR,Root/Sewer/Sidewalk Condition,Trees and Sidewalks Program,63119
+DPR,Uprooted Stump,Remove Stump,2750
+DPR,Violation of Park Rules,BBQ Outside Authorized Area,3837
+DPR,Violation of Park Rules,Biking/Rollerblading off Path,833
+DPR,Violation of Park Rules,Dog Off Leash,1
+DPR,Violation of Park Rules,Hazardous Conditions,2
+DPR,Violation of Park Rules,Obstructing Public Use,9778
+DPR,Violation of Park Rules,Removing Flowers/Plants,129
+DPR,Violation of Park Rules,Smoking,3137
+DPR,Violation of Park Rules,Social Distancing,4164
+DPR,Violation of Park Rules,Unauthorized Climbing,180
+DPR,Violation of Park Rules,Unauthorized Film Shoot,55
+DPR,Violation of Park Rules,Unauthorized Posting of Signs,267
+DPR,Violation of Park Rules,Unlicensed Vendors,6783
+DPR,Violation of Park Rules,Unsafe Use of Playground,3129
+DPR,Violation of Park Rules,Use of Newly Seeded Lawn,175
+DPR,Wood Pile Remaining,Remove Debris,5105
+DSNY,Abandoned Bike,Chained to Public Property,10834
+DSNY,Adopt-A-Basket,10A Adopt-A-Basket,6
+DSNY,Adopt-A-Basket,Adopt-A-Basket,760
+DSNY,Change Collection Schedule,23 Change Collection Schedule,1
+DSNY,Collection Truck Noise,21 Collection Truck Noise,492
+DSNY,Commercial Disposal Complaint,No Private Carter,2315
+DSNY,Commercial Disposal Complaint,Private Carter Decal Not Posted,2336
+DSNY,Commercial Disposal Complaint,Trash Not Separated from Recycling,217
+DSNY,Commercial Disposal Complaint,Waste Disposal,4536
+DSNY,Commercial Disposal Complaint,Waste Left in Front of Residence,2745
+DSNY,Dead Animal,Bird,4111
+DSNY,Dead Animal,Cat,21362
+DSNY,Dead Animal,Deer,784
+DSNY,Dead Animal,Dog,2536
+DSNY,Dead Animal,Opossum,4376
+DSNY,Dead Animal,Other,3651
+DSNY,Dead Animal,Raccoon,6879
+DSNY,Dead Animal,Rat or Mouse,6651
+DSNY,Dead Animal,Squirrel,3705
+DSNY,Derelict Bicycle,14B Derelict Bicycle,2930
+DSNY,Derelict Vehicles,Derelict Vehicles,299846
+DSNY,Dirty Condition,Broken Glass,5670
+DSNY,Dirty Condition,Debris from Car Accident,2228
+DSNY,Dirty Condition,Dirt or Gravel,5719
+DSNY,Dirty Condition,Dog Waste,13606
+DSNY,Dirty Condition,Syringes,3959
+DSNY,Dirty Condition,Trash,259518
+DSNY,Dirty Conditions,E11 Litter Surveillance,2062
+DSNY,Dirty Conditions,E12 Illegal Dumping Surveillance,2788
+DSNY,Dirty Conditions,E13 Throw-Out,236
+DSNY,Dirty Conditions,E15 Illegal Postering,3297
+DSNY,Dirty Conditions,E1A Litter Basket / Improper Use,745
+DSNY,Dirty Conditions,E1 Improper Disposal,8184
+DSNY,Dirty Conditions,E2 Receptacle Violation,2193
+DSNY,Dirty Conditions,E3A Dirty Area/Alleyway,9030
+DSNY,Dirty Conditions,E3 Dirty Sidewalk,30448
+DSNY,Dirty Conditions,"E4 18"" Law",2046
+DSNY,Dirty Conditions,E5 Loose Rubbish,4663
+DSNY,Dirty Conditions,E7 Private Carter Spillage,36
+DSNY,Dirty Conditions,E8 Canine Violation,2496
+DSNY,DSNY Internal,Other Request for Enforcement,15
+DSNY,DSNY Internal,Request Changes,1
+DSNY,DSNY Spillage,4 DSNY Spillage,4
+DSNY,Dumpster Complaint,Blocking Sidewalk or Street,4131
+DSNY,Dumpster Complaint,Overflowing,2186
+DSNY,Dumpster Complaint,Overflowing dumpster,2649
+DSNY,Dumpster Complaint,Small uncovered dumpster,517
+DSNY,Dumpster Complaint,Uncovered,352
+DSNY,Electronics Waste,1RE missed collection for E-waste,2
+DSNY,Electronics Waste Appointment,Ewaste appointment,32874
+DSNY,Employee Behavior,CP1 Employee Behavior-Bcc,4
+DSNY,Foam Ban Enforcement,ER9 FOAM VIOL. RETAILER,13
+DSNY,Graffiti,Graffiti,90053
+DSNY,Highway Condition,Litter,1933
+DSNY,Illegal Dumping,Chronic Dumping,25747
+DSNY,Illegal Dumping,Refrigerator or Freezer Door Attached,2
+DSNY,Illegal Dumping,Removal Request,158735
+DSNY,Illegal Posting,Flyer or Handbill,1163
+DSNY,Illegal Posting,Poster or Sign,18926
+DSNY,Illegal Posting,Sticker or Decal,2171
+DSNY,Incorrect Data,Collection Days,391
+DSNY,Institution Disposal Complaint,Recycling Posters Not Posted,6
+DSNY,Institution Disposal Complaint,Storage Area Not Provided,183
+DSNY,Institution Disposal Complaint,Trash Not Separated from Recycling,89
+DSNY,Litter Basket Complaint,Misuse,1132
+DSNY,Litter Basket Complaint,Overflowing,6580
+DSNY,Litter Basket Request,New Basket,10168
+DSNY,Litter Basket Request,Replacement Basket,9040
+DSNY,Litter Basket / Request,10 Litter Basket / Request,3950
+DSNY,Lot Condition,Appliances,208
+DSNY,Lot Condition,Construction Debris,953
+DSNY,Lot Condition,Trash,8306
+DSNY,Missed Collection,Bulky Recycling,15128
+DSNY,Missed Collection,Bulky Trash,29802
+DSNY,Missed Collection,Compost,31644
+DSNY,Missed Collection,Recycling - Metal/Glass/Rigid Plastic,16934
+DSNY,Missed Collection,Recycling - Paper,23561
+DSNY,Missed Collection,Recycling - Paper/Metal/Glass/Rigid Plastic,30286
+DSNY,Missed Collection,Trash,98423
+DSNY,Missed Collection,Trash and Bulky Trash,6394
+DSNY,Missed Collection (All Materials),1C Uncollected Xmas Trees,1031
+DSNY,Missed Collection (All Materials),1L Missed Recycling Leaves,3
+DSNY,Missed Collection (All Materials),1 Missed Collection,36346
+DSNY,Missed Collection (All Materials),1RB Missed Recycling - M/G/Pl,5659
+DSNY,Missed Collection (All Materials),1RG Missed Recycling Paper,7918
+DSNY,Missed Collection (All Materials),1R Missed Recycling-All Materials,12646
+DSNY,Missed Collection (All Materials),1RO Missed Recycling Organics,444
+DSNY,Missed Collection (All Materials),2 Bulk-Missed Collection,12066
+DSNY,Missed Collection (All Materials),2R Bulk-Missed Recy Collection,6711
+DSNY,Obstruction,Coin-Operated Ride,17
+DSNY,Obstruction,Cone,33614
+DSNY,Obstruction,Donation Collection Bin,191
+DSNY,Obstruction,Merchandise,9290
+DSNY,Obstruction,Sidewalk Display,985
+DSNY,Obstruction,Sign,3983
+DSNY,Obstruction,Trash or Recycling,26342
+DSNY,Obstruction,Weeds or Grass,17637
+DSNY,Oil or Gas Spill,Emergency Personnel Report,34
+DSNY,Other Enforcement,E10 Street Obstruction,1157
+DSNY,Other Enforcement,E14 ASP/Restricted Parking,1575
+DSNY,Other Enforcement,E2A Storage Of Receptacles,4605
+DSNY,Other Enforcement,E30 Transfer Station,59
+DSNY,Other Enforcement,E3B Sidewalk Obstruction,2999
+DSNY,Other Enforcement,E6 Commercial Waste Disposal,1364
+DSNY,Other Enforcement,E99 Other Requests For Enforcement,55
+DSNY,Other Enforcement,ECR Commercial Routing Sticker,35
+DSNY,Overflowing Litter Baskets,6 Overflowing Litter Baskets,4568
+DSNY,Overflowing Recycling Baskets,6R Overflowing Recycling Baskets,21
+DSNY,Recycling Basket Complaint,Misuse,111
+DSNY,Recycling Basket Complaint,Overflowing,354
+DSNY,Recycling Enforcement,ER1 Resident Recyc. (Owner/Manager,413
+DSNY,Recycling Enforcement,ER2 Resident Recyc. (Tenant),144
+DSNY,Recycling Enforcement,ER4 City Agency (Inst. Recycling),12
+DSNY,Recycling Enforcement,ER5 Comm. Recyc. (Bldg Mgmt),33
+DSNY,Recycling Enforcement,ER6 Comm. Recyc. (Comm. Tenant),41
+DSNY,Recycling Enforcement,,3
+DSNY,Request Large Bulky Item Collection,Request Large Bulky Item Collection,632148
+DSNY,Residential Disposal Complaint,Bin Not Used,3712
+DSNY,Residential Disposal Complaint,Containers Left Out After Collection,991
+DSNY,Residential Disposal Complaint,Containers Set Out Too Early,59
+DSNY,Residential Disposal Complaint,Curbside Composting,10
+DSNY,Residential Disposal Complaint,Mattress or Box Spring Uncovered,2365
+DSNY,Residential Disposal Complaint,Recycling Posters Not Posted,158
+DSNY,Residential Disposal Complaint,Refrigerator or Freezer Door Attached,650
+DSNY,Residential Disposal Complaint,Storage Area Not Provided,2796
+DSNY,Residential Disposal Complaint,Trash Not Separated from Recycling,2761
+DSNY,Residential Disposal Complaint,Trash or Recycling Not Secure,23371
+DSNY,Residential Disposal Complaint,Waste Left in Front of Other Residence,9319
+DSNY,Residential Disposal Complaint,Waste Not Separated,5159
+DSNY,Residential Disposal Complaint,Waste Set Out Too Early or Too Late,13038
+DSNY,Retailer Complaint,Foam,6
+DSNY,Retailer Complaint,Foam Use,36
+DSNY,Retailer Complaint,Plastic Stirrers or Splash Sticks,3
+DSNY,Retailer Complaint,Plastic Straws,8
+DSNY,Sanitation Condition,12 Dead Animals,14108
+DSNY,Sanitation Condition,12P Dead Deer,39
+DSNY,Sanitation Condition,15N Needle/Syringe on Street/Sidewalk,789
+DSNY,Sanitation Condition,15R Street Cond/Ref.W Door,207
+DSNY,Sanitation Condition,15 Street Cond/Dump-Out/Drop-Off,44915
+DSNY,Sanitation Condition,22 Weeds,2708
+DSNY,Sanitation Condition,9 Spill/Oil etc,2
+DSNY,Sanitation Worker or Vehicle Complaint,Idling or Blocking Traffic,751
+DSNY,Sanitation Worker or Vehicle Complaint,Inappropriate Behavior,5833
+DSNY,Sanitation Worker or Vehicle Complaint,Noise,2616
+DSNY,Sanitation Worker or Vehicle Complaint,Spilled Garbage,5497
+DSNY,Sanitation Worker or Vehicle Complaint,Unsafe Driving,1272
+DSNY,Seasonal Collection,Christmas Tree,679
+DSNY,Seasonal Collection,Leaves,111
+DSNY,Snow,15I Street Condition Ice-Non Storm,231
+DSNY,Snow,15S Re-Plow/Spread/Ice-Snow Cond.,2716
+DSNY,Snow,15X ICE-SNOW COND./PEDESTRN ACCESS,32
+DSNY,Snow,E9 Snow / Icy Sidewalk,6436
+DSNY,Snow or Ice,Bike Lane,184
+DSNY,Snow or Ice,Pedestrian Feature,2272
+DSNY,Snow or Ice,Roadway,17358
+DSNY,Snow or Ice,Sidewalk,47700
+DSNY,Snow or Ice,Snow Tracking,15749
+DSNY,Snow Removal,Highway Tracking,54
+DSNY,Snow Removal,Not Plowed,2687
+DSNY,Snow Removal,Not Replowed,4
+DSNY,Storm,2S Bulk-Storm Related,3005
+DSNY,Street Sweeping Complaint,Inadequate Sweeping,26162
+DSNY,Street Sweeping Complaint,Street Not Swept,16122
+DSNY,Sweeping/Inadequate,3B Sweeping/Inadequate,537
+DSNY,Sweeping/Missed,3A Sweeping/Missed,2736
+DSNY,Sweeping/Missed-Inadequate,3 Sweeping/Missed-Inadequate,60
+DSNY,Transfer Station Complaint,Dust,4
+DSNY,Transfer Station Complaint,Insects or Rodents,1
+DSNY,Transfer Station Complaint,Litter,3
+DSNY,Transfer Station Complaint,Odor,38
+DSNY,Transfer Station Complaint,Open Door or Gate,2
+DSNY,Transfer Station Complaint,Water or Sewer Runoff,2
+DSNY,Unspecified,Unspecified,41
+DSNY,Vacant Lot,8 Request to Clean Vacant Lot,3962
+DSNY,Vendor Enforcement,Food Vendor,61053
+DSNY,Vendor Enforcement,Non-Food Vendor,30008
+EDC,Noise - Helicopter,News Gathering,2528
+EDC,Noise - Helicopter,NYPD,2871
+EDC,Noise - Helicopter,Other,173725
+HPD,Appliance,Electric/Gas Range,307
+HPD,Appliance,Refrigerator,252
+HPD,APPLIANCE,ELECTRIC/GAS RANGE,85392
+HPD,APPLIANCE,MICROWAVE,137
+HPD,APPLIANCE,REFRIGERATOR,57288
+HPD,Door/Window,Door,573
+HPD,Door/Window,Door Frame,116
+HPD,Door/Window,Door to Dumbwaiter,3
+HPD,Door/Window,Window Frame,482
+HPD,Door/Window,Window Pane,84
+HPD,DOOR/WINDOW,DOOR,150251
+HPD,DOOR/WINDOW,DOOR FRAME,23303
+HPD,DOOR/WINDOW,DOOR TO DUMBWAITER,1022
+HPD,DOOR/WINDOW,STORM WINDOW,1
+HPD,DOOR/WINDOW,WINDOW FRAME,95427
+HPD,DOOR/WINDOW,WINDOW PANE,18809
+HPD,Electric,Power Outage,200
+HPD,Electric,Wiring,89
+HPD,ELECTRIC,LIGHTING,28657
+HPD,ELECTRIC,NO LIGHTING,42733
+HPD,ELECTRIC,OUTLET/SWITCH,47087
+HPD,ELECTRIC,POWER OUTAGE,48843
+HPD,ELECTRIC,WIRING,21046
+HPD,ELEVATOR,MAINTENANCE,11939
+HPD,Flooring/Stairs,Floor,694
+HPD,Flooring/Stairs,Stairs,1
+HPD,FLOORING/STAIRS,FLOOR,162127
+HPD,FLOORING/STAIRS,STAIRS,7284
+HPD,General,Bell/Buzzer/Intercom,210
+HPD,General,Cabinet,228
+HPD,General,Cooking Gas,118
+HPD,General,Janitor/Super,1
+HPD,General,Ventilation System,78
+HPD,GENERAL,BELL/BUZZER/INTERCOM,58009
+HPD,GENERAL,CABINET,54960
+HPD,GENERAL,COOKING GAS,42666
+HPD,GENERAL,JANITOR/SUPER,14219
+HPD,GENERAL,MAILBOX,9804
+HPD,GENERAL,SIGNAGE MISSING,10839
+HPD,GENERAL,VENTILATION SYSTEM,19045
+HPD,Heat/Hot Water,Apartment Only,559
+HPD,Heat/Hot Water,Entire Building,1254
+HPD,Heat/Hot Water,Water Supply,1
+HPD,HEAT/HOT WATER,APARTMENT ONLY,587396
+HPD,HEAT/HOT WATER,ENTIRE BUILDING,1124593
+HPD,Outside Building,Roofing,1
+HPD,Outside Building,Skylight,1
+HPD,OUTSIDE BUILDING,FENCING,2
+HPD,OUTSIDE BUILDING,GUTTER/LEADER,527
+HPD,OUTSIDE BUILDING,PAVEMENT,1378
+HPD,OUTSIDE BUILDING,PORCH/BALCONY,703
+HPD,OUTSIDE BUILDING,ROOF DOOR/HATCH,934
+HPD,OUTSIDE BUILDING,ROOFING,2767
+HPD,OUTSIDE BUILDING,SKYLIGHT,327
+HPD,Paint/Plaster,Cabinet,25
+HPD,Paint/Plaster,Ceiling,1224
+HPD,Paint/Plaster,Door/Frame,17
+HPD,Paint/Plaster,Radiator,18
+HPD,Paint/Plaster,Wall,852
+HPD,Paint/Plaster,Window/Frame,51
+HPD,PAINT/PLASTER,CABINET,5542
+HPD,PAINT/PLASTER,CEILING,174840
+HPD,PAINT/PLASTER,DOOR/FRAME,5028
+HPD,PAINT/PLASTER,RADIATOR,5421
+HPD,PAINT/PLASTER,WALL,187163
+HPD,PAINT/PLASTER,WINDOW/FRAME,6659
+HPD,Plumbing,Basin/Sink,450
+HPD,Plumbing,Bathtub/Shower,334
+HPD,Plumbing,Radiator,59
+HPD,Plumbing,Steam Pipe/Riser,29
+HPD,Plumbing,Toilet,235
+HPD,Plumbing,Water Supply,418
+HPD,PLUMBING,BASIN/SINK,110831
+HPD,PLUMBING,BATHTUB/SHOWER,87648
+HPD,PLUMBING,BOILER,803
+HPD,PLUMBING,RADIATOR,27001
+HPD,PLUMBING,SEWER,706
+HPD,PLUMBING,STEAM PIPE/RISER,11026
+HPD,PLUMBING,TOILET,62652
+HPD,PLUMBING,WATER SUPPLY,121228
+HPD,Safety,Carbon Monoxide Detector,77
+HPD,Safety,Fire Escape,69
+HPD,Safety,Safety,1
+HPD,Safety,Smoke Detector,90
+HPD,Safety,Sprinkler,6
+HPD,Safety,Window Guard Broken/Missing,66
+HPD,SAFETY,CARBON MONOXIDE DETECTOR,17905
+HPD,SAFETY,FIRE ESCAPE,18185
+HPD,SAFETY,OUTLET COVER,151
+HPD,SAFETY,SMOKE DETECTOR,23571
+HPD,SAFETY,SPRINKLER,2602
+HPD,SAFETY,WINDOW GUARD BROKEN/MISSING,16518
+HPD,Unsanitary Condition,Mold,1257
+HPD,Unsanitary Condition,Pests,4
+HPD,Unsanitary Condition,Sewage,2
+HPD,UNSANITARY CONDITION,GARBAGE/RECYCLING STORAGE,116892
+HPD,UNSANITARY CONDITION,MOLD,209879
+HPD,UNSANITARY CONDITION,PESTS,387612
+HPD,UNSANITARY CONDITION,SEWAGE,21872
+HPD,Water Leak,Damp Spot,299
+HPD,Water Leak,Heavy Flow,1786
+HPD,Water Leak,Slow Leak,992
+HPD,WATER LEAK,DAMP SPOT,37747
+HPD,WATER LEAK,HEAVY FLOW,126687
+HPD,WATER LEAK,SLOW LEAK,102304
+NYC311-PRD,Curb Condition,Broken Curb,1
+NYC311-PRD,Curb Condition,Curb Defect-Metal Protruding,4
+NYC311-PRD,DEP Street Condition,Failed Street Cut - DEP,1
+NYC311-PRD,Sidewalk Condition,Blocked - ATM,3
+NYC311-PRD,Sidewalk Condition,Blocked - Construction,27
+NYC311-PRD,Sidewalk Condition,Broken Sidewalk,14
+NYC311-PRD,Sidewalk Condition,Defective Hardware,2
+NYC311-PRD,Sidewalk Condition,Dumpster - Construction Waste,1
+NYC311-PRD,Sidewalk Condition,Sidewalk Collapsed,7
+NYC311-PRD,Sidewalk Condition,Sidewalk Grating - Defective,2
+NYC311-PRD,Street Condition,Blocked - Construction,45
+NYC311-PRD,Street Condition,Cave-in,112
+NYC311-PRD,Street Condition,Defective Hardware,43
+NYC311-PRD,Street Condition,Dumpster - Construction Waste,1
+NYC311-PRD,Street Condition,Failed Street Repair,33
+NYC311-PRD,Street Condition,Plate Condition - Noisy,58
+NYC311-PRD,Street Condition,Plate Condition - Shifted,10
+NYC311-PRD,Street Condition,"Rough, Pitted or Cracked Roads",3
+NYC311-PRD,Street Condition,Unsafe Worksite,2
+NYC311-PRD,Street Sign - Damaged,Construction,2
+NYPD,Abandoned Vehicle,With License Plate,415924
+NYPD,Animal-Abuse,Chained,2608
+NYPD,Animal-Abuse,In Car,792
+NYPD,Animal-Abuse,Neglected,29492
+NYPD,Animal-Abuse,No Shelter,4448
+NYPD,Animal-Abuse,Other (complaint details),14055
+NYPD,Animal-Abuse,Tortured,8565
+NYPD,Bike/Roller/Skate,N/A,2112
+NYPD,Bike/Roller/Skate Chronic,N/A,15651
+NYPD,Blocked Driveway,Loud Music/Party,1
+NYPD,Blocked Driveway,No Access,822835
+NYPD,Blocked Driveway,Partial Access,289080
+NYPD,Blocked Driveway,Posted Parking Sign Violation,1
+NYPD,Disorderly Youth,Nuisance/Truant,1089
+NYPD,Disorderly Youth,Playing in Unsuitable Place,772
+NYPD,Drinking,After Hours - Licensed Est,1852
+NYPD,Drinking,In Public,21052
+NYPD,Drinking,Underage - Licensed Est,3351
+NYPD,Drug Activity,Use Indoor,13731
+NYPD,Drug Activity,Use Outside,81581
+NYPD,Encampment,N/A,171485
+NYPD,Graffiti,Police Report Not Requested,10230
+NYPD,Graffiti,Police Report Requested,2778
+NYPD,Homeless Encampment,N/A,193
+NYPD,Homeless Street Condition,N/A,15582
+NYPD,Illegal Fireworks,Loud Music/Party,2
+NYPD,Illegal Fireworks,N/A,124039
+NYPD,Illegal Parking,Blocked Bike Lane,131177
+NYPD,Illegal Parking,Blocked Crosswalk,150821
+NYPD,Illegal Parking,Blocked Hydrant,889530
+NYPD,Illegal Parking,Blocked Sidewalk,394267
+NYPD,Illegal Parking,Commercial Overnight Parking,248006
+NYPD,Illegal Parking,Detached Trailer,10268
+NYPD,Illegal Parking,Double Parked Blocking Traffic,173756
+NYPD,Illegal Parking,Double Parked Blocking Vehicle,93262
+NYPD,Illegal Parking,License Plate Obscured,43510
+NYPD,Illegal Parking,Loud Music/Party,5
+NYPD,Illegal Parking,Loud Talking,1
+NYPD,Illegal Parking,No Access,5
+NYPD,Illegal Parking,Overnight Commercial Storage,19503
+NYPD,Illegal Parking,Paper License Plates,43284
+NYPD,Illegal Parking,Parking Permit Improper Use,105502
+NYPD,Illegal Parking,Partial Access,1
+NYPD,Illegal Parking,Posted Parking Sign Violation,720902
+NYPD,Illegal Parking,Unauthorized Bus Layover,28170
+NYPD,Mass Gathering Complaint,Mass Gathering,764
+NYPD,Noise - Commercial,Banging/Pounding,41009
+NYPD,Noise - Commercial,Car/Truck Horn,5646
+NYPD,Noise - Commercial,Car/Truck Music,12642
+NYPD,Noise - Commercial,Loud Music/Party,322298
+NYPD,Noise - Commercial,Loud Talking,33015
+NYPD,Noise - Commercial,Loud Television,820
+NYPD,Noise - Commercial,Partial Access,3
+NYPD,Noise - House of Worship,Banging/Pounding,561
+NYPD,Noise - House of Worship,Loud Music/Party,6687
+NYPD,Noise - House of Worship,Loud Talking,4979
+NYPD,Noise - House of Worship,Loud Television,10
+NYPD,Noise - Park,Loud Music/Party,51399
+NYPD,Noise - Park,Loud Talking,8455
+NYPD,Noise - Residential,Banging/Pounding,735253
+NYPD,Noise - Residential,Car/Truck Music,1
+NYPD,Noise - Residential,In Public,1
+NYPD,Noise - Residential,Loud Music/Party,1684732
+NYPD,Noise - Residential,Loud Talking,170407
+NYPD,Noise - Residential,Loud Television,38714
+NYPD,Noise - Residential,,1
+NYPD,Noise - Street/Sidewalk,Car/Truck Music,14
+NYPD,Noise - Street/Sidewalk,Double Parked Blocking Vehicle,1
+NYPD,Noise - Street/Sidewalk,In Public,1
+NYPD,Noise - Street/Sidewalk,Loud Music/Party,985780
+NYPD,Noise - Street/Sidewalk,Loud Talking,211509
+NYPD,Noise - Street/Sidewalk,Loud Television,1
+NYPD,Noise - Street/Sidewalk,No Access,1
+NYPD,Noise - Street/Sidewalk,Other (complaint details),1
+NYPD,Noise - Street/Sidewalk,Use Outside,1
+NYPD,Noise - Street/Sidewalk,,1
+NYPD,Noise - Vehicle,Banging/Pounding,1
+NYPD,Noise - Vehicle,Car/Truck Horn,89120
+NYPD,Noise - Vehicle,Car/Truck Music,258327
+NYPD,Noise - Vehicle,Engine Idling,76007
+NYPD,Noise - Vehicle,Loud Music/Party,12
+NYPD,NonCompliance with Phased Reopening,Business not in compliance,351
+NYPD,Non-Emergency Police Matter,Face Covering Violation,11112
+NYPD,Non-Emergency Police Matter,Loud Music/Party,1
+NYPD,Non-Emergency Police Matter,Other (complaint details),101638
+NYPD,Non-Emergency Police Matter,Social Distancing,59998
+NYPD,Non-Emergency Police Matter,Street Con Game,185
+NYPD,Non-Emergency Police Matter,Ticket Scalping,176
+NYPD,Non-Emergency Police Matter,Trespassing,39117
+NYPD,Panhandling,N/A,54634
+NYPD,Posting Advertisement,Building,496
+NYPD,Posting Advertisement,Vehicle,199
+NYPD,Squeegee,N/A,236
+NYPD,Traffic,Chronic Speeding,10095
+NYPD,Traffic,Chronic Stoplight Violation,3062
+NYPD,Traffic,Congestion/Gridlock,16692
+NYPD,Traffic,Drag Racing,12604
+NYPD,Traffic,Truck Route Violation,12306
+NYPD,Unspecified,Unspecified,1
+NYPD,Urinating in Public,N/A,8292
+NYPD,Vending,In Prohibited Area,1861
+NYPD,Vending,Unlicensed,2492
+OOS,Cannabis Retailer,Product Concerns,237
+OOS,Cannabis Retailer,Sales to Minors Under 21,1819
+OOS,Cannabis Retailer,Suspicious Activity,669
+OOS,Cannabis Retailer,Too Close to a House of Worship,140
+OOS,Cannabis Retailer,Too Close to a School,349
+OOS,Cannabis Retailer,Unlicensed,2111
+OSE,Mass Gathering Complaint,Mass Gathering,2888
+OSE,NonCompliance with Phased Reopening,Business not allowed to be open,4885
+OSE,NonCompliance with Phased Reopening,Business not in compliance,54502
+OSE,NonCompliance with Phased Reopening,Restaurant/Bar Not in Compliance,6579
+OSE,Private or Charter School Reopening,N/A,2101
+OTI,LinkNYC,Blocking Sidewalk,61
+OTI,LinkNYC,Damaged/Defective,428
+OTI,LinkNYC,Graffiti/Dirty Condition,117
+OTI,LinkNYC,Touchscreen/Button Not Working,106
+OTI,LinkNYC,WiFi/Internet Not Working/Slow,215
+OTI,Public Payphone Complaint,Damaged Telephone,28
+OTI,Public Payphone Complaint,Graffiti/Litter on Phone,13
+OTI,Public Payphone Complaint,No Dial Tone,6
+OTI,Public Payphone Complaint,Phone Blocking Sidewalk,17
+TLC,Dispatched Taxi Complaint,Car Service Company Complaint,9
+TLC,Dispatched Taxi Complaint,Car Service Company Report,1
+TLC,Dispatched Taxi Complaint,Driver Complaint,44
+TLC,Dispatched Taxi Complaint,Driver Complaint - Non Passenger,4
+TLC,Dispatched Taxi Complaint,Driver Complaint - Passenger,6
+TLC,Dispatched Taxi Complaint,Driver Report - Non Passenger,3
+TLC,Dispatched Taxi Complaint,Vehicle Complaint,1
+TLC,Dispatched Taxi Compliment,Driver Compliment,2
+TLC,Dispatched Taxi Compliment,Electronics/Phones,1
+TLC,FHV Licensee Complaint,Car Service Company Complaint,2
+TLC,FHV Licensee Complaint,Driver Complaint - Non Passenger,1
+TLC,FHV Licensee Complaint,Licensee Complaint,49
+TLC,For Hire Vehicle Complaint,Amount Owed Dispute,1
+TLC,For Hire Vehicle Complaint,Car Service Company Complaint,5322
+TLC,For Hire Vehicle Complaint,Driver Complaint - Non Passenger,91081
+TLC,For Hire Vehicle Complaint,Driver Complaint - Passenger,10770
+TLC,For Hire Vehicle Complaint,Driver Report - Non Passenger,534
+TLC,For Hire Vehicle Complaint,Driver Report - Passenger,2
+TLC,For Hire Vehicle Complaint,Equipment Complaint,633
+TLC,For Hire Vehicle Complaint,Insurance Information Requested,360
+TLC,For Hire Vehicle Complaint,Vehicle Complaint,1
+TLC,For Hire Vehicle Report,Car Service Company Complaint,3
+TLC,For Hire Vehicle Report,Car Service Company Report,763
+TLC,For Hire Vehicle Report,Driver Complaint - Non Passenger,3
+TLC,For Hire Vehicle Report,Driver Complaint - Passenger,2
+TLC,For Hire Vehicle Report,Driver Report - Non Passenger,1444
+TLC,For Hire Vehicle Report,Driver Report - Passenger,753
+TLC,For Hire Vehicle Report,Equipment Complaint,1
+TLC,Found Property,Bag/Wallet,208
+TLC,Found Property,Book/Stationery,2
+TLC,Found Property,Clothing/Glasses,42
+TLC,Found Property,Electronics/Phones,163
+TLC,Found Property,Jewelry,11
+TLC,Found Property,Other,104
+TLC,Green Taxi Complaint,Car Service Company Complaint,1
+TLC,Green Taxi Complaint,Driver Complaint - Non Passenger,717
+TLC,Green Taxi Complaint,Driver Complaint - Passenger,1304
+TLC,Green Taxi Complaint,Driver Report - Non Passenger,1
+TLC,Green Taxi Complaint,Insurance Information Requested,5
+TLC,Green Taxi Complaint,Vehicle Complaint,67
+TLC,Green Taxi Report,Driver Complaint - Non Passenger,1
+TLC,Green Taxi Report,Driver Report - Non Passenger,92
+TLC,Green Taxi Report,Driver Report - Passenger,116
+TLC,Green Taxi Report,Vehicle Report,17
+TLC,Lost Property,Bag/Wallet,18618
+TLC,Lost Property,Book/Stationery,275
+TLC,Lost Property,Car Service Company Complaint,1
+TLC,Lost Property,Clothing/Glasses,3179
+TLC,Lost Property,Driver Complaint - Non Passenger,1
+TLC,Lost Property,Driver Complaint - Passenger,1
+TLC,Lost Property,Electronics/Phones,12925
+TLC,Lost Property,Jewelry,506
+TLC,Lost Property,Lost and Found,1
+TLC,Lost Property,Musical Instrument,59
+TLC,Lost Property,Other,6072
+TLC,Lost Property,Sports Equipment,111
+TLC,Lost Property,Vehicle Complaint,1
+TLC,Taxi Complaint,Car Service Company Complaint,4
+TLC,Taxi Complaint,Car Service Company Report,2
+TLC,Taxi Complaint,Driver Complaint,2
+TLC,Taxi Complaint,Driver Complaint - Non Passenger,13370
+TLC,Taxi Complaint,Driver Complaint - Passenger,33802
+TLC,Taxi Complaint,Driver Report - Non Passenger,5
+TLC,Taxi Complaint,Driver Report - Passenger,11
+TLC,Taxi Complaint,Insurance Information Requested,177
+TLC,Taxi Complaint,Jewelry,1
+TLC,Taxi Complaint,Vehicle Complaint,879
+TLC,Taxi Compliment,Car Service Company Report,1
+TLC,Taxi Compliment,Driver Complaint,1
+TLC,Taxi Compliment,Driver Complaint - Non Passenger,2
+TLC,Taxi Compliment,Driver Complaint - Passenger,3
+TLC,Taxi Compliment,Driver Compliment,607
+TLC,Taxi Compliment,Driver Report - Passenger,1
+TLC,Taxi Licensee Complaint,Car Service Company Complaint,1
+TLC,Taxi Licensee Complaint,Driver Complaint,43
+TLC,Taxi Licensee Complaint,Driver Complaint - Non Passenger,6
+TLC,Taxi Licensee Complaint,Driver Complaint - Passenger,4
+TLC,Taxi Licensee Complaint,Driver Compliment,1
+TLC,Taxi Licensee Complaint,Owner/Broker/Agent Complaint,7
+TLC,Taxi Licensee Complaint,Vehicle Complaint,2
+TLC,Taxi Licensee Complaint,Vehicle Report,1
+TLC,Taxi Report,Driver Complaint - Passenger,1
+TLC,Taxi Report,Driver Report - Non Passenger,1012
+TLC,Taxi Report,Driver Report - Passenger,3533
+TLC,Taxi Report,Vehicle Report,279

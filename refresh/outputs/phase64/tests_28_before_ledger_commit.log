@@ -1,0 +1,33 @@
+test_alternate_state_cannot_steal_pending_database_update (__main__.Updates.test_alternate_state_cannot_steal_pending_database_update) ... ok
+test_approved_tonnage_key_removal (__main__.Updates.test_approved_tonnage_key_removal) ... ok
+test_changed_file_before_connection (__main__.Updates.test_changed_file_before_connection) ... ok
+test_duplicate_clean_records_rejected_even_with_new_hash (__main__.Updates.test_duplicate_clean_records_rejected_even_with_new_hash) ... ok
+test_extra_unplanned_document_blocks (__main__.Updates.test_extra_unplanned_document_blocks) ... ok
+test_gate_change_mid_integration_preserves_pointer (__main__.Updates.test_gate_change_mid_integration_preserves_pointer) ... ok
+test_guard_blocks_integration_without_connection (__main__.Updates.test_guard_blocks_integration_without_connection) ... ok
+test_hard_exit_leaves_lock_and_durable_recovery (__main__.Updates.test_hard_exit_leaves_lock_and_durable_recovery) ... ok
+test_integer_overflow_rejected_before_connection (__main__.Updates.test_integer_overflow_rejected_before_connection) ... ok
+test_invalid_hash_before_connection (__main__.Updates.test_invalid_hash_before_connection) ... ok
+test_inventory_removal_preserves_remaining_multiplicity (__main__.Updates.test_inventory_removal_preserves_remaining_multiplicity) ... ok
+test_keyboard_interrupt_recovery (__main__.Updates.test_keyboard_interrupt_recovery) ... ok
+test_new_corrections_repeat_and_bin_multiplicity (__main__.Updates.test_new_corrections_repeat_and_bin_multiplicity) ... ok
+test_next_candidate_uses_applied_lineage (__main__.Updates.test_next_candidate_uses_applied_lineage) ... ok
+test_original_csv_baseline_adapter_offline (__main__.Updates.test_original_csv_baseline_adapter_offline) ... ok
+test_partial_mongo_failure_and_replay (__main__.Updates.test_partial_mongo_failure_and_replay) ... ok
+test_pending_plan_blocks_different_candidate (__main__.Updates.test_pending_plan_blocks_different_candidate) ... ok
+test_postgres_baseline_drift_blocks (__main__.Updates.test_postgres_baseline_drift_blocks) ... ok
+test_postgres_commit_then_failure_recovers (__main__.Updates.test_postgres_commit_then_failure_recovers) ... ok
+test_postgres_constraint_failure_preserves_baseline (__main__.Updates.test_postgres_constraint_failure_preserves_baseline) ... ok
+test_precommit_sql_error_rolls_back (__main__.Updates.test_precommit_sql_error_rolls_back) ... ok
+test_real_ordered_bulk_validator_failure_recovers (__main__.Updates.test_real_ordered_bulk_validator_failure_recovers) ... ok
+test_recovery_detects_unrelated_manual_change (__main__.Updates.test_recovery_detects_unrelated_manual_change) ... ok
+test_recovery_plan_checksum_drift_blocks (__main__.Updates.test_recovery_plan_checksum_drift_blocks) ... ok
+test_review_candidate_and_gate (__main__.Updates.test_review_candidate_and_gate) ... ok
+test_schema_drift_after_enrollment_blocks (__main__.Updates.test_schema_drift_after_enrollment_blocks) ... ok
+test_unapproved_then_explicit_request_removal (__main__.Updates.test_unapproved_then_explicit_request_removal) ... ok
+test_value_only_baseline_drift_blocks (__main__.Updates.test_value_only_baseline_drift_blocks) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 60.091s
+
+OK

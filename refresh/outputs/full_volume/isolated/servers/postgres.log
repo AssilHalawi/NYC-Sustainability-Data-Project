@@ -1,0 +1,21 @@
+2026-11-30 19:36:50.327 EET [268068] LOG:  starting PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-30 19:36:50.327 EET [268068] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-11-30 19:36:50.391 EET [342208] LOG:  database system was shut down at 2026-11-30 19:27:34 EET
+2026-11-30 19:36:50.406 EET [268068] LOG:  database system is ready to accept connections
+2026-11-30 19:41:50.392 EET [341600] LOG:  checkpoint starting: time
+2026-11-30 19:41:53.822 EET [341600] LOG:  checkpoint complete: wrote 31 buffers (0.2%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=3.392 s, sync=0.012 s, total=3.431 s; sync files=8, longest=0.004 s, average=0.002 s; distance=200 kB, estimate=200 kB; lsn=0/5CBE6D0, redo lsn=0/5CBE678
+2026-11-30 19:51:50.840 EET [341600] LOG:  checkpoint starting: time
+2026-11-30 19:51:56.565 EET [341600] LOG:  checkpoint complete: wrote 51 buffers (0.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=5.575 s, sync=0.101 s, total=5.726 s; sync files=42, longest=0.021 s, average=0.003 s; distance=246 kB, estimate=246 kB; lsn=0/5CFC210, redo lsn=0/5CFC168
+2026-11-30 19:56:50.583 EET [341600] LOG:  checkpoint starting: time
+2026-11-30 19:57:33.548 EET [341600] LOG:  checkpoint complete: wrote 393 buffers (2.4%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=42.893 s, sync=0.044 s, total=42.965 s; sync files=27, longest=0.011 s, average=0.002 s; distance=6022 kB, estimate=6022 kB; lsn=0/62DDAB0, redo lsn=0/62DDA20
+2026-11-30 20:01:50.565 EET [341600] LOG:  checkpoint starting: time
+2026-11-30 20:01:51.809 EET [341600] LOG:  checkpoint complete: wrote 11 buffers (0.1%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.201 s, sync=0.018 s, total=1.245 s; sync files=2, longest=0.017 s, average=0.009 s; distance=71 kB, estimate=5427 kB; lsn=0/62EF7E8, redo lsn=0/62EF790
+2026-11-30 20:16:50.829 EET [341600] LOG:  checkpoint starting: time
+2026-11-30 20:16:51.082 EET [341600] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.222 s, sync=0.003 s, total=0.254 s; sync files=2, longest=0.002 s, average=0.002 s; distance=11 kB, estimate=4885 kB; lsn=0/62F26E8, redo lsn=0/62F2690
+2026-11-30 22:57:30.889 EET [268068] LOG:  received fast shutdown request
+2026-11-30 22:57:30.892 EET [268068] LOG:  aborting any active transactions
+2026-11-30 22:57:30.912 EET [268068] LOG:  background worker "logical replication launcher" (PID 315720) exited with exit code 1
+2026-11-30 22:57:30.914 EET [341600] LOG:  shutting down
+2026-11-30 22:57:30.917 EET [341600] LOG:  checkpoint starting: shutdown immediate
+2026-11-30 22:57:30.953 EET [341600] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.039 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=4397 kB; lsn=0/62F2798, redo lsn=0/62F2798
+2026-11-30 22:57:31.019 EET [268068] LOG:  database system is shut down

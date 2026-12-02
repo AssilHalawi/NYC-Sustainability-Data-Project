@@ -1,0 +1,65 @@
+{
+  "executions": [
+    {
+      "command": [
+        "C:\\Program Files\\Python311\\python.exe",
+        "-B",
+        "refresh/pipeline.py",
+        "--acquire",
+        "--reconcile",
+        "--end",
+        "2026-11-01",
+        "--page-size",
+        "1000"
+      ],
+      "started_utc": "2026-11-30T17:29:54.150417+00:00",
+      "free_bytes_before": 192096690176,
+      "data_bytes_before": 2944343887,
+      "optional_token_present": false,
+      "source_sha256": {
+        "refresh/pipeline.py": "5e60f5ae16ee01d87f9d922d4152c4b4236406086cf5952893c5e77936ec8393",
+        "refresh/workflow.py": "25c9c95ccf5d13f1071edd4a8923ef024301f87a3b652c5cea4393faf6044136",
+        "refresh/database_updates.py": "4c13bf4a5a2b5b3e37599a2408c7b1378296f49d8948171a6aca1af053f2f0fa",
+        "cleaning/cleaning_functions.py": "133912a88e751b277f2178605118d4905afbcaafcba7a6b7617ec12c2f597f55"
+      },
+      "exit_code": 1,
+      "elapsed_seconds": 14.375,
+      "completed_utc": "2026-11-30T17:30:08.548546+00:00",
+      "free_bytes_after": 192096673792,
+      "data_bytes_after": 2944343887
+    },
+    {
+      "command": [
+        "C:\\Program Files\\Python311\\python.exe",
+        "-B",
+        "refresh/pipeline.py",
+        "--acquire",
+        "--reconcile",
+        "--end",
+        "2026-11-01",
+        "--page-size",
+        "1000"
+      ],
+      "started_utc": "2026-11-30T17:30:34.236609+00:00",
+      "free_bytes_before": 192095952896,
+      "data_bytes_before": 2944343887,
+      "optional_token_present": false,
+      "source_sha256": {
+        "refresh/pipeline.py": "5e60f5ae16ee01d87f9d922d4152c4b4236406086cf5952893c5e77936ec8393",
+        "refresh/workflow.py": "25c9c95ccf5d13f1071edd4a8923ef024301f87a3b652c5cea4393faf6044136",
+        "refresh/database_updates.py": "4c13bf4a5a2b5b3e37599a2408c7b1378296f49d8948171a6aca1af053f2f0fa",
+        "cleaning/cleaning_functions.py": "133912a88e751b277f2178605118d4905afbcaafcba7a6b7617ec12c2f597f55"
+      },
+      "exit_code": 1,
+      "elapsed_seconds": 10100.483999999939,
+      "completed_utc": "2026-11-30T20:18:54.725226+00:00",
+      "free_bytes_after": 182756962304,
+      "data_bytes_after": 5891029576
+    }
+  ],
+  "historical_files_verified": 562,
+  "request_count": 1130,
+  "full_volume_certified": false,
+  "isolated_full_volume_executed": false,
+  "actual_databases_accessed": false
+}

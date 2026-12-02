@@ -1,0 +1,415 @@
+[
+  {
+    "district": "BKS13",
+    "districtcode": "313",
+    "objectid": "7",
+    "shape_area": "88149641.6838102",
+    "shape_length": "65744.9470366868"
+  },
+  {
+    "district": "BX08",
+    "districtcode": "208",
+    "objectid": "12",
+    "shape_area": "92068731.8051143",
+    "shape_length": "47818.9067577367"
+  },
+  {
+    "district": "SI01",
+    "districtcode": "501",
+    "objectid": "105",
+    "shape_area": "376186283.657435",
+    "shape_length": "154338.930788704"
+  },
+  {
+    "district": "MN11",
+    "districtcode": "111",
+    "objectid": "36",
+    "shape_area": "66146445.0668882",
+    "shape_length": "59502.7831201084"
+  },
+  {
+    "district": "QW06",
+    "districtcode": "406",
+    "objectid": "25",
+    "shape_area": "82699245.8224902",
+    "shape_length": "42743.8055957317"
+  },
+  {
+    "district": "BX10",
+    "districtcode": "210",
+    "objectid": "84",
+    "shape_area": "173188233.129186",
+    "shape_length": "244592.555194749"
+  },
+  {
+    "district": "BX06",
+    "districtcode": "206",
+    "objectid": "67",
+    "shape_area": "42664311.6108459",
+    "shape_length": "35875.7098668"
+  },
+  {
+    "district": "MN01",
+    "districtcode": "101",
+    "objectid": "72",
+    "shape_area": "40710976.0632209",
+    "shape_length": "62155.4849343709"
+  },
+  {
+    "district": "BKS14",
+    "districtcode": "314",
+    "objectid": "5",
+    "shape_area": "82175672.0687298",
+    "shape_length": "49291.7915131071"
+  },
+  {
+    "district": "BX01",
+    "districtcode": "201",
+    "objectid": "29",
+    "shape_area": "60404623.5361619",
+    "shape_length": "33327.9274479455"
+  },
+  {
+    "district": "QW04",
+    "districtcode": "404",
+    "objectid": "15",
+    "shape_area": "65739883.2116306",
+    "shape_length": "37018.5089076273"
+  },
+  {
+    "district": "QE12",
+    "districtcode": "412",
+    "objectid": "3",
+    "shape_area": "267333544.348302",
+    "shape_length": "65933.7509525143"
+  },
+  {
+    "district": "MN10",
+    "districtcode": "110",
+    "objectid": "57",
+    "shape_area": "39080798.8082581",
+    "shape_length": "35834.0231815627"
+  },
+  {
+    "district": "BKS11",
+    "districtcode": "311",
+    "objectid": "1",
+    "shape_area": "103176292.560448",
+    "shape_length": "51566.6174118864"
+  },
+  {
+    "district": "BX11",
+    "districtcode": "211",
+    "objectid": "38",
+    "shape_area": "100314485.11811",
+    "shape_length": "45740.5755855166"
+  },
+  {
+    "district": "BKN03",
+    "districtcode": "303",
+    "objectid": "47",
+    "shape_area": "79461307.8855553",
+    "shape_length": "36213.7011539382"
+  },
+  {
+    "district": "QW02",
+    "districtcode": "402",
+    "objectid": "14",
+    "shape_area": "139894468.706061",
+    "shape_length": "72182.0097745765"
+  },
+  {
+    "district": "MN02",
+    "districtcode": "102",
+    "objectid": "17",
+    "shape_area": "37719022.1000202",
+    "shape_length": "34894.0812518556"
+  },
+  {
+    "district": "BX02",
+    "districtcode": "202",
+    "objectid": "81",
+    "shape_area": "60936873.6642455",
+    "shape_length": "44041.1769987288"
+  },
+  {
+    "district": "BX07",
+    "districtcode": "207",
+    "objectid": "24",
+    "shape_area": "53309975.0018501",
+    "shape_length": "44770.2677261644"
+  },
+  {
+    "district": "QE13",
+    "districtcode": "413",
+    "objectid": "70",
+    "shape_area": "350474986.3408",
+    "shape_length": "139785.027940988"
+  },
+  {
+    "district": "BKN05",
+    "districtcode": "305",
+    "objectid": "68",
+    "shape_area": "155476281.830201",
+    "shape_length": "65141.6872514557"
+  },
+  {
+    "district": "BKS18",
+    "districtcode": "318",
+    "objectid": "27",
+    "shape_area": "235669556.240949",
+    "shape_length": "190165.994900104"
+  },
+  {
+    "district": "QE08",
+    "districtcode": "408",
+    "objectid": "34",
+    "shape_area": "207564769.09462",
+    "shape_length": "69460.6611871123"
+  },
+  {
+    "district": "BKN02",
+    "districtcode": "302",
+    "objectid": "6",
+    "shape_area": "79329513.5584508",
+    "shape_length": "74172.5994267068"
+  },
+  {
+    "district": "MN03",
+    "districtcode": "103",
+    "objectid": "18",
+    "shape_area": "46882269.9811591",
+    "shape_length": "30452.376332722"
+  },
+  {
+    "district": "SI03",
+    "districtcode": "503",
+    "objectid": "111",
+    "shape_area": "598966577.306305",
+    "shape_length": "179644.131520566"
+  },
+  {
+    "district": "BX09",
+    "districtcode": "209",
+    "objectid": "33",
+    "shape_area": "114265677.429048",
+    "shape_length": "62240.3230204072"
+  },
+  {
+    "district": "QE07",
+    "districtcode": "407",
+    "objectid": "37",
+    "shape_area": "328355521.207901",
+    "shape_length": "139166.297580085"
+  },
+  {
+    "district": "MN08",
+    "districtcode": "108",
+    "objectid": "77",
+    "shape_area": "55045848.1352828",
+    "shape_length": "50711.6179973132"
+  },
+  {
+    "district": "QW03",
+    "districtcode": "403",
+    "objectid": "55",
+    "shape_area": "83486806.8719726",
+    "shape_length": "41785.2161712463"
+  },
+  {
+    "district": "MN07",
+    "districtcode": "107",
+    "objectid": "53",
+    "shape_area": "53154204.4452353",
+    "shape_length": "39863.562990284"
+  },
+  {
+    "district": "BKS12",
+    "districtcode": "312",
+    "objectid": "44",
+    "shape_area": "99525578.5252603",
+    "shape_length": "52245.8114542218"
+  },
+  {
+    "district": "BKS07",
+    "districtcode": "307",
+    "objectid": "9",
+    "shape_area": "104170793.037197",
+    "shape_length": "88629.7241844823"
+  },
+  {
+    "district": "MN06",
+    "districtcode": "106",
+    "objectid": "79",
+    "shape_area": "38695300.3940392",
+    "shape_length": "40166.8341904892"
+  },
+  {
+    "district": "BKS06",
+    "districtcode": "306",
+    "objectid": "42",
+    "shape_area": "85496311.8803734",
+    "shape_length": "82104.1403475627"
+  },
+  {
+    "district": "QW09",
+    "districtcode": "409",
+    "objectid": "69",
+    "shape_area": "107323975.097955",
+    "shape_length": "50763.0507178257"
+  },
+  {
+    "district": "QW05",
+    "districtcode": "405",
+    "objectid": "16",
+    "shape_area": "210400593.977785",
+    "shape_length": "70038.3422015995"
+  },
+  {
+    "district": "BKN08",
+    "districtcode": "308",
+    "objectid": "59",
+    "shape_area": "45592924.8409925",
+    "shape_length": "38230.0253513291"
+  },
+  {
+    "district": "BKN04",
+    "districtcode": "304",
+    "objectid": "10",
+    "shape_area": "56663153.8401276",
+    "shape_length": "37008.0607397795"
+  },
+  {
+    "district": "MN04",
+    "districtcode": "104",
+    "objectid": "54",
+    "shape_area": "49291774.1227702",
+    "shape_length": "67934.9898336536"
+  },
+  {
+    "district": "BKN17",
+    "districtcode": "317",
+    "objectid": "50",
+    "shape_area": "93792742.0714619",
+    "shape_length": "43342.1457121813"
+  },
+  {
+    "district": "QW01",
+    "districtcode": "401",
+    "objectid": "31",
+    "shape_area": "171539025.714596",
+    "shape_length": "90042.7092581013"
+  },
+  {
+    "district": "QE14",
+    "districtcode": "414",
+    "objectid": "61",
+    "shape_area": "195730274.292658",
+    "shape_length": "211869.990852917"
+  },
+  {
+    "district": "MN09",
+    "districtcode": "109",
+    "objectid": "64",
+    "shape_area": "41892850.0922369",
+    "shape_length": "34956.2984998256"
+  },
+  {
+    "district": "BKS10",
+    "districtcode": "310",
+    "objectid": "43",
+    "shape_area": "111314430.538751",
+    "shape_length": "44793.5363815333"
+  },
+  {
+    "district": "BX05",
+    "districtcode": "205",
+    "objectid": "66",
+    "shape_area": "38318801.4026421",
+    "shape_length": "29401.3093956689"
+  },
+  {
+    "district": "BKS15",
+    "districtcode": "315",
+    "objectid": "8",
+    "shape_area": "131646885.791152",
+    "shape_length": "115287.610678365"
+  },
+  {
+    "district": "SI02",
+    "districtcode": "502",
+    "objectid": "107",
+    "shape_area": "593136505.93265",
+    "shape_length": "140814.393976328"
+  },
+  {
+    "district": "MN12",
+    "districtcode": "112",
+    "objectid": "58",
+    "shape_area": "77969957.3741703",
+    "shape_length": "56210.5641066989"
+  },
+  {
+    "district": "BKN09",
+    "districtcode": "309",
+    "objectid": "49",
+    "shape_area": "45330379.219817",
+    "shape_length": "29962.7373800123"
+  },
+  {
+    "district": "BKN16",
+    "districtcode": "316",
+    "objectid": "48",
+    "shape_area": "51768706.6724511",
+    "shape_length": "32997.4390849456"
+  },
+  {
+    "district": "BX03",
+    "districtcode": "203",
+    "objectid": "41",
+    "shape_area": "44815535.8312464",
+    "shape_length": "33496.5275614337"
+  },
+  {
+    "district": "QE11",
+    "districtcode": "411",
+    "objectid": "35",
+    "shape_area": "260815937.2357",
+    "shape_length": "97698.6444873169"
+  },
+  {
+    "district": "BX12",
+    "districtcode": "212",
+    "objectid": "62",
+    "shape_area": "154896631.033925",
+    "shape_length": "83998.1832855759"
+  },
+  {
+    "district": "QE10",
+    "districtcode": "410",
+    "objectid": "65",
+    "shape_area": "171654991.776495",
+    "shape_length": "105183.675342522"
+  },
+  {
+    "district": "MN05",
+    "districtcode": "105",
+    "objectid": "46",
+    "shape_area": "43796730.4747513",
+    "shape_length": "35287.5716526556"
+  },
+  {
+    "district": "BX04",
+    "districtcode": "204",
+    "objectid": "20",
+    "shape_area": "55533418.2733547",
+    "shape_length": "31292.4240501983"
+  },
+  {
+    "district": "BKN01",
+    "districtcode": "301",
+    "objectid": "2",
+    "shape_area": "131764337.590001",
+    "shape_length": "69086.7063077518"
+  }
+]

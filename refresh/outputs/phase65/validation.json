@@ -1,0 +1,44 @@
+{
+  "synthetic_only": true,
+  "workflow_tests": 18,
+  "database_regressions": 28,
+  "acquisition_regressions": 32,
+  "case_archives": [
+    "case-04d6900e.zip",
+    "case-05aace05.zip",
+    "case-33724b2e.zip",
+    "case-3aa345eb.zip",
+    "case-43b33626.zip",
+    "case-5c36484d.zip",
+    "case-6c35190e.zip",
+    "case-765f310b.zip",
+    "case-82f92ebb.zip",
+    "case-99e0ee51.zip",
+    "case-9c7a6bdc.zip",
+    "case-9f43f39a.zip",
+    "case-a463d0af.zip",
+    "case-b0e87393.zip",
+    "case-eb1b8e48.zip",
+    "case-eea8204b.zip",
+    "case-f8662868.zip",
+    "case-f91b83b9.zip"
+  ],
+  "authorized_archives_verified": 13,
+  "original_integration_functions_unchanged": true,
+  "original_integration_constants_unchanged": true,
+  "source_sha256": {
+    "refresh/workflow.py": "7747b682c84b35cfeec38a6b5faa90b60fbf78784a5abf2b6a1506ce0ebb454a",
+    "refresh/test_workflow.py": "a964f7e61ff7694e8de10f6e203742d0d24804bcf0d7465daf231c123dfe49cc",
+    "refresh/database_updates.py": "1317c46055733eb6fc72f7e1ac3b9c067ce3f0448413ddd2f4a517b0d9ed2b52",
+    "integration/integration.py": "afe0079d2ee9d01aee7eeb821a60c20aae7e408955d48b6e50bf29f1135d236c"
+  },
+  "protected_files": 1204,
+  "intentional_changed_files": [
+    "integration/integration.py",
+    "refresh/database_updates.py",
+    "refresh/README.md"
+  ],
+  "powerbi_connections_sha256": "679da6f802a2eeccbdf34c961bd0b3c690a411a09115ba053a11392c66ca494f",
+  "powerbi_engine_executed": false,
+  "full_volume_verified": false
+}

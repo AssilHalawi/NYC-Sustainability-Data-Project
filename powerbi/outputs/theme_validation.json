@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "schema": "reportThemeSchema-2.159.json",
+  "schema_sha256": "c45b38456a9c14426fdbf5f6c9fff582483bae89d5c9047e38969abce1ba9722",
+  "theme_sha256": "3e6b758e38979070fdd6349d561103e9ca514e7f89525a17e3e7542bb3cd7d9d",
+  "validator": "Draft202012Validator",
+  "errors": [],
+  "protected_pbix_m_dax_and_integration_unchanged": true,
+  "protected_files": 5,
+  "text_contrast_ratios": {
+    "forest_on_white": 13.351532358635524,
+    "forest_on_canvas": 12.14056776082691,
+    "white_on_forest": 13.351532358635524,
+    "forest_on_amber": 5.541177945277237
+  },
+  "desktop_import_tested": false
+}

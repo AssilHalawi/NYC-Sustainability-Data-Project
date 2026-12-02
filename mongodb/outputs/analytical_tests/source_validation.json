@@ -1,0 +1,7 @@
+{
+  "total_2025_adverse": 206650,
+  "located": 204236,
+  "within_radius": 246,
+  "closest_boundary_margin_m": 0.6282140750410008,
+  "method": "Flat JSONL streaming Counters; Decimal duration sums; independent haversine distances; all 58 source hashes checked"
+}

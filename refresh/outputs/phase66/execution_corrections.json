@@ -1,0 +1,5 @@
+{
+  "source_pin_recheck": "The first notebook run passed 24 control, 28 database and 32 acquisition cases but intentionally failed its final source-hash check because the lock-handoff correction was made during the run. Preserved pre_handoff_fix_validation.ipynb and execution logs. A fresh full execution pins and tests the final source.",
+  "handoff_fix": "Persist Desktop hold before ready_retry releases updater/advisory locks; test asserts updater mutex exists at hold persistence.",
+  "actual_database_connections": false
+}

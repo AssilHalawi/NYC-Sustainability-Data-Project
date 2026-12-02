@@ -1,0 +1,32 @@
+dataset,issue,action,affected_rows,justification
+tonnage,Numeric/date formats,Parse dates and numeric quantities,25355,"Source tons preserved; no rounding, capping or imputation"
+tonnage,Grouped numbers,Parse validated leaves thousands separators,26,Formatting is not missing data
+tonnage,Missing measurements,Keep null instead of imputing zero,25355,Program absence and missing reporting cannot be distinguished reliably
+bins,Text/count formats,Normalize categorical text and parse nullable integer counts,76,Keep site names; validate nonnegative whole counts
+bins,Repeated site keys,Retain and flag participating rows,7,Not exact duplicates; do not merge counts without source confirmation
+311,Date/numeric types,Parse source timestamps and coordinates; keep identifiers as strings,1051360,No creation-period cutoff inside the cleaner
+311,City text,Standardize verified case/whitespace and field-specific unknown values,82,Do not infer city or district from other text
+311,Park-name case pair,Map Crotona Park to CROTONA PARK,3,Verified equivalence; other names unchanged
+311,borough sentinel,Represent reviewed unknown/not-applicable values as null,692,Raw value remains available by request key in immutable raw data
+311,park_borough sentinel,Represent reviewed unknown/not-applicable values as null,692,Raw value remains available by request key in immutable raw data
+311,park_facility_name sentinel,Represent reviewed unknown/not-applicable values as null,1043629,Raw value remains available by request key in immutable raw data
+311,descriptor_2 sentinel,Represent reviewed unknown/not-applicable values as null,539945,Raw value remains available by request key in immutable raw data
+311,police_precinct sentinel,Represent reviewed unknown/not-applicable values as null,10781,Raw value remains available by request key in immutable raw data
+311,closed_before_created,Retain records; flag or preserve null district/coordinates,2,"No unsupported correction, deletion or geographical assignment"
+311,resolution_before_created,Retain records; flag or preserve null district/coordinates,11725,"No unsupported correction, deletion or geographical assignment"
+311,status_date_conflict,Retain records; flag or preserve null district/coordinates,1988,"No unsupported correction, deletion or geographical assignment"
+311,zip_format_invalid,Retain records; flag or preserve null district/coordinates,2,"No unsupported correction, deletion or geographical assignment"
+311,district_unassigned,Retain records; flag or preserve null district/coordinates,15990,"No unsupported correction, deletion or geographical assignment"
+311,coordinates_missing,Retain records; flag or preserve null district/coordinates,12831,"No unsupported correction, deletion or geographical assignment"
+311,Closure duration,Keep only valid Closed-case durations,1037900,"Unresolved, inconsistent-status and negative-chronology durations stay null"
+311,Request purpose,"Distinguish demand, adverse and mixed requests",1051360,Topic relevance is not proof of failed service
+tonnage,Exact duplicates,Check all rows; no deletion when none found,0,Repeated site labels alone do not prove duplicated records
+tonnage,IQR outlier review,Retain observed high/low values; no clipping,1769,"Global IQR is a screening rule, not evidence of a faulty measurement"
+tonnage,Negative quantities,Check and retain flagged rows; no unsupported replacement,0,No negative quantities found in these historical data
+bins,Exact duplicates,Check all rows; no deletion when none found,0,Repeated site labels alone do not prove duplicated records
+bins,IQR outlier review,Retain observed high/low values; no clipping,11,"Global IQR is a screening rule, not evidence of a faulty measurement"
+bins,Negative quantities,Check and retain flagged rows; no unsupported replacement,0,No negative quantities found in these historical data
+bins,Missing values,Preserve null; do not invent site information,3,No imputation is supported by this inventory snapshot
+bins,Fractional counts,Validate whole nonnegative counts,0,No invalid historical bin counts found; future invalid counts become flagged nulls
+311,Duplicate request keys / exact records,Check globally; retain all unique records,0,A globally unique included request key also rules out identical complete records
+311,Impossible latitude/longitude,"Check latitude [-90,90] and longitude [-180,180]",0,Global bounds only; this does not establish NYC spatial accuracy

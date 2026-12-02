@@ -1,0 +1,175 @@
+// Create individually with Modeling > New measure. Helpers can be hidden.
+// DimDate is daily but facts are monthly: select complete months only.
+Whole Months Selected =
+VAR DaysExpected = SUMX(VALUES(DimDate[MonthStart]), DAY(EOMONTH(DimDate[MonthStart],0)))
+RETURN COUNTROWS(DimDate) = DaysExpected
+
+Waste Coverage Complete =
+VAR Districts = COUNTROWS(FILTER(VALUES(DimDistrict[district_key]),DimDistrict[district_key] <> "UNASSIGNED"))
+VAR Expected = Districts * COUNTROWS(VALUES(DimDate[MonthStart]))
+RETURN [Whole Months Selected] && Expected > 0 && COUNTROWS(FactWaste) = Expected
+    && COUNTROWS(FILTER(FactWaste,FactWaste[core_complete] = TRUE())) = Expected
+
+Request Coverage Complete =
+VAR Expected = COUNTROWS(VALUES(DimDistrict[district_key])) * COUNTROWS(VALUES(DimDate[MonthStart]))
+RETURN [Whole Months Selected] && Expected > 0 && COUNTROWS(FactRequests) = Expected
+    && COUNTROWS(FILTER(FactRequests,FactRequests[requests_coverage_complete] = TRUE())) = Expected
+
+Total core collected waste =
+IF([Waste Coverage Complete],SUM(FactWaste[core_collected_tons]))
+
+Total recyclables collected =
+IF([Waste Coverage Complete],SUM(FactWaste[paper_mgp_tons]))
+
+Recycling collection share percentage =
+DIVIDE([Total recyclables collected],[Total core collected waste])
+
+Waste year-over-year change =
+VAR CurrentValue = [Total core collected waste]
+VAR CurrentMonths = VALUES(DimDate[MonthStart])
+VAR PriorMonths = SELECTCOLUMNS(CurrentMonths,"PriorMonth",EDATE(DimDate[MonthStart],-12))
+VAR AvailableMonths = CALCULATE(DISTINCTCOUNT(DimDate[MonthStart]),REMOVEFILTERS(DimDate),TREATAS(PriorMonths,DimDate[MonthStart]))
+VAR PriorValue = CALCULATE([Total core collected waste],REMOVEFILTERS(DimDate),TREATAS(PriorMonths,DimDate[MonthStart]))
+RETURN IF(NOT ISBLANK(CurrentValue) && NOT ISBLANK(PriorValue) && AvailableMonths = COUNTROWS(CurrentMonths),
+    DIVIDE(CurrentValue-PriorValue,PriorValue))
+
+Total adverse complaints =
+IF([Request Coverage Complete],SUM(FactRequests[adverse_requests]))
+
+Complaint year-over-year change =
+VAR CurrentValue = [Total adverse complaints]
+VAR CurrentMonths = VALUES(DimDate[MonthStart])
+VAR PriorMonths = SELECTCOLUMNS(CurrentMonths,"PriorMonth",EDATE(DimDate[MonthStart],-12))
+VAR AvailableMonths = CALCULATE(DISTINCTCOUNT(DimDate[MonthStart]),REMOVEFILTERS(DimDate),TREATAS(PriorMonths,DimDate[MonthStart]))
+VAR PriorValue = CALCULATE([Total adverse complaints],REMOVEFILTERS(DimDate),TREATAS(PriorMonths,DimDate[MonthStart]))
+RETURN IF(NOT ISBLANK(CurrentValue) && NOT ISBLANK(PriorValue) && AvailableMonths = COUNTROWS(CurrentMonths),
+    DIVIDE(CurrentValue-PriorValue,PriorValue))
+
+Mean eligible closure hours =
+IF([Request Coverage Complete],DIVIDE(SUM(FactRequests[closure_hours_sum]),SUM(FactRequests[eligible_closed_requests])))
+
+Eligible closure percentage =
+IF([Request Coverage Complete],DIVIDE(SUM(FactRequests[eligible_closed_requests]),SUM(FactRequests[adverse_requests])))
+
+Last successful integration UTC =
+"Integration: " & FORMAT(MAX(RefreshInfo[IntegrationCompletedUTC]),"yyyy-MM-dd HH:mm:ss") & " UTC"
+
+// Pages 1–2: exact checklist proposals; PBIX bindings confirm use where present,
+// but expressions have NOT been extracted from the model. Confirm exact Desktop DAX.
+Selected reporting months =VAR FirstMonth = MIN(DimDate[MonthStart])VAR LastMonth = MAX(DimDate[MonthStart])VAR MonthCount = COUNTROWS(VALUES(DimDate[MonthStart]))RETURN IF(ISBLANK(FirstMonth), "No reporting months selected",    "Selected months: " & FORMAT(FirstMonth,"yyyy-MM") & " to " &    FORMAT(LastMonth,"yyyy-MM") & " (" & FORMAT(MonthCount,"0") & ")")
+
+Total service demand =IF([Request Coverage Complete], SUM(FactRequests[service_demand_requests]))
+
+Eligible closed complaints =IF([Request Coverage Complete], SUM(FactRequests[eligible_closed_requests]))
+
+Unassigned adverse complaints =VAR UnknownCount = CALCULATE([Total adverse complaints],    KEEPFILTERS(DimDistrict[district_key] = "UNASSIGNED"))RETURN IF([Request Coverage Complete], COALESCE(UnknownCount, 0))
+
+Unassigned complaint note =VAR N = [Unassigned adverse complaints]RETURN IF(ISBLANK(N), "Unassigned: unavailable",    "Unassigned adverse: " & FORMAT(N,"#,##0"))
+
+// Page 3: exact revised formulas supplied by user as manually implemented.
+// These supersede checklist Page 3 formulas; no aliases or older variants added.
+Total reported recycling bins =
+VAR PaperBins = SUM(FactInventory[reported_paper_bins])
+VAR MGPBins = SUM(FactInventory[reported_mgp_bins])
+RETURN
+    IF(
+        ISBLANK(PaperBins) && ISBLANK(MGPBins),
+        BLANK(),
+        PaperBins + MGPBins
+    )
+
+Recycling share benchmark =
+CALCULATE(
+    [Recycling collection share percentage],
+    REMOVEFILTERS(DimDistrict)
+)
+
+Complaint count benchmark =
+CALCULATE(
+    MEDIANX(
+        FILTER(
+            VALUES(DimDistrict[district_key]),
+            DimDistrict[district_key] <> "UNASSIGNED"
+        ),
+        [Total adverse complaints]
+    ),
+    REMOVEFILTERS(DimDistrict)
+)
+
+Priority review flag =
+VAR Share = [Recycling collection share percentage]
+VAR Complaints = [Total adverse complaints]
+VAR ShareBenchmark = [Recycling share benchmark]
+VAR ComplaintBenchmark = [Complaint count benchmark]
+RETURN
+    IF(
+        HASONEVALUE(DimDistrict[district_key])
+            && SELECTEDVALUE(DimDistrict[district_key]) <> "UNASSIGNED"
+            && NOT ISBLANK(Share)
+            && NOT ISBLANK(Complaints)
+            && NOT ISBLANK(ShareBenchmark)
+            && NOT ISBLANK(ComplaintBenchmark),
+        IF(
+            Share < ShareBenchmark
+                && Complaints > ComplaintBenchmark,
+            1,
+            0
+        ),
+        BLANK()
+    )
+
+Priority district count =
+COUNTROWS(
+    FILTER(
+        VALUES(DimDistrict[district_key]),
+        [Priority review flag] = 1
+    )
+)
+
+District priority insights =
+VAR Candidates =
+    FILTER(
+        VALUES(DimDistrict[district_key]),
+        [Priority review flag] = 1
+    )
+VAR CandidateCount = COUNTROWS(Candidates)
+VAR TopDistricts =
+    TOPN(
+        3,
+        Candidates,
+        [Total adverse complaints], DESC,
+        DimDistrict[district_key], ASC
+    )
+VAR DistrictNames =
+    CONCATENATEX(
+        TopDistricts,
+        DimDistrict[district_key],
+        ", ",
+        [Total adverse complaints], DESC
+    )
+RETURN
+    SWITCH(
+        TRUE(),
+        NOT [Waste Coverage Complete]
+            || NOT [Request Coverage Complete],
+        "Insufficient reporting coverage for priority screening.",
+        ISEMPTY(Candidates),
+        "No districts meet both priority screening criteria.",
+        FORMAT(CandidateCount, "0")
+            & " districts qualify for priority review."
+            & UNICHAR(10) & UNICHAR(10)
+            & "Focus first on: " & DistrictNames & "."
+            & UNICHAR(10) & UNICHAR(10)
+            & "Investigate recycling opportunities, sanitation problems and publicly listed bin coverage."
+    )
+
+Priority bubble color =
+SWITCH(
+    [Priority review flag],
+    1, "#DC9950",
+    0, "#24966D",
+    "#BFC7C3"
+)
+
+// Formula unavailable: Total refuse collected; Total paper collected;
+// Total MGP collected; Adverse complaints display. Visual bindings confirm names only.

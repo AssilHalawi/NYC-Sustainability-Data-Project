@@ -1,0 +1,723 @@
+{
+  "id": "sxx4-xhzg",
+  "name": "Public Recycling Bins",
+  "assetType": "dataset",
+  "attribution": "Department of Sanitation (DSNY)",
+  "attributionLink": "https://www1.nyc.gov/assets/dsny/site/services/recycling",
+  "averageRating": 0,
+  "category": "Environment",
+  "createdAt": 1341003072,
+  "description": "Locations of public recycling bins throughout NYC. For information on what to recycle in NYC, see: https://www.nyc.gov/site/dsny/collection/residents/recycling.page.",
+  "diciBackend": false,
+  "displayType": "table",
+  "downloadCount": 9463,
+  "hideFromCatalog": false,
+  "hideFromDataJson": false,
+  "locked": false,
+  "newBackend": true,
+  "numberOfComments": 6,
+  "oid": 38915922,
+  "provenance": "official",
+  "publicationAppendEnabled": false,
+  "publicationDate": 1664915718,
+  "publicationGroup": 370782,
+  "publicationStage": "published",
+  "rowClass": "",
+  "rowsUpdatedAt": 1787593173,
+  "rowsUpdatedBy": "d2qk-x9en",
+  "tableId": 18896677,
+  "totalTimesRated": 0,
+  "viewCount": 31659,
+  "viewLastModified": 1787766827,
+  "viewType": "tabular",
+  "approvals": [
+    {
+      "reviewedAt": 1371843757,
+      "reviewedAutomatically": true,
+      "state": "approved",
+      "submissionId": 5016662,
+      "submissionObject": "public_audience_request",
+      "submissionOutcome": "change_audience",
+      "submittedAt": 1371843757,
+      "targetAudience": "public",
+      "workflowId": 2285,
+      "submissionDetails": {
+        "permissionType": "READ"
+      },
+      "submissionOutcomeApplication": {
+        "failureCount": 0,
+        "status": "success"
+      },
+      "submitter": {
+        "id": "5fuc-pqz2",
+        "displayName": "NYC OpenData"
+      }
+    }
+  ],
+  "clientContext": {
+    "clientContextVariables": [],
+    "inheritedVariables": {}
+  },
+  "columns": [
+    {
+      "id": 566206156,
+      "name": "DSNY Zone",
+      "dataTypeName": "text",
+      "description": "DSNY Zones which are Brooklyn North (BKN), Brooklyn South (BKS),  Bronx (BX), Manhattan (MAN), Queens East (QE), Queens West (QW), and Staten Island (SI).",
+      "fieldName": "dsny_zone",
+      "position": 1,
+      "renderTypeName": "text",
+      "tableColumnId": 3319537,
+      "width": 184,
+      "cachedContents": {
+        "non_null": "76",
+        "largest": "SI",
+        "null": "0",
+        "top": [
+          {
+            "item": "MAN",
+            "count": "18"
+          },
+          {
+            "item": "SI",
+            "count": "13"
+          },
+          {
+            "item": "QE",
+            "count": "12"
+          },
+          {
+            "item": "BX",
+            "count": "12"
+          },
+          {
+            "item": "BKN",
+            "count": "11"
+          },
+          {
+            "item": "QW",
+            "count": "8"
+          },
+          {
+            "item": "BKS",
+            "count": "2"
+          }
+        ],
+        "smallest": "BKN",
+        "count": "76",
+        "cardinality": "76"
+      },
+      "format": {}
+    },
+    {
+      "id": 566206158,
+      "name": "DSNY District",
+      "dataTypeName": "text",
+      "description": "DSNY District which contains DSNY Zone Abbreviation (BKN, BKS, BX, M, QE, QW, SI) followed by DSNY District Number. DSNY Districts are coterminous with NYC Community Districts and are written as 2 digit numbers; range is 01 to 18. ",
+      "fieldName": "dsny_district",
+      "position": 2,
+      "renderTypeName": "text",
+      "tableColumnId": 143898869,
+      "cachedContents": {
+        "non_null": "76",
+        "largest": "SI03",
+        "null": "0",
+        "top": [
+          {
+            "item": "BK02",
+            "count": "8"
+          },
+          {
+            "item": "QW04",
+            "count": "7"
+          },
+          {
+            "item": "M02",
+            "count": "7"
+          },
+          {
+            "item": "SI01",
+            "count": "5"
+          },
+          {
+            "item": "BX06",
+            "count": "5"
+          },
+          {
+            "item": "SI02",
+            "count": "5"
+          },
+          {
+            "item": "BX10",
+            "count": "4"
+          },
+          {
+            "item": "QE14",
+            "count": "4"
+          },
+          {
+            "item": "M11",
+            "count": "3"
+          },
+          {
+            "item": "M04",
+            "count": "3"
+          },
+          {
+            "item": "SI03",
+            "count": "3"
+          },
+          {
+            "item": "QE12",
+            "count": "3"
+          },
+          {
+            "item": "M12",
+            "count": "3"
+          },
+          {
+            "item": "QE13",
+            "count": "2"
+          },
+          {
+            "item": "QE08",
+            "count": "2"
+          },
+          {
+            "item": "BK09",
+            "count": "2"
+          },
+          {
+            "item": "M01",
+            "count": "2"
+          },
+          {
+            "item": "BK16",
+            "count": "1"
+          },
+          {
+            "item": "QE07",
+            "count": "1"
+          },
+          {
+            "item": "BK18",
+            "count": "1"
+          }
+        ],
+        "smallest": "BK02",
+        "count": "76",
+        "cardinality": "76"
+      },
+      "format": {}
+    },
+    {
+      "id": 566206157,
+      "name": "Site type",
+      "dataTypeName": "text",
+      "description": "Type of site where public recycling bins are located. Options include: BID, City Agency, District, Non-Profit, Park, School, Sports Arena, Zoo.",
+      "fieldName": "site_type",
+      "position": 3,
+      "renderTypeName": "text",
+      "tableColumnId": 3319538,
+      "width": 208,
+      "cachedContents": {
+        "non_null": "76",
+        "largest": "ZOO",
+        "null": "0",
+        "top": [
+          {
+            "item": "PARK",
+            "count": "49"
+          },
+          {
+            "item": "NON-PROFIT",
+            "count": "5"
+          },
+          {
+            "item": "DISTRICT",
+            "count": "5"
+          },
+          {
+            "item": "ZOO",
+            "count": "5"
+          },
+          {
+            "item": "CITY AGENCY",
+            "count": "4"
+          },
+          {
+            "item": "SCHOOL",
+            "count": "4"
+          },
+          {
+            "item": "BID",
+            "count": "4"
+          }
+        ],
+        "smallest": "BID",
+        "count": "76",
+        "cardinality": "76"
+      },
+      "format": {}
+    },
+    {
+      "id": 566206159,
+      "name": "Site Location",
+      "dataTypeName": "text",
+      "description": "Site name, address, corner, or intersection where public recycling bins are located.",
+      "fieldName": "site_location",
+      "position": 4,
+      "renderTypeName": "text",
+      "tableColumnId": 143898865,
+      "cachedContents": {
+        "non_null": "76",
+        "largest": "WINCHESTER BLVD & UNION TURNPIKE - ALLEY POND PARK HOUSE",
+        "null": "0",
+        "top": [
+          {
+            "item": "BRONX ZOO - THROUGHOUT THE ZOO",
+            "count": "3"
+          },
+          {
+            "item": "RANDALLS ISLAND",
+            "count": "2"
+          },
+          {
+            "item": "PEARL STREET TRIANGLE",
+            "count": "2"
+          },
+          {
+            "item": "ARCHWAY ON ADAMS STREET SIDE",
+            "count": "1"
+          },
+          {
+            "item": "ORCHARD BEACH ROAD - BASKETBALL COURT AREA",
+            "count": "1"
+          },
+          {
+            "item": "141 LIVINGSTON ST - INSIDE BUILDING",
+            "count": "1"
+          },
+          {
+            "item": "B13TH ST/BEACH - ROCKAWAY BEACH",
+            "count": "1"
+          },
+          {
+            "item": "WINCHESTER BLVD & UNION TURNPIKE - ALLEY POND PARK HOUSE",
+            "count": "1"
+          },
+          {
+            "item": "93-29 QUEENS BLVD - LBH RECREATION CENTER",
+            "count": "1"
+          },
+          {
+            "item": "625 FATHER CAPODANNO BLVD - OCEAN BREEZE COMPLEX",
+            "count": "1"
+          },
+          {
+            "item": "CHELSEA WATERSIDE PARK FIELD",
+            "count": "1"
+          },
+          {
+            "item": "PASSERELLE CIRCLE - FLUSHING MEADOW PARK",
+            "count": "1"
+          },
+          {
+            "item": "B92ND ST/BEACH - ROCKAWAY BEACH",
+            "count": "1"
+          },
+          {
+            "item": "765 MANIDA ST - HUNTS POINT RECREATION CENTER",
+            "count": "1"
+          },
+          {
+            "item": "RIVERSIDE DR TO BROADWAY, W 192 ST TO DYCKMAN ST - (JAKOB JAVITZ PLAYGROUND, CORBIN CIRCLE)",
+            "count": "1"
+          },
+          {
+            "item": "PIER 40 COURTYARD AND TUNNEL",
+            "count": "1"
+          },
+          {
+            "item": "120 SCHERMERHORN ST - INSIDE BUILDING",
+            "count": "1"
+          },
+          {
+            "item": "CLOVE RD AND CHESHIRE PL",
+            "count": "1"
+          },
+          {
+            "item": "GREAT KILLS PARK",
+            "count": "1"
+          },
+          {
+            "item": "PIER 51",
+            "count": "1"
+          }
+        ],
+        "smallest": "106-16 173RD ST - DETECTIVE KEITH WILLIAMS RECREATION CENTER",
+        "count": "76",
+        "cardinality": "76"
+      },
+      "format": {}
+    },
+    {
+      "id": 566206160,
+      "name": "Partner",
+      "dataTypeName": "text",
+      "description": "Name of partner organization that maintains the public space bins. ",
+      "fieldName": "partner",
+      "position": 5,
+      "renderTypeName": "text",
+      "tableColumnId": 143898866,
+      "cachedContents": {
+        "non_null": "76",
+        "largest": "TRUST FOR GOVERNORS ISLAND",
+        "null": "0",
+        "top": [
+          {
+            "item": "HUDSON RIVER PARK TRUST",
+            "count": "10"
+          },
+          {
+            "item": "NYC PARKS - FLUSHING MEADOW PARK",
+            "count": "7"
+          },
+          {
+            "item": "NYC PARKS - ROCKAWAY BEACH",
+            "count": "4"
+          },
+          {
+            "item": "BRONX ZOO",
+            "count": "3"
+          },
+          {
+            "item": "DCAS",
+            "count": "3"
+          },
+          {
+            "item": "NYC PARKS - ORCHARD BEACH",
+            "count": "3"
+          },
+          {
+            "item": "N/A",
+            "count": "3"
+          },
+          {
+            "item": "DUMBO IMPROVEMENT DISTRICT",
+            "count": "3"
+          },
+          {
+            "item": "NYC PARKS - RANDALLS ISLAND",
+            "count": "3"
+          },
+          {
+            "item": "CUNY - QUEENS COLLEGE",
+            "count": "2"
+          },
+          {
+            "item": "NYC PARKS - FORT TRYON PARK",
+            "count": "2"
+          },
+          {
+            "item": "NYC PARKS - CLOVE LAKES PARK",
+            "count": "2"
+          },
+          {
+            "item": "NYC PARKS - VIC HANSEN RECREATION CENTER",
+            "count": "1"
+          },
+          {
+            "item": "NYC PARKS - WALKER PARK",
+            "count": "1"
+          },
+          {
+            "item": "BROOKLYN BOTANICAL GARDENS",
+            "count": "1"
+          },
+          {
+            "item": "NYC PARKS -OCEAN BREEZE TRACK COMPLEX",
+            "count": "1"
+          },
+          {
+            "item": "NYC PARKS -OWEN DOLEN RECREATION CENTER",
+            "count": "1"
+          },
+          {
+            "item": "CUNY - COLLEGE OF STATEN ISLAND",
+            "count": "1"
+          },
+          {
+            "item": "NYC PARKS - LYONS POOL",
+            "count": "1"
+          },
+          {
+            "item": "NYC PARKS - ROY WILKINS PARK",
+            "count": "1"
+          }
+        ],
+        "smallest": "BID - DUMBO BROOKLYN HEIGHTS",
+        "count": "76",
+        "cardinality": "76"
+      },
+      "format": {}
+    },
+    {
+      "id": 566206161,
+      "name": "Paper Bins",
+      "dataTypeName": "text",
+      "description": "Number of public recycling bins for recyclable paper.",
+      "fieldName": "paper_bins",
+      "position": 6,
+      "renderTypeName": "text",
+      "tableColumnId": 143898868,
+      "cachedContents": {
+        "non_null": "76",
+        "largest": "7",
+        "null": "0",
+        "top": [
+          {
+            "item": "1",
+            "count": "37"
+          },
+          {
+            "item": "0",
+            "count": "12"
+          },
+          {
+            "item": "2",
+            "count": "5"
+          },
+          {
+            "item": "6",
+            "count": "3"
+          },
+          {
+            "item": "5",
+            "count": "3"
+          },
+          {
+            "item": "4",
+            "count": "3"
+          },
+          {
+            "item": "12",
+            "count": "2"
+          },
+          {
+            "item": "10",
+            "count": "2"
+          },
+          {
+            "item": "7",
+            "count": "2"
+          },
+          {
+            "item": "24",
+            "count": "2"
+          },
+          {
+            "item": "36",
+            "count": "1"
+          },
+          {
+            "item": "31",
+            "count": "1"
+          },
+          {
+            "item": "3",
+            "count": "1"
+          },
+          {
+            "item": "46",
+            "count": "1"
+          },
+          {
+            "item": "40",
+            "count": "1"
+          }
+        ],
+        "smallest": "0",
+        "count": "76",
+        "cardinality": "76"
+      },
+      "format": {}
+    },
+    {
+      "id": 566206162,
+      "name": "MGP Bins",
+      "dataTypeName": "text",
+      "description": "Number of public recycling bins for recyclable metal, glass, and plastic.",
+      "fieldName": "mgp_bins",
+      "position": 7,
+      "renderTypeName": "text",
+      "tableColumnId": 143898867,
+      "cachedContents": {
+        "non_null": "76",
+        "largest": "9",
+        "null": "0",
+        "top": [
+          {
+            "item": "1",
+            "count": "45"
+          },
+          {
+            "item": "2",
+            "count": "4"
+          },
+          {
+            "item": "6",
+            "count": "4"
+          },
+          {
+            "item": "0",
+            "count": "3"
+          },
+          {
+            "item": "4",
+            "count": "3"
+          },
+          {
+            "item": "24",
+            "count": "3"
+          },
+          {
+            "item": "12",
+            "count": "2"
+          },
+          {
+            "item": "5",
+            "count": "2"
+          },
+          {
+            "item": "10",
+            "count": "2"
+          },
+          {
+            "item": "46",
+            "count": "1"
+          },
+          {
+            "item": "7",
+            "count": "1"
+          },
+          {
+            "item": "36",
+            "count": "1"
+          },
+          {
+            "item": "8",
+            "count": "1"
+          },
+          {
+            "item": "31",
+            "count": "1"
+          },
+          {
+            "item": "3",
+            "count": "1"
+          },
+          {
+            "item": "9",
+            "count": "1"
+          },
+          {
+            "item": "40",
+            "count": "1"
+          }
+        ],
+        "smallest": "0",
+        "count": "76",
+        "cardinality": "76"
+      },
+      "format": {}
+    }
+  ],
+  "grants": [
+    {
+      "inherited": false,
+      "type": "viewer",
+      "flags": [
+        "public"
+      ]
+    }
+  ],
+  "metadata": {
+    "rdfSubject": "0",
+    "rdfClass": "",
+    "attachments": [
+      {
+        "filename": "Data-Dictionary-Public-Recycling-Bins-2026-08-26.xlsx",
+        "assetId": "16b51a22-044d-4fb2-aec8-64cca07761de",
+        "name": "Data-Dictionary-Public-Recycling-Bins.xlsx"
+      }
+    ],
+    "custom_fields": {
+      "Update": {
+        "Automation": "No",
+        "Update Frequency Details": "The addition and removal of public recycling bins are managed directly by the individual site location managers. DSNY conducts periodic surveys of these sites and updates the dataset upon completion of each survey.",
+        "Date Made Public": "6/29/2012",
+        "Update Frequency": "As needed",
+        "Data Change Frequency": "Varies"
+      },
+      "Legislative Compliance": {
+        "Geo-coding Attached?": ""
+      },
+      "Dataset Information": {
+        "Agency": "Department of Sanitation (DSNY)"
+      }
+    },
+    "rowLabel": "Description of a public recycling bin location. ",
+    "availableDisplayTypes": [
+      "table",
+      "fatrow",
+      "page"
+    ]
+  },
+  "owner": {
+    "id": "5fuc-pqz2",
+    "displayName": "NYC OpenData",
+    "profileImageUrlLarge": "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName": "NYC OpenData",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "query": {},
+  "rights": [
+    "read"
+  ],
+  "tableAuthor": {
+    "id": "5fuc-pqz2",
+    "displayName": "NYC OpenData",
+    "profileImageUrlLarge": "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName": "NYC OpenData",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "tags": [
+    "public recycling bins",
+    "environmental sustainability",
+    "garbage",
+    "sanitation",
+    "dsny",
+    "bins",
+    "recycle",
+    "dispose"
+  ],
+  "flags": [
+    "default",
+    "ownerMayBeContacted",
+    "restorable",
+    "restorePossibleForType"
+  ]
+}

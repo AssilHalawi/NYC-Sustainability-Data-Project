@@ -1,0 +1,65 @@
+{
+  "reference_run": "runs/20261128T160721Z-78a2d5dc",
+  "source_hashes": {
+    "district_monthly.csv": "b3fffd213ab214bff532cec01539a2ea0888c5bcd9691d96de16bace0e30e1b9",
+    "inventory_snapshot.csv": "9ecea60ba3bee10052c2fc4efe38c5a4a59cac982219e540edcd7f8295a08b5b",
+    "unassigned_monthly.csv": "25b2c8bfca1387a0131b62abb86024e3e8dc021dac3948ec2ae6f560dafeed70"
+  },
+  "expected_model_rows": {
+    "DimDistrict": 60,
+    "FactWaste": 3422,
+    "FactRequests": 3480,
+    "FactInventory": 59
+  },
+  "scenarios": {
+    "2024": {
+      "core_tons": "3559469.4",
+      "recyclables_tons": "577694.5",
+      "share_ratio": "0.1622979256402653721366448606",
+      "adverse": "194062",
+      "eligible": "193112",
+      "mean_hours": "232.8128825054315058774182858",
+      "eligible_ratio": "0.9951046572744792901237748761",
+      "core_yoy_ratio": "0.005724953800393059734614041855",
+      "adverse_yoy_ratio": "-0.05291720553427197969790878700"
+    },
+    "2025": {
+      "core_tons": "3473165.6",
+      "recyclables_tons": "587018.6",
+      "share_ratio": "0.1690154365228078960588576600",
+      "adverse": "206650",
+      "eligible": "204034",
+      "mean_hours": "193.4881601554969588965564563",
+      "eligible_ratio": "0.9873409145898862811517057827",
+      "core_yoy_ratio": "-0.02424625423103791817960283631",
+      "adverse_yoy_ratio": "0.06486586760932073254939143160"
+    },
+    "2026_Jan_Oct": {
+      "core_tons": "2937623.1",
+      "recyclables_tons": "492181.0",
+      "share_ratio": "0.1675439575621528847591101799",
+      "adverse": "180856",
+      "eligible": "175919",
+      "mean_hours": "132.8390113079188591112955394",
+      "eligible_ratio": "0.9727020391914008935285531030",
+      "core_yoy_ratio": "0.01677756317411258161655977595",
+      "adverse_yoy_ratio": "0.002072228809521171086313316563"
+    },
+    "BRONX-02_2025": {
+      "core_tons": "98597.3",
+      "recyclables_tons": "5069.0",
+      "share_ratio": "0.05141114411855091366599288216",
+      "adverse": "1270",
+      "eligible": "1260",
+      "mean_hours": "257.5727213403880087301587302",
+      "eligible_ratio": "0.9921259842519685039370078740"
+    }
+  },
+  "assigned_requests": 1035370,
+  "unassigned_requests": 15990,
+  "inventory": {
+    "records": 76,
+    "paper_bins": 354,
+    "mgp_bins": 395
+  }
+}

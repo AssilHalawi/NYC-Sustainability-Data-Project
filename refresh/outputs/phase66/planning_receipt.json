@@ -1,0 +1,21 @@
+{
+  "scope": "documentation only",
+  "modified_files": [
+    "refresh/README.md",
+    "README.md",
+    "PROJECT_LOG.md",
+    "REQUIREMENTS_TRACKER.md",
+    "AGENTS.md"
+  ],
+  "actual_database_access": false,
+  "scheduler_configured": false,
+  "full_volume_executed": false,
+  "implementation_changed": false,
+  "documentation_sha256": {
+    "refresh/README.md": "3294148c310ad77768139bae11c861ed18d7439119371d4ae320f31c19500b9c",
+    "README.md": "65af5f1a33a9e186f904801a9e367f8075ff3c2ff62e1390359c75df8f8648b8",
+    "PROJECT_LOG.md": "577892c12bd2f4f335f9b0c3666041341960d35c09c2cc9fdf2535f29e70af78",
+    "REQUIREMENTS_TRACKER.md": "5af2d71963749d10e6232c1e7d7d9972b6534f185cffb97a7c93f45896449f92",
+    "AGENTS.md": "255cc87075a1ad686d6a838bcc96de0dc9489e557d4c001b9e608e637272ff47"
+  }
+}

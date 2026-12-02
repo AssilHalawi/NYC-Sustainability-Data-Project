@@ -1,0 +1,39 @@
+2026-11-30 19:20:18.622 EET [226508] LOG:  starting PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-30 19:20:18.623 EET [226508] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-11-30 19:20:18.677 EET [273764] LOG:  database system was shut down at 2026-11-30 18:08:43 EET
+2026-11-30 19:20:18.691 EET [226508] LOG:  database system is ready to accept connections
+2026-11-30 19:20:36.478 EET [291652] ERROR:  canceling statement due to lock timeout at character 8
+2026-11-30 19:20:36.478 EET [291652] STATEMENT:  UPDATE monthly_tonnage SET refuse_tons=refuse_tons
+2026-11-30 19:21:00.394 EET [319728] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-11-30 19:21:00.394 EET [319728] LOG:  unexpected EOF on client connection with an open transaction
+2026-11-30 19:22:04.307 EET [303412] ERROR:  canceling statement due to lock timeout at character 8
+2026-11-30 19:22:04.307 EET [303412] STATEMENT:  UPDATE monthly_tonnage SET refuse_tons=refuse_tons
+2026-11-30 19:22:27.656 EET [343064] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-11-30 19:22:27.657 EET [343064] LOG:  unexpected EOF on client connection with an open transaction
+2026-11-30 19:23:24.814 EET [265400] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-11-30 19:24:03.330 EET [175572] ERROR:  new row for relation "monthly_tonnage" violates check constraint "monthly_tonnage_refuse_tons_check"
+2026-11-30 19:24:03.330 EET [175572] DETAIL:  Failing row contains (BRONX-02, 2025-01-01, -1, null, null, null, null, null, null, null).
+2026-11-30 19:24:03.330 EET [175572] STATEMENT:  INSERT INTO monthly_tonnage(district_key,month,refuse_tons) VALUES('BRONX-02','2025-01-01',-1)
+2026-11-30 19:24:49.411 EET [88504] ERROR:  canceling statement due to lock timeout at character 8
+2026-11-30 19:24:49.411 EET [88504] STATEMENT:  UPDATE monthly_tonnage SET refuse_tons=refuse_tons
+2026-11-30 19:24:58.907 EET [260708] LOG:  skipping vacuum of "monthly_tonnage" --- lock not available
+2026-11-30 19:25:13.546 EET [270332] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-11-30 19:25:13.546 EET [270332] LOG:  unexpected EOF on client connection with an open transaction
+2026-11-30 19:25:18.684 EET [243896] LOG:  checkpoint starting: time
+2026-11-30 19:25:47.371 EET [243896] LOG:  checkpoint complete: wrote 241 buffers (1.5%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=27.282 s, sync=1.036 s, total=28.687 s; sync files=1272, longest=0.022 s, average=0.001 s; distance=17471 kB, estimate=17471 kB; lsn=0/58A8518, redo lsn=0/562E928
+2026-11-30 19:26:05.951 EET [310792] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-11-30 19:26:42.296 EET [277436] ERROR:  new row for relation "monthly_tonnage" violates check constraint "monthly_tonnage_refuse_tons_check"
+2026-11-30 19:26:42.296 EET [277436] DETAIL:  Failing row contains (BRONX-02, 2025-01-01, -1, null, null, null, null, null, null, null).
+2026-11-30 19:26:42.296 EET [277436] STATEMENT:  INSERT INTO monthly_tonnage(district_key,month,refuse_tons) VALUES('BRONX-02','2025-01-01',-1)
+2026-11-30 19:27:33.963 EET [226508] LOG:  received fast shutdown request
+2026-11-30 19:27:33.966 EET [226508] LOG:  aborting any active transactions
+2026-11-30 19:27:33.975 EET [226508] LOG:  background worker "logical replication launcher" (PID 268864) exited with exit code 1
+2026-11-30 19:27:33.977 EET [243896] LOG:  shutting down
+2026-11-30 19:27:33.980 EET [243896] LOG:  checkpoint starting: shutdown immediate
+2026-11-30 19:27:34.537 EET [243896] LOG:  checkpoint complete: wrote 228 buffers (1.4%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.064 s, sync=0.329 s, total=0.559 s; sync files=391, longest=0.003 s, average=0.001 s; distance=6519 kB, estimate=16376 kB; lsn=0/5C8C5F0, redo lsn=0/5C8C5F0
+2026-11-30 19:27:34.810 EET [226508] LOG:  database system is shut down

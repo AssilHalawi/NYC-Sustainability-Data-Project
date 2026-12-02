@@ -1,0 +1,359 @@
+{
+  "raw_hashes": {
+    "data/raw/waste_tonnage.csv": "ab356953f31b010b7b8eb2f930b201fa8f2f7804e04094422ed49ef500306c64",
+    "data/raw/recycling_bins.csv": "69c96766ccee3a8b7b2adfea06620bda2da30bad5fdfca218bfa829698576d90",
+    "data/raw/service_requests/2022-01.jsonl": "ef583c8acb55697aa5ffb63cb448387febedd8325529604ca3e7b9762ca36d30",
+    "data/raw/service_requests/2022-02.jsonl": "534a3250145d558c2d66ff4deb776bc010f7d46a4ee57a2f7d4b0c2a315db5a1",
+    "data/raw/service_requests/2022-03.jsonl": "c3378de3767d2d68f97d4d1eb5b2751174bec8e2ae65a4673f4d683469bc6758",
+    "data/raw/service_requests/2022-04.jsonl": "863ae1d3796e997d70f8bf124fe997b9a9c2831ced4e5f66f4507c8981b79b83",
+    "data/raw/service_requests/2022-05.jsonl": "eaa535ca8650e3327d2ab94ec12dd7dc0be52572c39dbee59d270bd5a3bad7bb",
+    "data/raw/service_requests/2022-06.jsonl": "133fcd7bff59437ff61cc89a328d59f9e6560ecaaccbcac4ae863041963bf0ae",
+    "data/raw/service_requests/2022-07.jsonl": "8443a5c8d6dc8db2b0c11768dbd87b1c7b1cb815eca2fa59e64092744a085da6",
+    "data/raw/service_requests/2022-08.jsonl": "87fddfceca1ea9562ed1bf2e2ed7b1264bcb57d63aa6e2c3dfdee93ac82b3e55",
+    "data/raw/service_requests/2022-09.jsonl": "7d270ca0104eec0312ef34ef115e72e2861574e4530c126b0b404f1e89ee8ab5",
+    "data/raw/service_requests/2022-10.jsonl": "53eb4655dd4bec23e0d7efd7eb09e29d6e7c934d6c20b5aef052128e8d6318ec",
+    "data/raw/service_requests/2022-11.jsonl": "1a0529d69eee41dba630877a1e4536f25f8e9ca2c5a03590528009d579cec190",
+    "data/raw/service_requests/2022-12.jsonl": "af49b1211caef6ec069269b2ec94356e8b74c1fa9ccf1c8175a0a8459f16c917",
+    "data/raw/service_requests/2023-01.jsonl": "697ab2dfbad126c4161998dbd5dcec73c633597ffd9c4debc0a2622fb06b4583",
+    "data/raw/service_requests/2023-02.jsonl": "2cd2e8699049c7152263e0136b2734917f8d7fddc8aa76904914e8cbf49348db",
+    "data/raw/service_requests/2023-03.jsonl": "1baf5378f5387e52ef57ff3ba205813d878d6ec5739b2b68a4e734200076caee",
+    "data/raw/service_requests/2023-04.jsonl": "e496b351fff8a267491fade0b3fef2a1a9d8269e9b35027a7db09b5260f5a959",
+    "data/raw/service_requests/2023-05.jsonl": "ba35443eefe18f172af6541f94fe6b3ad887807d8c352369e63791a55d54d3b1",
+    "data/raw/service_requests/2023-06.jsonl": "c7b8b0468ac536f15c3cc06a09ee4f71d11ce2db75c101c6c23b377e788b0567",
+    "data/raw/service_requests/2023-07.jsonl": "5f1d744af50ddc90dcbed62369b155cea12fcb98c75c9dfb3070607e88ff12e4",
+    "data/raw/service_requests/2023-08.jsonl": "665d299ee36605977ee804b6fe0e44d02e1aed2d8e1183e2e558c47f560f7600",
+    "data/raw/service_requests/2023-09.jsonl": "64973d0a72a8afda94bf589e9b51a473c897b6a3e530bd97af4d0a2be10f9c42",
+    "data/raw/service_requests/2023-10.jsonl": "d7fba0c121383d4e84e68a86738fba04eb1bbac5e7e753e6beaad7ae075da0f6",
+    "data/raw/service_requests/2023-11.jsonl": "d55acaa2bad06114f67137b00fff7521cc908fbcaae6b1a28b04cbdfada14719",
+    "data/raw/service_requests/2023-12.jsonl": "67ec8e98f57244acf1f5c4fe0f0e1b55590d2a2167197868d5df2da942ed6271",
+    "data/raw/service_requests/2024-01.jsonl": "33e9f7d3531fc08e61c751907e8cfbc6d73af48a4cb8248ac9180c2b0fcd3007",
+    "data/raw/service_requests/2024-02.jsonl": "2dd92061430d2d90d09dea4bea7ef4ba38ba3614855ebf0d2418d72a2a6850a1",
+    "data/raw/service_requests/2024-03.jsonl": "30df62e172ce04f4d999d73bcee910b89409f4c160e9c5a167cc0de6a30c2dd4",
+    "data/raw/service_requests/2024-04.jsonl": "aa7172f16fc655bd725392b5b0bf593ce54b33a285a2df6a07422e35d50f68db",
+    "data/raw/service_requests/2024-05.jsonl": "56af3b4b8b72575ea79f6978edb0433ca30cbbf4ce5d3a4eb31566342406754e",
+    "data/raw/service_requests/2024-06.jsonl": "6b277728844e77785dcd5c697c76be42d221be4774c11059172a912e927a7751",
+    "data/raw/service_requests/2024-07.jsonl": "33ec1e90b20110e411a147a9c62daf35085f7bea49b38b93131a498ec8db9e5b",
+    "data/raw/service_requests/2024-08.jsonl": "99264841f265915273aa3c1382d00e579882974762ea08413221cc1f736da1c1",
+    "data/raw/service_requests/2024-09.jsonl": "3ab610db6ad7393e8722c2b5b889327343d6952fd69399cbfd73578daf288818",
+    "data/raw/service_requests/2024-10.jsonl": "831bd4d886b2ad3c6f84a2091be885d2af1dc44c1e9529ff58d9bc04b41f25e8",
+    "data/raw/service_requests/2024-11.jsonl": "60b0725b7e4473b928acd311925c38f2b7372e71e7c9580e5c029c960539fb93",
+    "data/raw/service_requests/2024-12.jsonl": "7822b204972b0e05bc23ca82777ed0be80cba6937572e15a6732017c3645b382",
+    "data/raw/service_requests/2025-01.jsonl": "d71afaca9172ebca77cbe3a72aec9a887d64b324c81ec849bd62e04d393ebcd0",
+    "data/raw/service_requests/2025-02.jsonl": "d0911997c13a74529c91eddb96690587b08f9b3a6c47e57c3cacba39ef0e86ed",
+    "data/raw/service_requests/2025-03.jsonl": "96a712e970399a1a598fea14f730daa8bffd20558540d011d72262375bbafa14",
+    "data/raw/service_requests/2025-04.jsonl": "09f661bbd42970b4aeff00c6eefbf62f327fb2e0b19ece888ee1a36513f750c2",
+    "data/raw/service_requests/2025-05.jsonl": "eef38f5bc266346bbdf9792d7073bf4e2a063191e872f39cacd73cb9c4b90c61",
+    "data/raw/service_requests/2025-06.jsonl": "335e8bb5f0eb3e87577d6698fb1e3876ee7caadeb85a5d6ee253bea23e815999",
+    "data/raw/service_requests/2025-07.jsonl": "878b5b4713f7c38894ed582712b869f30e52423b8d3d5ee66b9d794af0338183",
+    "data/raw/service_requests/2025-08.jsonl": "1f8d395a376469b21b58ab334a2d2e95a9ce85027205c44ff90bb5b98e9de5f9",
+    "data/raw/service_requests/2025-09.jsonl": "4a7a4885d1ccf9ed2302c6a429e47574b4ba31ea7886b72cdf2a40d877a68ee0",
+    "data/raw/service_requests/2025-10.jsonl": "0bb160510cb8aa22b565bb70e2788c66e6f9442d81c5d75badf5016fd98c4609",
+    "data/raw/service_requests/2025-11.jsonl": "86436907b40df692b2c25c1dedd8b96beccd3b6fac1f65f4f3d60dcd55063efb",
+    "data/raw/service_requests/2025-12.jsonl": "ba005c08ba0068ae410c3aec7dc3b0aa705698274888698eef53274842682d78",
+    "data/raw/service_requests/2026-01.jsonl": "7f618a9027013c95366401559e0a2bf382fdd5fe9d03885a62f40fea8de73e56",
+    "data/raw/service_requests/2026-02.jsonl": "e7681bf9d92b5382c32b45ca06af6b3a6e85f697f09f7d01a2173db4d79e5cb1",
+    "data/raw/service_requests/2026-03.jsonl": "c20566d75b92bf76fa270db2c538ddd61d51bc4191c3d48033b0f6d46e115660",
+    "data/raw/service_requests/2026-04.jsonl": "95d3c2bddfcd3a24fb199638ed8eb1164f7553f4455510a2d90c4f138dcf1916",
+    "data/raw/service_requests/2026-05.jsonl": "0fad772ccb4cf0543c8a97cc9ab4064d9e34ea5f4c8d105e470d0c1ba5b4df7d",
+    "data/raw/service_requests/2026-06.jsonl": "64f07ff49f55d736e9a38ce87100f1cd0b8e22ed379b16e07a248f9df99dec01",
+    "data/raw/service_requests/2026-07.jsonl": "59928932e97db0447122f8bdf43961b0047fd699d4c12208ad96425258af98a2",
+    "data/raw/service_requests/2026-08.jsonl": "cc9c5bbed495aedd513632057ec8a19a5c39fadaa56e2b06cb0fd3e8f74791ed",
+    "data/raw/service_requests/2026-09.jsonl": "cb5ba22e701355dda1eb7d3a056b1666df72180de70031583a976721b4a626ce",
+    "data/raw/service_requests/2026-10.jsonl": "8d19070071ac1b0235589c0e044052081f7713859a15f2e0a08801f216c8b5e1"
+  },
+  "raw_unchanged": true,
+  "tonnage": {
+    "rows": 25355,
+    "columns": 12,
+    "exact_duplicates": 0
+  },
+  "bins": {
+    "rows": 76,
+    "columns": 7,
+    "repeated_site_rows": 7
+  },
+  "311": {
+    "rows": 1051360,
+    "partitions": 58,
+    "observed_columns": [
+      "address_type",
+      "agency",
+      "agency_name",
+      "bbl",
+      "borough",
+      "bridge_highway_direction",
+      "bridge_highway_name",
+      "bridge_highway_segment",
+      "city",
+      "closed_date",
+      "community_board",
+      "complaint_type",
+      "council_district",
+      "created_date",
+      "cross_street_1",
+      "cross_street_2",
+      "descriptor",
+      "descriptor_2",
+      "incident_address",
+      "incident_zip",
+      "intersection_street_1",
+      "intersection_street_2",
+      "landmark",
+      "latitude",
+      "location",
+      "location_type",
+      "longitude",
+      "open_data_channel_type",
+      "park_borough",
+      "park_facility_name",
+      "police_precinct",
+      "resolution_action_updated_date",
+      "resolution_description",
+      "road_ramp",
+      "status",
+      "street_name",
+      "unique_key",
+      "x_coordinate_state_plane",
+      "y_coordinate_state_plane"
+    ],
+    "metadata_fields": [
+      "unique_key",
+      "created_date",
+      "closed_date",
+      "agency",
+      "agency_name",
+      "complaint_type",
+      "descriptor",
+      "descriptor_2",
+      "location_type",
+      "incident_zip",
+      "incident_address",
+      "street_name",
+      "cross_street_1",
+      "cross_street_2",
+      "intersection_street_1",
+      "intersection_street_2",
+      "address_type",
+      "city",
+      "landmark",
+      "facility_type",
+      "status",
+      "due_date",
+      "resolution_description",
+      "resolution_action_updated_date",
+      "community_board",
+      "council_district",
+      "police_precinct",
+      "bbl",
+      "borough",
+      "x_coordinate_state_plane",
+      "y_coordinate_state_plane",
+      "open_data_channel_type",
+      "park_facility_name",
+      "park_borough",
+      "vehicle_type",
+      "taxi_company_borough",
+      "taxi_pick_up_location",
+      "bridge_highway_name",
+      "bridge_highway_direction",
+      "road_ramp",
+      "bridge_highway_segment",
+      "latitude",
+      "longitude",
+      "location",
+      ":@computed_region_f5dn_yrer",
+      ":@computed_region_yeji_bk3q",
+      ":@computed_region_sbqj_enih",
+      ":@computed_region_92fq_4b7q"
+    ],
+    "missing": {
+      "unique_key": 0,
+      "created_date": 0,
+      "closed_date": 11470,
+      "agency": 0,
+      "agency_name": 0,
+      "complaint_type": 0,
+      "descriptor": 0,
+      "descriptor_2": 67827,
+      "location_type": 69,
+      "incident_zip": 4881,
+      "incident_address": 4750,
+      "street_name": 4751,
+      "cross_street_1": 97949,
+      "cross_street_2": 97494,
+      "intersection_street_1": 162479,
+      "intersection_street_2": 162045,
+      "address_type": 4842,
+      "city": 66135,
+      "landmark": 222304,
+      "facility_type": 1051360,
+      "status": 0,
+      "due_date": 1051360,
+      "resolution_description": 10416,
+      "resolution_action_updated_date": 4763,
+      "community_board": 0,
+      "council_district": 13311,
+      "police_precinct": 0,
+      "bbl": 101001,
+      "borough": 0,
+      "x_coordinate_state_plane": 12816,
+      "y_coordinate_state_plane": 12703,
+      "open_data_channel_type": 0,
+      "park_facility_name": 0,
+      "park_borough": 0,
+      "vehicle_type": 1051360,
+      "taxi_company_borough": 1051360,
+      "taxi_pick_up_location": 1051360,
+      "bridge_highway_name": 1047129,
+      "bridge_highway_direction": 1047129,
+      "road_ramp": 1047129,
+      "bridge_highway_segment": 1047129,
+      "latitude": 12831,
+      "longitude": 12831,
+      "location": 12831,
+      ":@computed_region_f5dn_yrer": 1051360,
+      ":@computed_region_yeji_bk3q": 1051360,
+      ":@computed_region_sbqj_enih": 1051360,
+      ":@computed_region_92fq_4b7q": 1051360
+    },
+    "source_types": {
+      "unique_key": {
+        "str": 1051360
+      },
+      "created_date": {
+        "str": 1051360
+      },
+      "closed_date": {
+        "str": 1039890
+      },
+      "agency": {
+        "str": 1051360
+      },
+      "agency_name": {
+        "str": 1051360
+      },
+      "complaint_type": {
+        "str": 1051360
+      },
+      "descriptor": {
+        "str": 1051360
+      },
+      "descriptor_2": {
+        "str": 983533
+      },
+      "location_type": {
+        "str": 1051291
+      },
+      "incident_zip": {
+        "str": 1046479
+      },
+      "incident_address": {
+        "str": 1046610
+      },
+      "street_name": {
+        "str": 1046609
+      },
+      "cross_street_1": {
+        "str": 953411
+      },
+      "cross_street_2": {
+        "str": 953866
+      },
+      "intersection_street_1": {
+        "str": 888881
+      },
+      "intersection_street_2": {
+        "str": 889315
+      },
+      "address_type": {
+        "str": 1046518
+      },
+      "city": {
+        "str": 985225
+      },
+      "landmark": {
+        "str": 829056
+      },
+      "facility_type": {},
+      "status": {
+        "str": 1051360
+      },
+      "due_date": {},
+      "resolution_description": {
+        "str": 1040944
+      },
+      "resolution_action_updated_date": {
+        "str": 1046597
+      },
+      "community_board": {
+        "str": 1051360
+      },
+      "council_district": {
+        "str": 1038049
+      },
+      "police_precinct": {
+        "str": 1051360
+      },
+      "bbl": {
+        "str": 950359
+      },
+      "borough": {
+        "str": 1051360
+      },
+      "x_coordinate_state_plane": {
+        "str": 1038544
+      },
+      "y_coordinate_state_plane": {
+        "str": 1038657
+      },
+      "open_data_channel_type": {
+        "str": 1051360
+      },
+      "park_facility_name": {
+        "str": 1051360
+      },
+      "park_borough": {
+        "str": 1051360
+      },
+      "vehicle_type": {},
+      "taxi_company_borough": {},
+      "taxi_pick_up_location": {},
+      "bridge_highway_name": {
+        "str": 4231
+      },
+      "bridge_highway_direction": {
+        "str": 4231
+      },
+      "road_ramp": {
+        "str": 4231
+      },
+      "bridge_highway_segment": {
+        "str": 4231
+      },
+      "latitude": {
+        "str": 1038529
+      },
+      "longitude": {
+        "str": 1038529
+      },
+      "location": {
+        "dict": 1038529
+      },
+      ":@computed_region_f5dn_yrer": {},
+      ":@computed_region_yeji_bk3q": {},
+      ":@computed_region_sbqj_enih": {},
+      ":@computed_region_92fq_4b7q": {}
+    },
+    "quality": {
+      "closed_before_created": 2,
+      "resolution_before_created": 11725,
+      "status_date_conflict": 1988,
+      "coordinates_missing": 12831,
+      "invalid_zip_format": 2,
+      "impossible_coordinates": 0,
+      "unassigned_district": 15990
+    },
+    "unique_keys": 1051360
+  },
+  "complete": true
+}

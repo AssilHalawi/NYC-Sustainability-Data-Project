@@ -1,0 +1,42 @@
+{
+  "status": "pass",
+  "protected_files": 566,
+  "protected_hashes_unchanged": true,
+  "tests": 32,
+  "code_sha256": "5e60f5ae16ee01d87f9d922d4152c4b4236406086cf5952893c5e77936ec8393",
+  "live_evidence": "refresh/outputs/phase63-20261130T150146Z",
+  "live_results": {
+    "311": {
+      "elapsed_seconds": 139.1720000000205,
+      "full_dataset_verified": false,
+      "limit": 100,
+      "page_size": 50,
+      "rows": 100,
+      "rows_per_second": 0.7185353375677958,
+      "status": "bounded_success"
+    },
+    "bins": {
+      "count_matched": true,
+      "elapsed_seconds": 21.531999999890104,
+      "full_dataset_verified": false,
+      "note": "One inventory response matched one count; not a complete pipeline/revision validation.",
+      "rows": 76,
+      "status": "bounded_success"
+    },
+    "tonnage": {
+      "elapsed_seconds": 20.32799999997951,
+      "full_dataset_verified": false,
+      "limit": 10,
+      "page_size": 5,
+      "rows": 10,
+      "rows_per_second": 0.4919323101146241,
+      "status": "bounded_success"
+    }
+  },
+  "full_volume_live_candidate": false,
+  "actual_database_connections": false,
+  "historical_data_replaced": false,
+  "live_success_pointer_created": false,
+  "fixture_repeat_and_removal_hold": true,
+  "source_and_responses_hash_verified": true
+}

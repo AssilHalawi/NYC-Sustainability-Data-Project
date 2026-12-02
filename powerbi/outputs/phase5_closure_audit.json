@@ -1,0 +1,333 @@
+{
+  "audit_date": "2026-11-30",
+  "method": "Offline ZIP/report-definition inspection, PDF text/page count, Decimal calculations on hash-verified validated integration outputs. No DAX runtime or DataModel expression extraction.",
+  "artifacts": {
+    "NYC_Waste_Management.pbix": {
+      "sha256": "75e8ba0e6fd6ac538590929d6c3b6b423e3023d1f20f06027ec6f5b12bbc0257",
+      "bytes": 1489969
+    },
+    "NYC_Waste_Management.pdf": {
+      "sha256": "843bf28cafe6da26eeecd701a3a273f3004e4b6f719f6172538a4d01c4878904",
+      "bytes": 1160783
+    },
+    "Dashboard_Implementation_Checklist.docx": {
+      "sha256": "3f49a1bd70e90fdef838e8f6f1ab4e3c39e27f01094ca9a895852c192dfad71d",
+      "bytes": 50851
+    },
+    "Pasted text.txt": {
+      "sha256": "e4cd406b7b3045a4e3ad83db1f854d0e8ed6597bcb83ab884c341ee692b057b2",
+      "bytes": 5235
+    }
+  },
+  "literal_Dashboard_pdf_exists": false,
+  "pdf_pages": 3,
+  "pages": [
+    {
+      "name": "Waste & Recycling",
+      "width": 1280,
+      "height": 720,
+      "visual_types": {
+        "slicer": 4,
+        "cardVisual": 7,
+        "columnChart": 1,
+        "shape": 1,
+        "textbox": 3,
+        "lineChart": 1,
+        "pageNavigator": 1,
+        "actionButton": 1,
+        "clusteredBarChart": 1
+      },
+      "explicit_interactions": [
+        {
+          "source": "d728cd093b542c8716ca",
+          "target": "8fc80517074d0fe24c85",
+          "type": "NoFilter"
+        },
+        {
+          "source": "e001914ebd5abc88fe59",
+          "target": "2505b5450dff7ccefea6",
+          "type": "NoFilter"
+        }
+      ],
+      "slicer_sync_groups": [
+        {
+          "groupName": "borough_name",
+          "fieldChanges": true,
+          "filterChanges": true
+        },
+        {
+          "groupName": "Year",
+          "fieldChanges": true,
+          "filterChanges": true
+        },
+        {
+          "groupName": "YearMonth",
+          "fieldChanges": true,
+          "filterChanges": true
+        },
+        {
+          "groupName": "district_key",
+          "fieldChanges": true,
+          "filterChanges": true
+        }
+      ]
+    },
+    {
+      "name": "Sanitation & Services",
+      "width": 1280,
+      "height": 720,
+      "visual_types": {
+        "pivotTable": 1,
+        "slicer": 4,
+        "cardVisual": 8,
+        "pageNavigator": 1,
+        "stackedAreaChart": 1,
+        "textbox": 3,
+        "shape": 1,
+        "actionButton": 1,
+        "clusteredBarChart": 1
+      },
+      "explicit_interactions": [],
+      "slicer_sync_groups": [
+        {
+          "groupName": "Year",
+          "fieldChanges": true,
+          "filterChanges": true
+        },
+        {
+          "groupName": "district_key",
+          "fieldChanges": true,
+          "filterChanges": true
+        },
+        {
+          "groupName": "borough_name",
+          "fieldChanges": true,
+          "filterChanges": true
+        },
+        {
+          "groupName": "YearMonth",
+          "fieldChanges": true,
+          "filterChanges": true
+        }
+      ]
+    },
+    {
+      "name": "District Priorities",
+      "width": 1280,
+      "height": 720,
+      "visual_types": {
+        "actionButton": 1,
+        "pageNavigator": 1,
+        "cardVisual": 2,
+        "slicer": 4,
+        "textbox": 8,
+        "shape": 6,
+        "shapeMap": 1,
+        "empty": 1,
+        "scatterChart": 1,
+        "pivotTable": 1
+      },
+      "explicit_interactions": [
+        {
+          "source": "9f683d90d1febecfb0ef",
+          "target": "ba758a9abde95dc32ba2",
+          "type": "DataFilter"
+        },
+        {
+          "source": "9f683d90d1febecfb0ef",
+          "target": "b78117edb4090644c3e7",
+          "type": "DataFilter"
+        },
+        {
+          "source": "767e3a611fdf1fa25b50",
+          "target": "b78117edb4090644c3e7",
+          "type": "DataFilter"
+        },
+        {
+          "source": "767e3a611fdf1fa25b50",
+          "target": "aba8fcb1315ed28305cd",
+          "type": "DataFilter"
+        },
+        {
+          "source": "9f683d90d1febecfb0ef",
+          "target": "8ee7081056747adc08ad",
+          "type": "NoFilter"
+        },
+        {
+          "source": "9f683d90d1febecfb0ef",
+          "target": "efc2f0ba99a197f0712d",
+          "type": "NoFilter"
+        },
+        {
+          "source": "9f683d90d1febecfb0ef",
+          "target": "ed6fdcb78ddc42fb7d8b",
+          "type": "NoFilter"
+        },
+        {
+          "source": "9f683d90d1febecfb0ef",
+          "target": "a25d04ed55dda4fb9bb5",
+          "type": "NoFilter"
+        },
+        {
+          "source": "767e3a611fdf1fa25b50",
+          "target": "8ee7081056747adc08ad",
+          "type": "NoFilter"
+        },
+        {
+          "source": "767e3a611fdf1fa25b50",
+          "target": "efc2f0ba99a197f0712d",
+          "type": "NoFilter"
+        },
+        {
+          "source": "767e3a611fdf1fa25b50",
+          "target": "ed6fdcb78ddc42fb7d8b",
+          "type": "NoFilter"
+        },
+        {
+          "source": "767e3a611fdf1fa25b50",
+          "target": "a25d04ed55dda4fb9bb5",
+          "type": "NoFilter"
+        },
+        {
+          "source": "767e3a611fdf1fa25b50",
+          "target": "9f683d90d1febecfb0ef",
+          "type": "DataFilter"
+        },
+        {
+          "source": "767e3a611fdf1fa25b50",
+          "target": "ba758a9abde95dc32ba2",
+          "type": "DataFilter"
+        },
+        {
+          "source": "767e3a611fdf1fa25b50",
+          "target": "d13bf15092c4f52d50e8",
+          "type": "DataFilter"
+        },
+        {
+          "source": "ba758a9abde95dc32ba2",
+          "target": "8ee7081056747adc08ad",
+          "type": "NoFilter"
+        },
+        {
+          "source": "ba758a9abde95dc32ba2",
+          "target": "efc2f0ba99a197f0712d",
+          "type": "NoFilter"
+        },
+        {
+          "source": "ba758a9abde95dc32ba2",
+          "target": "ed6fdcb78ddc42fb7d8b",
+          "type": "NoFilter"
+        },
+        {
+          "source": "ba758a9abde95dc32ba2",
+          "target": "a25d04ed55dda4fb9bb5",
+          "type": "NoFilter"
+        }
+      ],
+      "slicer_sync_groups": [
+        {
+          "groupName": "Year",
+          "fieldChanges": true,
+          "filterChanges": true
+        },
+        {
+          "groupName": "district_key",
+          "fieldChanges": true,
+          "filterChanges": true
+        },
+        {
+          "groupName": "borough_name",
+          "fieldChanges": true,
+          "filterChanges": true
+        },
+        {
+          "groupName": "YearMonth",
+          "fieldChanges": true,
+          "filterChanges": true
+        }
+      ]
+    }
+  ],
+  "bound_measure_names": [
+    "Adverse complaints display",
+    "Complaint count benchmark",
+    "Complaint year-over-year change",
+    "District priority insights",
+    "Eligible closed complaints",
+    "Eligible closure percentage",
+    "Last successful integration UTC",
+    "Mean eligible closure hours",
+    "Priority bubble color",
+    "Priority review flag",
+    "Recycling collection share percentage",
+    "Recycling share benchmark",
+    "Selected reporting months",
+    "Total MGP collected",
+    "Total adverse complaints",
+    "Total core collected waste",
+    "Total paper collected",
+    "Total recyclables collected",
+    "Total refuse collected",
+    "Total reported recycling bins",
+    "Total service demand",
+    "Unassigned complaint note",
+    "Waste year-over-year change"
+  ],
+  "measures": {
+    "original_12_preserved": true,
+    "user_confirmed_revised_page3": 7,
+    "checklist_proposals_exact_implementation_unconfirmed": [
+      "Selected reporting months",
+      "Total service demand",
+      "Eligible closed complaints",
+      "Unassigned adverse complaints",
+      "Unassigned complaint note"
+    ],
+    "missing_expressions": [
+      "Total refuse collected",
+      "Total paper collected",
+      "Total MGP collected",
+      "Adverse complaints display"
+    ],
+    "documented_definitions": 24
+  },
+  "baseline_2025": {
+    "share_percentage": "16.90154365228078960588576600",
+    "median_district_adverse": 3145,
+    "priority_count": 14,
+    "priority_order": [
+      "BROOKLYN-01",
+      "BROOKLYN-03",
+      "BROOKLYN-05",
+      "BRONX-04",
+      "QUEENS-07",
+      "BROOKLYN-14",
+      "MANHATTAN-10",
+      "BROOKLYN-04",
+      "BROOKLYN-12",
+      "MANHATTAN-12",
+      "BROOKLYN-11",
+      "BROOKLYN-17",
+      "QUEENS-03",
+      "BROOKLYN-08"
+    ],
+    "reported_bins_snapshot": 749
+  },
+  "source_hashes": {
+    "district_monthly.csv": "b3fffd213ab214bff532cec01539a2ea0888c5bcd9691d96de16bace0e30e1b9",
+    "inventory_snapshot.csv": "9ecea60ba3bee10052c2fc4efe38c5a4a59cac982219e540edcd7f8295a08b5b",
+    "unassigned_monthly.csv": "25b2c8bfca1387a0131b62abb86024e3e8dc021dac3948ec2ae6f560dafeed70"
+  },
+  "manual_evidence": "User confirms Desktop connections/model/12 original measures/eight validation queries, three completed pages/interactions/manual audit/export; revised seven Page 3 formulas supplied explicitly. Checklist instructions are reference proposals, not execution evidence.",
+  "prior_inspection_error": "Initial DOCX console extraction failed on cp1252 Unicode output; repeated successfully with PYTHONIOENCODING=utf-8. No input changed.",
+  "closure_checks": {
+    "archive_integrity": "PASS",
+    "original_12_preserved": "PASS",
+    "pbix_pdf_hashes_unchanged": "PASS",
+    "all_three_rendered_pages_visually_reviewed": true,
+    "logic_changes": false,
+    "database_connections": false,
+    "automation_implemented": false
+  },
+  "visual_review": "All three rendered pages inspected. Scrolling visuals expose subsets in static PDF; Page 1 unused space/light share callout; Page 3 Bourough typo. See README; no edits to artifacts."
+}

@@ -1,0 +1,83 @@
+test_approved_tonnage_key_removal (__main__.Updates.test_approved_tonnage_key_removal) ... ok
+test_changed_file_before_connection (__main__.Updates.test_changed_file_before_connection) ... ok
+test_duplicate_clean_records_rejected_even_with_new_hash (__main__.Updates.test_duplicate_clean_records_rejected_even_with_new_hash) ... ok
+test_extra_unplanned_document_blocks (__main__.Updates.test_extra_unplanned_document_blocks) ... ok
+test_guard_blocks_integration_without_connection (__main__.Updates.test_guard_blocks_integration_without_connection) ... ok
+test_hard_exit_leaves_lock_and_durable_recovery (__main__.Updates.test_hard_exit_leaves_lock_and_durable_recovery) ... ok
+test_invalid_hash_before_connection (__main__.Updates.test_invalid_hash_before_connection) ... ok
+test_inventory_removal_preserves_remaining_multiplicity (__main__.Updates.test_inventory_removal_preserves_remaining_multiplicity) ... ok
+test_keyboard_interrupt_recovery (__main__.Updates.test_keyboard_interrupt_recovery) ... ok
+test_new_corrections_repeat_and_bin_multiplicity (__main__.Updates.test_new_corrections_repeat_and_bin_multiplicity) ... ok
+test_next_candidate_uses_applied_lineage (__main__.Updates.test_next_candidate_uses_applied_lineage) ... ok
+test_original_csv_baseline_adapter_offline (__main__.Updates.test_original_csv_baseline_adapter_offline) ... ok
+test_partial_mongo_failure_and_replay (__main__.Updates.test_partial_mongo_failure_and_replay) ... ok
+test_pending_plan_blocks_different_candidate (__main__.Updates.test_pending_plan_blocks_different_candidate) ... ok
+test_postgres_baseline_drift_blocks (__main__.Updates.test_postgres_baseline_drift_blocks) ... ok
+test_postgres_commit_then_failure_recovers (__main__.Updates.test_postgres_commit_then_failure_recovers) ... ok
+test_postgres_constraint_failure_preserves_baseline (__main__.Updates.test_postgres_constraint_failure_preserves_baseline) ... ok
+test_precommit_sql_error_rolls_back (__main__.Updates.test_precommit_sql_error_rolls_back) ... ok
+test_real_ordered_bulk_validator_failure_recovers (__main__.Updates.test_real_ordered_bulk_validator_failure_recovers) ... ok
+test_recovery_detects_unrelated_manual_change (__main__.Updates.test_recovery_detects_unrelated_manual_change) ... ok
+test_recovery_plan_checksum_drift_blocks (__main__.Updates.test_recovery_plan_checksum_drift_blocks) ... ERROR
+test_review_candidate_and_gate (__main__.Updates.test_review_candidate_and_gate) ... ok
+test_schema_drift_after_enrollment_blocks (__main__.Updates.test_schema_drift_after_enrollment_blocks) ... ok
+test_unapproved_then_explicit_request_removal (__main__.Updates.test_unapproved_then_explicit_request_removal) ... ok
+test_value_only_baseline_drift_blocks (__main__.Updates.test_value_only_baseline_drift_blocks) ... ok
+
+======================================================================
+ERROR: test_recovery_plan_checksum_drift_blocks (__main__.Updates.test_recovery_plan_checksum_drift_blocks)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\shutil.py", line 620, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmpl9a7fols\\refresh\\database_state\\runs\\61ba6361f7bb5321e915a603\\plan.sqlite'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Program Files\Python311\Lib\tempfile.py", line 878, in onerror
+    _os.unlink(path)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmpl9a7fols\\refresh\\database_state\\runs\\61ba6361f7bb5321e915a603\\plan.sqlite'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Administrator\#Personal\Assil\LAU\sem 6 (fall 2026)\data science\project\Sustainability Data Project\refresh\test_database_updates.py", line 114, in tearDown
+    self.case.tearDown()
+  File "C:\Users\Administrator\#Personal\Assil\LAU\sem 6 (fall 2026)\data science\project\Sustainability Data Project\refresh\test_pipeline.py", line 67, in tearDown
+    def tearDown(self): self.temp.cleanup()
+                        ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\tempfile.py", line 908, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Program Files\Python311\Lib\tempfile.py", line 890, in _rmtree
+    _shutil.rmtree(name, onerror=onerror)
+  File "C:\Program Files\Python311\Lib\shutil.py", line 759, in rmtree
+    return _rmtree_unsafe(path, onerror)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\shutil.py", line 617, in _rmtree_unsafe
+    _rmtree_unsafe(fullname, onerror)
+  File "C:\Program Files\Python311\Lib\shutil.py", line 617, in _rmtree_unsafe
+    _rmtree_unsafe(fullname, onerror)
+  File "C:\Program Files\Python311\Lib\shutil.py", line 617, in _rmtree_unsafe
+    _rmtree_unsafe(fullname, onerror)
+  [Previous line repeated 1 more time]
+  File "C:\Program Files\Python311\Lib\shutil.py", line 622, in _rmtree_unsafe
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "C:\Program Files\Python311\Lib\tempfile.py", line 881, in onerror
+    cls._rmtree(path, ignore_errors=ignore_errors)
+  File "C:\Program Files\Python311\Lib\tempfile.py", line 890, in _rmtree
+    _shutil.rmtree(name, onerror=onerror)
+  File "C:\Program Files\Python311\Lib\shutil.py", line 759, in rmtree
+    return _rmtree_unsafe(path, onerror)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\shutil.py", line 603, in _rmtree_unsafe
+    onerror(os.scandir, path, sys.exc_info())
+  File "C:\Program Files\Python311\Lib\shutil.py", line 600, in _rmtree_unsafe
+    with os.scandir(path) as scandir_it:
+         ^^^^^^^^^^^^^^^^
+NotADirectoryError: [WinError 267] The directory name is invalid: 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmpl9a7fols\\refresh\\database_state\\runs\\61ba6361f7bb5321e915a603\\plan.sqlite'
+
+----------------------------------------------------------------------
+Ran 25 tests in 55.931s
+
+FAILED (errors=1)

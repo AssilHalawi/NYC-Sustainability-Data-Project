@@ -1,0 +1,18 @@
+[
+  {
+    "v": 2,
+    "key": {
+      "_id": 1
+    },
+    "name": "_id_"
+  },
+  {
+    "v": 2,
+    "key": {
+      "district_key": 1,
+      "request_kind": 1,
+      "dates.created_local": 1
+    },
+    "name": "idx_district_kind_created_local"
+  }
+]

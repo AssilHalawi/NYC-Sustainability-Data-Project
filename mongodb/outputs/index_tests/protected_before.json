@@ -1,0 +1,11 @@
+{
+  "mongodb/queries.js": "33437665075592d4376aa3102632cbe82344c20afba8a23274ea43be6c9cfb8d",
+  "mongodb/schema.js": "bbc74f33aa24dac9e78f667219d77c247ef1a63dcfdbc97cef8250bb3b82203d",
+  "mongodb/load.py": "ff48214de91984a3496b8bee4130f4d430c42442b38c285b5f4913ecb1e77848",
+  "mongodb/query results/query_1.json": "07189a6c370196dbcde961f74506d7431e8b48e17d2bf211c3ea7bce981238ec",
+  "mongodb/query results/query_2.json": "2cae2aa391250f3cd3da5cdd9faa1f26de0727aeb20c0482577343ba7f8dda54",
+  "mongodb/query results/query_3.json": "ed9cf2ddb6aa187ad06ab67f421adfdb277ee95fe65304d86d60f2a62a697255",
+  "mongodb/query results/query_4.json": "898473afc0f30add0e20ede1a684586d5912fd0c701e5648860249494f13543e",
+  "mongodb/query results/query_5.json": "b49ed93bf9bc7d928d4f1d8b0ebd0dac4084cb9d2c4ff64b93be3d279791854e",
+  "mongodb/query results/query_6.json": "31b2f225f4c481a4f40ae47cd3761309f98023e7694c33089df05756100ab19f"
+}

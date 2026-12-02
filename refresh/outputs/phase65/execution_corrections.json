@@ -1,0 +1,15 @@
+{
+  "corrections": [
+    {
+      "stage": "notebook generation before execution",
+      "command": "python -B .cache/refresh65_create_notebook.py",
+      "error": "NameError: name ROOT is not defined",
+      "correction": "Use the existing generator variable root for the notebook output path; reran successfully. No analytical cell or database command ran in the failed generator."
+    }
+  ],
+  "development_successes": [
+    "tests_14_pass.json",
+    "tests_18_first_pass.json"
+  ],
+  "final_execution": "workflow_validation.ipynb"
+}

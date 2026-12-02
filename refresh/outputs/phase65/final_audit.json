@@ -1,0 +1,58 @@
+{
+  "completed_utc": "2026-11-30T16:08:54.919863+00:00",
+  "isolated_only": true,
+  "tests_passed": 78,
+  "workflow_tests": 18,
+  "database_tests": 28,
+  "acquisition_tests": 32,
+  "protected_files": 1204,
+  "unchanged_protected_files": 1201,
+  "intentional_existing_source_doc_changes": [
+    "integration/integration.py",
+    "refresh/database_updates.py",
+    "refresh/README.md"
+  ],
+  "source_files": {
+    "refresh/workflow.py": "7747b682c84b35cfeec38a6b5faa90b60fbf78784a5abf2b6a1506ce0ebb454a",
+    "refresh/test_workflow.py": "a964f7e61ff7694e8de10f6e203742d0d24804bcf0d7465daf231c123dfe49cc",
+    "refresh/workflow_validation.ipynb": "8f8fb16d2d0eccf2748c28b3f67c1fe187b071b02ff31ac1eee9219d67d685d3",
+    "refresh/database_updates.py": "1317c46055733eb6fc72f7e1ac3b9c067ce3f0448413ddd2f4a517b0d9ed2b52",
+    "integration/integration.py": "afe0079d2ee9d01aee7eeb821a60c20aae7e408955d48b6e50bf29f1135d236c",
+    "refresh/README.md": "8af7bd54374f295dbe122a81824c3aa6bc0f514e25235e7cee5157719e1c8104",
+    "README.md": "64043001f5c9daa444afca259f26a7e12a7b21fdcc79bdde3aec31b457c8c504",
+    "PROJECT_LOG.md": "79a3aa9d5b759d854f41f00fd72ff0f3116124c9d34882ac4b9f380da2df6510",
+    "REQUIREMENTS_TRACKER.md": "6411cdd0281bf3fd6cae16d1b70550446d427cd20a48a8e18951d97ea84fd526",
+    "AGENTS.md": "a23ac49fd1ba1657fecc7b6962a67a7d1a64ce17a4f4c7db3647a1ee504a76f0"
+  },
+  "workflow_case_sha256": {
+    "case-04d6900e.zip": "b86918a925aeae3b79bb076ae90289289ed658b4c9726a872c3d750e8e37f5a1",
+    "case-05aace05.zip": "c8e04ed0d81bdb274ace3d1a653d74aff9e0685a85b20298f62956dd569ca65c",
+    "case-33724b2e.zip": "7821bbc7a613e529cdf85d881602e7e97f54629dbd0c9d12afdef545487ff6eb",
+    "case-3aa345eb.zip": "3adf06c7df0df3cea2742d0b9ba3f1dd039c5bbb7ac2a6fc3a65c2f49de4ccc2",
+    "case-43b33626.zip": "a8211840eb9a2edebf5f345b50d46be9112cc4e320e7915e769eb459ee44bfd3",
+    "case-5c36484d.zip": "02fac1f18f93c9a67da59a4cedf2de12e214b01ff2a3b50a889323799c6374b4",
+    "case-6c35190e.zip": "cd9d75c2d664cbd62af14f2b1da6c406847d57b87dbf1f10814b77675c1c83f3",
+    "case-765f310b.zip": "2fa0643290fb09e45ad7e1cd45adc0eb8dc846c80d9053b85197606f415ee9a8",
+    "case-82f92ebb.zip": "90eff2e54ca4b3a80fb84d2a5416981189dd8b57ececcf9732297cfb202a92f3",
+    "case-99e0ee51.zip": "f4e06ed11f3cad3eb521aeb7694cff32033c2e5933ba54de83383554eadf7245",
+    "case-9c7a6bdc.zip": "79e5a5fbfd1d87207b050fb32ffb43018516d3407cc0da18f38054258ab32aa7",
+    "case-9f43f39a.zip": "fc7ffcfe215ec4bab7e5666bac01ab7f71528b63344d163170c94acf02c29963",
+    "case-a463d0af.zip": "26a94ab414f0f8347076997c6f3cfd9e2aabf0c7d3a201c1e14ca17868ed6b4a",
+    "case-b0e87393.zip": "099d8af217c3522ee0a3255b7e9454d71350c4132ddafde71bb6c36a6d1837f2",
+    "case-eb1b8e48.zip": "ff4899a2a216b529d2e96000bf2a769caf49150378685ac2dd189c0818c9a239",
+    "case-eea8204b.zip": "98db00a6a8029c9ac888bb494d82afa0b95c72848d568544e0e77d3089155e1a",
+    "case-f8662868.zip": "9ec0a3527e1b77da1b02302b47d1912192fd56a98a263e2540f2ea32c8835c76",
+    "case-f91b83b9.zip": "7d457d8badd6b03466f3abb1816b9dccc1068a8b629c72e507753b325b6bba5c"
+  },
+  "authorized_archives_verified": 13,
+  "server_shutdown": {
+    "mongo_stopped": true,
+    "postgres_stopped": true
+  },
+  "actual_integration_outputs_unchanged": true,
+  "powerbi_files_unchanged": true,
+  "final_archive_sha256": "5ba96bb098259499912427f4ad45c0247e8e36febedee327ad09d770448e9fce",
+  "full_volume_verified": false,
+  "powerbi_engine_executed": false,
+  "production_deployment_ready": false
+}

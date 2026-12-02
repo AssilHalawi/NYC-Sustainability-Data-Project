@@ -1,0 +1,10 @@
+{
+  "url": "https://data.cityofnewyork.us/api/views/5crt-au7u.json",
+  "retrieved_utc": "2026-11-28T17:12:08.457719+00:00",
+  "status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "etag": null,
+  "last_modified": null,
+  "bytes": 10127,
+  "sha256": "9394d91860e8823e711a6a92df2d66169bcbf13136026e6a0cd757cdf0f6602d"
+}

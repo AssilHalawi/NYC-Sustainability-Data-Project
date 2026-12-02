@@ -1,0 +1,66 @@
+{
+  "metadata_receipts": {
+    "311": {
+      "started_utc": "2026-11-25T15:45:06.206762+00:00",
+      "url": "https://data.cityofnewyork.us/api/views/erm2-nwe9.json",
+      "params": {},
+      "attempt": 1,
+      "status_code": 200,
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 15:45:09 GMT"
+      },
+      "finished_utc": "2026-11-25T15:45:11.112924+00:00",
+      "success": true,
+      "bytes": 25591,
+      "sha256": "a5f04addf03f4ac8e3af3ba2beacfa558e97e284da54b9d143d7d987310c3a07",
+      "signature": "89fafa66a1d8eea5964cb9e56b1401b3095ffcbfe80d6149931137dcc41fa535"
+    },
+    "tonnage": {
+      "started_utc": "2026-11-25T15:48:44.412526+00:00",
+      "url": "https://data.cityofnewyork.us/api/views/ebb7-mvp5.json",
+      "params": {},
+      "attempt": 1,
+      "status_code": 200,
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 15:48:43 GMT"
+      },
+      "finished_utc": "2026-11-25T15:48:44.814398+00:00",
+      "success": true,
+      "bytes": 27454,
+      "sha256": "ceef3534e17e7ccb147b9845f90404e2c0f950c5a5fc51f7534e3063ee440c47",
+      "signature": "b7d7829b3f8968a0afafefda0336bb777296a7b14287a1e61f6e00b750f8f375"
+    },
+    "bins": {
+      "started_utc": "2026-11-25T15:48:45.075955+00:00",
+      "url": "https://data.cityofnewyork.us/api/views/sxx4-xhzg.json",
+      "params": {},
+      "attempt": 1,
+      "status_code": 200,
+      "response_headers": {
+        "Date": "Wed, 25 Nov 2026 15:48:44 GMT"
+      },
+      "finished_utc": "2026-11-25T15:48:45.327225+00:00",
+      "success": true,
+      "bytes": 15253,
+      "sha256": "8c223245c9094bd6b08f716968fa1f0bd5ccbcba23301fe69ce567d9c3f4b348",
+      "signature": "652b0c953e1bf3d59c9b493ad22da4a247477af3bc714ddb2c075d382d69c145"
+    }
+  },
+  "category_check": {
+    "total_before": 23266679,
+    "total_after": 23266679,
+    "agency_sum": 23266679,
+    "category_sum": 23266679,
+    "agency_category_sum": 23266679,
+    "agency_name_groups": 22,
+    "category_groups": 276,
+    "agency_category_groups": 295,
+    "exact_match": true
+  },
+  "descriptor_check": {
+    "descriptor_groups": 1746,
+    "sum": 23266679,
+    "independent_total": 23260302,
+    "match": false
+  }
+}

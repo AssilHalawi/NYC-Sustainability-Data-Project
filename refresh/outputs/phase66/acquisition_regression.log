@@ -1,0 +1,37 @@
+test_long_retry_after_defers (__main__.HTTPTests.test_long_retry_after_defers) ... ok
+test_retry_timeout_rate_limit_and_token_redaction (__main__.HTTPTests.test_retry_timeout_rate_limit_and_token_redaction) ... ok
+test_terminal_error_and_byte_cap (__main__.HTTPTests.test_terminal_error_and_byte_cap) ... ok
+test_absence_and_null_hash_differ (__main__.PipelineTests.test_absence_and_null_hash_differ) ... ok
+test_bootstrap_and_repeated_incremental (__main__.PipelineTests.test_bootstrap_and_repeated_incremental) ... ok
+test_business_identifier_format_normalization (__main__.PipelineTests.test_business_identifier_format_normalization) ... ok
+test_cleaner_equivalence_and_mapping (__main__.PipelineTests.test_cleaner_equivalence_and_mapping) ... ok
+test_duplicate_requests_rejected (__main__.PipelineTests.test_duplicate_requests_rejected) ... ok
+test_duplicate_tonnage_rejected (__main__.PipelineTests.test_duplicate_tonnage_rejected) ... ok
+test_exclusive_modification_upper_bound (__main__.PipelineTests.test_exclusive_modification_upper_bound) ... ok
+test_historical_correction_new_record_and_moved_month (__main__.PipelineTests.test_historical_correction_new_record_and_moved_month) ... ok
+test_interruption_keeps_checkpoint_and_replay_recovers (__main__.PipelineTests.test_interruption_keeps_checkpoint_and_replay_recovers) ... ok
+test_invalid_cleaned_values_rejected (__main__.PipelineTests.test_invalid_cleaned_values_rejected) ... ok
+test_invalid_reporting_period_and_external_parent_path (__main__.PipelineTests.test_invalid_reporting_period_and_external_parent_path) ... ok
+test_inventory_multiset_preserved (__main__.PipelineTests.test_inventory_multiset_preserved) ... ok
+test_inventory_removal_has_concrete_multiset_plan (__main__.PipelineTests.test_inventory_removal_has_concrete_multiset_plan) ... ok
+test_lock_refuses_overlap (__main__.PipelineTests.test_lock_refuses_overlap) ... ok
+test_mapping_schema_change_rejected (__main__.PipelineTests.test_mapping_schema_change_rejected) ... ok
+test_null_modification_timestamp_blocks_watermark (__main__.PipelineTests.test_null_modification_timestamp_blocks_watermark) ... ok
+test_older_correction_is_recovered_by_weekly_full (__main__.PipelineTests.test_older_correction_is_recovered_by_weekly_full) ... ok
+test_page_limit_not_completion (__main__.PipelineTests.test_page_limit_not_completion) ... ok
+test_parent_tampering_rejected (__main__.PipelineTests.test_parent_tampering_rejected) ... ok
+test_removal_requires_review_preserves_checkpoint (__main__.PipelineTests.test_removal_requires_review_preserves_checkpoint) ... ok
+test_report_end_requires_all_districts_closed_month_and_certification (__main__.PipelineTests.test_report_end_requires_all_districts_closed_month_and_certification) ... ok
+test_same_inputs_produce_same_clean_hashes (__main__.PipelineTests.test_same_inputs_produce_same_clean_hashes) ... ok
+test_schema_change_stops_before_candidate (__main__.PipelineTests.test_schema_change_stops_before_candidate) ... ok
+test_scope_exit_cannot_silently_publish (__main__.PipelineTests.test_scope_exit_cannot_silently_publish) ... ok
+test_source_revision_change_rejected (__main__.PipelineTests.test_source_revision_change_rejected) ... ok
+test_timestamp_ties_cross_pages (__main__.PipelineTests.test_timestamp_ties_cross_pages) ... ok
+test_tonnage_removal_is_held_on_incremental_day (__main__.PipelineTests.test_tonnage_removal_is_held_on_incremental_day) ... ok
+test_truncated_count_rejected (__main__.PipelineTests.test_truncated_count_rejected) ... ok
+test_weekly_reconciliation_is_due (__main__.PipelineTests.test_weekly_reconciliation_is_due) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 8.063s
+
+OK

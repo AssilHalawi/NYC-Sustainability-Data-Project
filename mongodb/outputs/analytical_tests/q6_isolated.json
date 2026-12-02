@@ -1,0 +1,86 @@
+[
+  {
+    "requests_within_radius": 246,
+    "centre": [
+      -73.885530137308,
+      40.818229756596
+    ],
+    "centre_request_id": "63590751",
+    "radius_m": 500,
+    "earth_radius_m": 6378100,
+    "period_start": "2025-01-01",
+    "period_end_exclusive": "2026-01-01",
+    "total_2025_adverse": 206650,
+    "located_2025_adverse": 204236,
+    "without_usable_point": 2414,
+    "unassigned_2025_adverse": 2970,
+    "categories": [
+      {
+        "agency_code": "DSNY",
+        "complaint_type": "Dirty Condition",
+        "request_count": 83,
+        "share_pct": 33.739837398373986
+      },
+      {
+        "agency_code": "DSNY",
+        "complaint_type": "Illegal Dumping",
+        "request_count": 57,
+        "share_pct": 23.170731707317074
+      },
+      {
+        "agency_code": "HPD",
+        "complaint_type": "UNSANITARY CONDITION",
+        "request_count": 42,
+        "share_pct": 17.073170731707318
+      },
+      {
+        "agency_code": "DSNY",
+        "complaint_type": "Residential Disposal Complaint",
+        "request_count": 25,
+        "share_pct": 10.16260162601626
+      },
+      {
+        "agency_code": "DSNY",
+        "complaint_type": "Missed Collection",
+        "request_count": 16,
+        "share_pct": 6.504065040650407
+      },
+      {
+        "agency_code": "DSNY",
+        "complaint_type": "Street Sweeping Complaint",
+        "request_count": 13,
+        "share_pct": 5.284552845528456
+      },
+      {
+        "agency_code": "DPR",
+        "complaint_type": "Maintenance or Facility",
+        "request_count": 6,
+        "share_pct": 2.4390243902439024
+      },
+      {
+        "agency_code": "DSNY",
+        "complaint_type": "Litter Basket Complaint",
+        "request_count": 1,
+        "share_pct": 0.40650406504065045
+      },
+      {
+        "agency_code": "DSNY",
+        "complaint_type": "Lot Condition",
+        "request_count": 1,
+        "share_pct": 0.40650406504065045
+      },
+      {
+        "agency_code": "DSNY",
+        "complaint_type": "Obstruction",
+        "request_count": 1,
+        "share_pct": 0.40650406504065045
+      },
+      {
+        "agency_code": "DSNY",
+        "complaint_type": "Sanitation Worker or Vehicle Complaint",
+        "request_count": 1,
+        "share_pct": 0.40650406504065045
+      }
+    ]
+  }
+]

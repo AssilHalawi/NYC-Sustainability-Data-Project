@@ -1,0 +1,24 @@
+{
+  "source_sha256": {
+    "refresh/workflow.py": "25c9c95ccf5d13f1071edd4a8923ef024301f87a3b652c5cea4393faf6044136",
+    "refresh/database_updates.py": "4c13bf4a5a2b5b3e37599a2408c7b1378296f49d8948171a6aca1af053f2f0fa",
+    "integration/integration.py": "ea7a244497f51b53684dca006f76fb76248318bee15ac7de6116cd31d92d0d9b",
+    "refresh/test_deployment.py": "59b53e54e1a7ec420435619d4fcbe673e41f3f0955f6e6dfb9f6aa86e3160eff"
+  },
+  "controls": {
+    "errors": 0,
+    "failures": 0,
+    "success": true,
+    "tests": 24
+  },
+  "regressions": {
+    "acquisition_exit_code": 0,
+    "acquisition_tests": 32,
+    "database_success": true,
+    "database_tests": 28
+  },
+  "tests_passed": 84,
+  "actual_connections": false,
+  "full_volume_verified": false,
+  "scheduler_configured": false
+}

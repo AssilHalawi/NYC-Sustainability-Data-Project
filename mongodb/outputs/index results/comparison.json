@@ -1,0 +1,144 @@
+{
+  "indexes": [
+    {
+      "v": 2,
+      "key": {
+        "_id": 1
+      },
+      "name": "_id_"
+    },
+    {
+      "v": 2,
+      "key": {
+        "district_key": 1,
+        "request_kind": 1,
+        "dates.created_local": 1
+      },
+      "name": "idx_district_kind_created_local"
+    }
+  ],
+  "identicalResults": true,
+  "beforeRows": 292,
+  "afterRows": 292,
+  "before": {
+    "trials": [
+      {
+        "stages": [
+          "PROJECTION_DEFAULT",
+          "COLLSCAN"
+        ],
+        "documents": 1051360,
+        "keys": 0,
+        "milliseconds": 2284,
+        "returned": 292
+      },
+      {
+        "stages": [
+          "PROJECTION_DEFAULT",
+          "COLLSCAN"
+        ],
+        "documents": 1051360,
+        "keys": 0,
+        "milliseconds": 2209,
+        "returned": 292
+      },
+      {
+        "stages": [
+          "PROJECTION_DEFAULT",
+          "COLLSCAN"
+        ],
+        "documents": 1051360,
+        "keys": 0,
+        "milliseconds": 2344,
+        "returned": 292
+      },
+      {
+        "stages": [
+          "PROJECTION_DEFAULT",
+          "COLLSCAN"
+        ],
+        "documents": 1051360,
+        "keys": 0,
+        "milliseconds": 2447,
+        "returned": 292
+      },
+      {
+        "stages": [
+          "PROJECTION_DEFAULT",
+          "COLLSCAN"
+        ],
+        "documents": 1051360,
+        "keys": 0,
+        "milliseconds": 2166,
+        "returned": 292
+      }
+    ],
+    "medianMs": 2284,
+    "minMs": 2166,
+    "maxMs": 2447
+  },
+  "after": {
+    "trials": [
+      {
+        "stages": [
+          "PROJECTION_DEFAULT",
+          "FETCH",
+          "IXSCAN"
+        ],
+        "documents": 1270,
+        "keys": 1270,
+        "milliseconds": 5,
+        "returned": 292
+      },
+      {
+        "stages": [
+          "PROJECTION_DEFAULT",
+          "FETCH",
+          "IXSCAN"
+        ],
+        "documents": 1270,
+        "keys": 1270,
+        "milliseconds": 5,
+        "returned": 292
+      },
+      {
+        "stages": [
+          "PROJECTION_DEFAULT",
+          "FETCH",
+          "IXSCAN"
+        ],
+        "documents": 1270,
+        "keys": 1270,
+        "milliseconds": 5,
+        "returned": 292
+      },
+      {
+        "stages": [
+          "PROJECTION_DEFAULT",
+          "FETCH",
+          "IXSCAN"
+        ],
+        "documents": 1270,
+        "keys": 1270,
+        "milliseconds": 6,
+        "returned": 292
+      },
+      {
+        "stages": [
+          "PROJECTION_DEFAULT",
+          "FETCH",
+          "IXSCAN"
+        ],
+        "documents": 1270,
+        "keys": 1270,
+        "milliseconds": 13,
+        "returned": 292
+      }
+    ],
+    "medianMs": 5,
+    "minMs": 5,
+    "maxMs": 13
+  },
+  "documentsReductionPct": 99.87920407852685
+}
+

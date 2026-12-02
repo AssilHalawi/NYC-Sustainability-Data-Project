@@ -1,0 +1,30 @@
+test_actual_config_secrets_and_endpoint_guard (__main__.Controls.test_actual_config_secrets_and_endpoint_guard) ... ok
+test_actual_configuration_requires_explicit_enablement (__main__.Controls.test_actual_configuration_requires_explicit_enablement) ... ok
+test_after_publication_before_acknowledgement_recovers_bundle (__main__.Controls.test_after_publication_before_acknowledgement_recovers_bundle) ... ok
+test_complete_new_month_extends_period (__main__.Controls.test_complete_new_month_extends_period) ... ok
+test_concurrent_updater_and_sql_writer_blocked (__main__.Controls.test_concurrent_updater_and_sql_writer_blocked) ... ok
+test_corrupt_held_output_retains_hold (__main__.Controls.test_corrupt_held_output_retains_hold) ... ok
+test_cycle_mutex_blocks_desktop (__main__.Controls.test_cycle_mutex_blocks_desktop) ... ok
+test_desktop_hold_blocks_backend_and_direct_updater (__main__.Controls.test_desktop_hold_blocks_backend_and_direct_updater) ... ok
+test_existing_powerbi_connection_contract (__main__.Controls.test_existing_powerbi_connection_contract) ... ok
+test_failed_desktop_and_repeated_end (__main__.Controls.test_failed_desktop_and_repeated_end) ... ok
+test_failure_before_publication_preserves_previous_pointer (__main__.Controls.test_failure_before_publication_preserves_previous_pointer) ... ok
+test_hard_exit_after_publication_and_recovery (__main__.Controls.test_hard_exit_after_publication_and_recovery) ... ok
+test_incomplete_month_does_not_advance_period (__main__.Controls.test_incomplete_month_does_not_advance_period) ... ok
+test_inconsistent_database_marker_blocks_retry (__main__.Controls.test_inconsistent_database_marker_blocks_retry) ... ok
+test_integration_failure_resumes_without_updates (__main__.Controls.test_integration_failure_resumes_without_updates) ... ok
+test_partial_database_failure_then_complete_workflow_recovery (__main__.Controls.test_partial_database_failure_then_complete_workflow_recovery) ... ok
+test_pending_retry_cannot_change_output (__main__.Controls.test_pending_retry_cannot_change_output) ... ok
+test_persisted_mongo_drift_blocks_publication (__main__.Controls.test_persisted_mongo_drift_blocks_publication) ... ok
+test_powerbi_lease_blocks_new_updates (__main__.Controls.test_powerbi_lease_blocks_new_updates) ... ok
+test_real_transient_mongo_change_cannot_publish_wrong_aggregates (__main__.Controls.test_real_transient_mongo_change_cannot_publish_wrong_aggregates) ... ok
+test_repeated_run_reuses_bundle_without_acquisition_or_updates (__main__.Controls.test_repeated_run_reuses_bundle_without_acquisition_or_updates) ... ok
+test_success_and_historical_correction_values (__main__.Controls.test_success_and_historical_correction_values) ... ok
+test_tampered_bundle_cannot_authorize_refresh (__main__.Controls.test_tampered_bundle_cannot_authorize_refresh) ... ok
+test_transient_mongo_aggregate_change_is_detected (__main__.Controls.test_transient_mongo_aggregate_change_is_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 70.389s
+
+OK
+

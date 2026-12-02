@@ -1,0 +1,126 @@
+{
+  "acknowledged_batches": 1080,
+  "actual_user_database_accessed": false,
+  "all_1051360_documents_compared_exactly": true,
+  "all_expected_counts_match": true,
+  "database_counts": {
+    "adverse_complaint": 962529,
+    "missing_coordinate_pairs": 12831,
+    "mixed_or_unspecified": 707,
+    "records": 1051360,
+    "service_demand": 88124,
+    "unassigned_districts": 15990
+  },
+  "derived_field_count": 8,
+  "expected_counts": {
+    "adverse_complaint": 962529,
+    "missing_coordinate_pairs": 12831,
+    "mixed_or_unspecified": 707,
+    "records": 1051360,
+    "service_demand": 88124,
+    "unassigned_districts": 15990
+  },
+  "full_load_receipt": "mongodb/outputs/20261127T200218Z-load-3e6d45/run.json",
+  "indexes": [
+    "_id_"
+  ],
+  "preflight": {
+    "all_records_mapping_and_bson_roundtrip_passed": true,
+    "counts": {
+      "adverse_complaint": 962529,
+      "missing_coordinate_pairs": 12831,
+      "mixed_or_unspecified": 707,
+      "nonmissing_closure_durations": 1037900,
+      "null_or_absent_geojson": 12831,
+      "records": 1051360,
+      "service_demand": 88124,
+      "unassigned_districts": 15990,
+      "valid_geojson_points": 1038529
+    },
+    "derived_fields": [
+      "closed_before_created",
+      "closure_duration_hours",
+      "district_key",
+      "input_invalid",
+      "request_kind",
+      "resolution_before_created",
+      "status_date_conflict",
+      "zip_format_invalid"
+    ],
+    "discrepancies": {},
+    "exceptions": {
+      "closed_date:ambiguous_local_timestamp": 1,
+      "created_date:ambiguous_local_timestamp": 23,
+      "resolution_action_updated_date:ambiguous_local_timestamp": 1
+    },
+    "quality_flags": {
+      "closed_before_created": 2,
+      "input_invalid": 0,
+      "resolution_before_created": 11725,
+      "status_date_conflict": 1988,
+      "zip_format_invalid": 2
+    },
+    "source_fields": [
+      "address_type",
+      "agency",
+      "agency_name",
+      "bbl",
+      "borough",
+      "bridge_highway_direction",
+      "bridge_highway_name",
+      "bridge_highway_segment",
+      "city",
+      "closed_date",
+      "community_board",
+      "complaint_type",
+      "council_district",
+      "created_date",
+      "cross_street_1",
+      "cross_street_2",
+      "descriptor",
+      "descriptor_2",
+      "incident_address",
+      "incident_zip",
+      "intersection_street_1",
+      "intersection_street_2",
+      "landmark",
+      "latitude",
+      "location",
+      "location_type",
+      "longitude",
+      "open_data_channel_type",
+      "park_borough",
+      "park_facility_name",
+      "police_precinct",
+      "resolution_action_updated_date",
+      "resolution_description",
+      "road_ramp",
+      "status",
+      "street_name",
+      "unique_key",
+      "x_coordinate_state_plane",
+      "y_coordinate_state_plane"
+    ]
+  },
+  "recorded_utc": "2026-11-27T20:12:52.707572+00:00",
+  "server_address": [
+    "127.0.0.1",
+    55433
+  ],
+  "server_version": "9.0.4",
+  "source_field_count": 39,
+  "tests": {
+    "isolated": {
+      "errors": 0,
+      "failures": 0,
+      "successful": true,
+      "tests": 6
+    },
+    "offline": {
+      "errors": 0,
+      "failures": 0,
+      "successful": true,
+      "tests": 11
+    }
+  }
+}

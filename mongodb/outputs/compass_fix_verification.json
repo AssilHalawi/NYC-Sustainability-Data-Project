@@ -1,0 +1,7 @@
+{
+  "validator_literal_byte_identical": true,
+  "load_py_byte_identical": true,
+  "schema_sha256": "bbc74f33aa24dac9e78f667219d77c247ef1a63dcfdbc97cef8250bb3b82203d",
+  "archive_contents_preserved": true,
+  "mongodb_connections_made": false
+}

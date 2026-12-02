@@ -1,0 +1,325 @@
+{
+  "dataset": "erm2-nwe9",
+  "start": "2022-01-01",
+  "end_exclusive": "2026-11-01",
+  "included": [
+    {
+      "agency": "DOHMH",
+      "category": "Mobile Food Vendor",
+      "descriptors": [
+        "Garbage"
+      ]
+    },
+    {
+      "agency": "DOT",
+      "category": "Bridge Condition",
+      "descriptors": [
+        "Dirt, Debris, Litter Complaint"
+      ]
+    },
+    {
+      "agency": "DOT",
+      "category": "Highway Condition",
+      "descriptors": [
+        "Debris",
+        "Litter"
+      ]
+    },
+    {
+      "agency": "DOT",
+      "category": "Municipal Parking Facility",
+      "descriptors": [
+        "Dirt, Litter, Debris - Garage",
+        "Dirt, Litter, Debris - Lot"
+      ]
+    },
+    {
+      "agency": "DOT",
+      "category": "Sidewalk Condition",
+      "descriptors": [
+        "Dumpster - Construction Waste"
+      ]
+    },
+    {
+      "agency": "DOT",
+      "category": "Street Condition",
+      "descriptors": [
+        "Dumpster - Construction Waste"
+      ]
+    },
+    {
+      "agency": "DOT",
+      "category": "Tunnel Condition",
+      "descriptors": [
+        "Dirt, Debris, Litter Complaint"
+      ]
+    },
+    {
+      "agency": "DPR",
+      "category": "Maintenance or Facility",
+      "descriptors": [
+        "Broken Glass",
+        "Garbage or Litter"
+      ]
+    },
+    {
+      "agency": "DPR",
+      "category": "Wood Pile Remaining",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Adopt-A-Basket",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Change Collection Schedule",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Commercial Disposal Complaint",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "DSNY Spillage",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Dirty Condition",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Dirty Conditions",
+      "descriptors": [
+        "E11 Litter Surveillance",
+        "E12 Illegal Dumping Surveillance",
+        "E13 Throw-Out",
+        "E1A Litter Basket / Improper Use",
+        "E1 Improper Disposal",
+        "E2 Receptacle Violation",
+        "E3A Dirty Area/Alleyway",
+        "E3 Dirty Sidewalk",
+        "E4 18\" Law",
+        "E5 Loose Rubbish",
+        "E7 Private Carter Spillage",
+        "E8 Canine Violation"
+      ]
+    },
+    {
+      "agency": "DSNY",
+      "category": "Dumpster Complaint",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Electronics Waste",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Electronics Waste Appointment",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Highway Condition",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Illegal Dumping",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Incorrect Data",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Institution Disposal Complaint",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Litter Basket / Request",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Litter Basket Complaint",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Litter Basket Request",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Lot Condition",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Missed Collection",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Missed Collection (All Materials)",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Obstruction",
+      "descriptors": [
+        "Donation Collection Bin",
+        "Trash or Recycling"
+      ]
+    },
+    {
+      "agency": "DSNY",
+      "category": "Other Enforcement",
+      "descriptors": [
+        "E2A Storage Of Receptacles",
+        "E30 Transfer Station",
+        "E6 Commercial Waste Disposal",
+        "ECR Commercial Routing Sticker"
+      ]
+    },
+    {
+      "agency": "DSNY",
+      "category": "Overflowing Litter Baskets",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Overflowing Recycling Baskets",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Recycling Basket Complaint",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Recycling Enforcement",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Request Large Bulky Item Collection",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Residential Disposal Complaint",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Sanitation Condition",
+      "descriptors": [
+        "15N Needle/Syringe on Street/Sidewalk",
+        "15R Street Cond/Ref.W Door",
+        "15 Street Cond/Dump-Out/Drop-Off"
+      ]
+    },
+    {
+      "agency": "DSNY",
+      "category": "Sanitation Worker or Vehicle Complaint",
+      "descriptors": [
+        "Spilled Garbage"
+      ]
+    },
+    {
+      "agency": "DSNY",
+      "category": "Seasonal Collection",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Street Sweeping Complaint",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Sweeping/Inadequate",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Sweeping/Missed",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Sweeping/Missed-Inadequate",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Transfer Station Complaint",
+      "descriptors": null
+    },
+    {
+      "agency": "DSNY",
+      "category": "Vacant Lot",
+      "descriptors": null
+    },
+    {
+      "agency": "HPD",
+      "category": "UNSANITARY CONDITION",
+      "descriptors": [
+        "GARBAGE/RECYCLING STORAGE"
+      ]
+    }
+  ],
+  "service_demand": [
+    [
+      "DSNY",
+      "Adopt-A-Basket"
+    ],
+    [
+      "DSNY",
+      "Change Collection Schedule"
+    ],
+    [
+      "DSNY",
+      "Electronics Waste Appointment"
+    ],
+    [
+      "DSNY",
+      "Request Large Bulky Item Collection"
+    ],
+    [
+      "DSNY",
+      "Incorrect Data"
+    ],
+    [
+      "DSNY",
+      "Litter Basket Request"
+    ],
+    [
+      "DPR",
+      "Wood Pile Remaining"
+    ]
+  ],
+  "mixed_requests": [
+    [
+      "DSNY",
+      "Litter Basket / Request"
+    ],
+    [
+      "DSNY",
+      "Seasonal Collection"
+    ]
+  ]
+}

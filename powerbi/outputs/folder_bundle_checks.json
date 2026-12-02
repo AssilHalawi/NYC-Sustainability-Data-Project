@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "single_folder_source": true,
+  "no_dynamic_file_contents": true,
+  "explicit_final_result_step": true,
+  "downstream_queries_unchanged": true,
+  "output_contract_preserved": true,
+  "safety_and_receipt_checks_preserved": true,
+  "missing_and_duplicate_file_cases_pass": true,
+  "future_pointer_path_case_pass": true,
+  "current_pointer_resolved": "runs/20261128T160721Z-78a2d5dc",
+  "integration_output_hashes_match": true,
+  "protected_phase1_3_files_unchanged": 413,
+  "integration_code_unchanged": true,
+  "m_engine_executed": false,
+  "privacy_resolution_in_desktop": "pending user test"
+}

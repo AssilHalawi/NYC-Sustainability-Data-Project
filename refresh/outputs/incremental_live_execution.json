@@ -1,0 +1,7 @@
+﻿{
+    "completed_utc":  "2026-11-30T21:33:14.3975187Z",
+    "started_utc":  "2026-11-30T21:29:37.2768589Z",
+    "command":  "python -B refresh/pipeline.py --acquire --end 2026-11-01 --page-size 1000",
+    "app_token_present":  false,
+    "exit_code":  1
+}

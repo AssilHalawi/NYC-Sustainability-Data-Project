@@ -1,0 +1,58 @@
+2026-11-30 23:47:15.726 EET [201556] LOG:  starting PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-30 23:47:15.726 EET [201556] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-11-30 23:47:15.779 EET [79944] LOG:  database system was shut down at 2026-11-30 22:57:30 EET
+2026-11-30 23:47:15.791 EET [201556] LOG:  database system is ready to accept connections
+2026-11-30 23:52:15.784 EET [358516] LOG:  checkpoint starting: time
+2026-11-30 23:52:16.158 EET [358516] LOG:  checkpoint complete: wrote 3 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.346 s, sync=0.011 s, total=0.374 s; sync files=5, longest=0.005 s, average=0.003 s; distance=17 kB, estimate=17 kB; lsn=0/62F6FD0, redo lsn=0/62F6F40
+2026-12-01 00:17:15.193 EET [358516] LOG:  checkpoint starting: time
+2026-12-01 00:17:16.544 EET [358516] LOG:  checkpoint complete: wrote 12 buffers (0.1%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.310 s, sync=0.011 s, total=1.351 s; sync files=8, longest=0.002 s, average=0.002 s; distance=58 kB, estimate=58 kB; lsn=0/63059F8, redo lsn=0/63059A0
+2026-12-01 00:37:15.574 EET [358516] LOG:  checkpoint starting: time
+2026-12-01 00:38:40.022 EET [358516] LOG:  checkpoint complete: wrote 773 buffers (4.7%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=84.367 s, sync=0.052 s, total=84.449 s; sync files=42, longest=0.004 s, average=0.002 s; distance=11510 kB, estimate=11510 kB; lsn=0/6E43448, redo lsn=0/6E433B8
+2026-12-01 00:57:15.084 EET [358516] LOG:  checkpoint starting: time
+2026-12-01 00:57:16.523 EET [358516] LOG:  checkpoint complete: wrote 13 buffers (0.1%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.420 s, sync=0.004 s, total=1.440 s; sync files=2, longest=0.003 s, average=0.002 s; distance=84 kB, estimate=10367 kB; lsn=0/6E58550, redo lsn=0/6E584F8
+2026-12-01 00:57:25.161 EET [240184] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-01 01:02:15.527 EET [358516] LOG:  checkpoint starting: time
+2026-12-01 01:02:15.789 EET [358516] LOG:  checkpoint complete: wrote 2 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.224 s, sync=0.006 s, total=0.263 s; sync files=2, longest=0.004 s, average=0.003 s; distance=12 kB, estimate=9332 kB; lsn=0/6E5B678, redo lsn=0/6E5B620
+2026-12-01 12:43:16.128 EET [12432] LOG:  starting PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-12-01 12:43:16.129 EET [12432] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-12-01 12:43:16.257 EET [130696] LOG:  database system was interrupted; last known up at 2026-12-01 01:02:15 EET
+2026-12-01 12:43:19.245 EET [130696] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-12-01 12:43:19.252 EET [130696] LOG:  redo starts at 0/6E5B620
+2026-12-01 12:43:19.252 EET [130696] LOG:  invalid record length at 0/6E5B728: expected at least 24, got 0
+2026-12-01 12:43:19.252 EET [130696] LOG:  redo done at 0/6E5B6F0 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-12-01 12:43:19.264 EET [160300] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-12-01 12:43:19.283 EET [160300] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.004 s, total=0.026 s; sync files=2, longest=0.003 s, average=0.002 s; distance=0 kB, estimate=0 kB; lsn=0/6E5B728, redo lsn=0/6E5B728
+2026-12-01 12:43:19.306 EET [12432] LOG:  database system is ready to accept connections
+2026-12-01 12:48:19.287 EET [160300] LOG:  checkpoint starting: time
+2026-12-01 12:48:20.642 EET [160300] LOG:  checkpoint complete: wrote 12 buffers (0.1%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=1.313 s, sync=0.009 s, total=1.356 s; sync files=8, longest=0.002 s, average=0.002 s; distance=52 kB, estimate=52 kB; lsn=0/6E688D0, redo lsn=0/6E68878
+2026-12-01 13:13:19.446 EET [160300] LOG:  checkpoint starting: time
+2026-12-01 13:13:19.580 EET [160300] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.111 s, sync=0.004 s, total=0.135 s; sync files=2, longest=0.003 s, average=0.002 s; distance=0 kB, estimate=47 kB; lsn=0/6E68B40, redo lsn=0/6E68AE8
+2026-12-01 13:53:19.310 EET [160300] LOG:  checkpoint starting: time
+2026-12-01 13:53:19.443 EET [160300] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.110 s, sync=0.005 s, total=0.133 s; sync files=2, longest=0.003 s, average=0.003 s; distance=0 kB, estimate=42 kB; lsn=0/6E68E20, redo lsn=0/6E68DC8
+2026-12-01 14:46:22.365 EET [12432] LOG:  could not reserve shared memory region (addr=0000023C903F0000) for child 0000000000001670: error code 487
+2026-12-01 15:03:19.334 EET [160300] LOG:  checkpoint starting: time
+2026-12-01 15:03:19.508 EET [160300] LOG:  checkpoint complete: wrote 1 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.112 s, sync=0.009 s, total=0.174 s; sync files=1, longest=0.009 s, average=0.009 s; distance=8 kB, estimate=39 kB; lsn=0/6E6AE60, redo lsn=0/6E6AE08
+2026-12-01 15:05:22.439 EET [12432] LOG:  received fast shutdown request
+2026-12-01 15:05:22.440 EET [79340] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-12-01 15:05:22.440 EET [79340] LOG:  unexpected EOF on client connection with an open transaction
+2026-12-01 15:05:22.443 EET [12432] LOG:  aborting any active transactions
+2026-12-01 15:05:22.470 EET [12432] LOG:  background worker "logical replication launcher" (PID 50956) exited with exit code 1
+2026-12-01 15:05:22.474 EET [160300] LOG:  shutting down
+2026-12-01 15:05:22.477 EET [160300] LOG:  checkpoint starting: shutdown immediate
+2026-12-01 15:05:22.503 EET [160300] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.029 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=35 kB; lsn=0/6E6AF10, redo lsn=0/6E6AF10
+2026-12-01 15:05:22.572 EET [12432] LOG:  database system is shut down
+2026-12-01 15:07:31.458 EET [216836] LOG:  starting PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-12-01 15:07:31.460 EET [216836] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-12-01 15:07:31.648 EET [281380] LOG:  database system was shut down at 2026-12-01 15:05:22 EET
+2026-12-01 15:07:31.688 EET [216836] LOG:  database system is ready to accept connections
+2026-12-01 15:12:31.627 EET [341176] LOG:  checkpoint starting: time
+2026-12-01 15:12:31.672 EET [341176] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.013 s, sync=0.008 s, total=0.046 s; sync files=2, longest=0.004 s, average=0.004 s; distance=0 kB, estimate=0 kB; lsn=0/6E6B018, redo lsn=0/6E6AFC0
+2026-12-01 19:13:50.255 EET [216836] LOG:  received fast shutdown request
+2026-12-01 19:13:50.258 EET [216836] LOG:  aborting any active transactions
+2026-12-01 19:13:50.281 EET [216836] LOG:  background worker "logical replication launcher" (PID 407420) exited with exit code 1
+2026-12-01 19:13:50.283 EET [341176] LOG:  shutting down
+2026-12-01 19:13:50.285 EET [341176] LOG:  checkpoint starting: shutdown immediate
+2026-12-01 19:13:50.323 EET [341176] LOG:  checkpoint complete: wrote 0 buffers (0.0%), wrote 0 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.040 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=0 kB; lsn=0/6E6B0C8, redo lsn=0/6E6B0C8
+2026-12-01 19:13:50.371 EET [216836] LOG:  database system is shut down

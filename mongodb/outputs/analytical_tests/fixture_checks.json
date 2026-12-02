@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "Q1 excludes <=168 and ineligible",
+    "Q2 includes zero and short durations",
+    "zero eligible mean null",
+    "zero previous-year denominator null",
+    "Q5 null/absent levels preserved once",
+    "all request kinds separate",
+    "Q6 missing geography and empty cohort"
+  ],
+  "synthetic_records": 11
+}

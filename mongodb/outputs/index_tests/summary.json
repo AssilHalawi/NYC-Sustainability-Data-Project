@@ -1,0 +1,137 @@
+{
+  "server": "127.0.0.1:55433",
+  "version": "9.0.4",
+  "records": 1051360,
+  "before": [
+    {
+      "stages": [
+        "PROJECTION_DEFAULT",
+        "COLLSCAN"
+      ],
+      "documents": 1051360,
+      "keys": 0,
+      "milliseconds": 4868,
+      "returned": 292,
+      "cursor_returned": 292
+    },
+    {
+      "stages": [
+        "PROJECTION_DEFAULT",
+        "COLLSCAN"
+      ],
+      "documents": 1051360,
+      "keys": 0,
+      "milliseconds": 4680,
+      "returned": 292,
+      "cursor_returned": 292
+    },
+    {
+      "stages": [
+        "PROJECTION_DEFAULT",
+        "COLLSCAN"
+      ],
+      "documents": 1051360,
+      "keys": 0,
+      "milliseconds": 4798,
+      "returned": 292,
+      "cursor_returned": 292
+    },
+    {
+      "stages": [
+        "PROJECTION_DEFAULT",
+        "COLLSCAN"
+      ],
+      "documents": 1051360,
+      "keys": 0,
+      "milliseconds": 4717,
+      "returned": 292,
+      "cursor_returned": 292
+    },
+    {
+      "stages": [
+        "PROJECTION_DEFAULT",
+        "COLLSCAN"
+      ],
+      "documents": 1051360,
+      "keys": 0,
+      "milliseconds": 4916,
+      "returned": 292,
+      "cursor_returned": 292
+    }
+  ],
+  "after": [
+    {
+      "stages": [
+        "PROJECTION_DEFAULT",
+        "FETCH",
+        "IXSCAN"
+      ],
+      "documents": 1270,
+      "keys": 1270,
+      "milliseconds": 10,
+      "returned": 292,
+      "cursor_returned": 292
+    },
+    {
+      "stages": [
+        "PROJECTION_DEFAULT",
+        "FETCH",
+        "IXSCAN"
+      ],
+      "documents": 1270,
+      "keys": 1270,
+      "milliseconds": 10,
+      "returned": 292,
+      "cursor_returned": 292
+    },
+    {
+      "stages": [
+        "PROJECTION_DEFAULT",
+        "FETCH",
+        "IXSCAN"
+      ],
+      "documents": 1270,
+      "keys": 1270,
+      "milliseconds": 10,
+      "returned": 292,
+      "cursor_returned": 292
+    },
+    {
+      "stages": [
+        "PROJECTION_DEFAULT",
+        "FETCH",
+        "IXSCAN"
+      ],
+      "documents": 1270,
+      "keys": 1270,
+      "milliseconds": 9,
+      "returned": 292,
+      "cursor_returned": 292
+    },
+    {
+      "stages": [
+        "PROJECTION_DEFAULT",
+        "FETCH",
+        "IXSCAN"
+      ],
+      "documents": 1270,
+      "keys": 1270,
+      "milliseconds": 9,
+      "returned": 292,
+      "cursor_returned": 292
+    }
+  ],
+  "median_before_ms": 4798,
+  "median_after_ms": 10,
+  "documents_reduction_pct": 99.87920407852685,
+  "identical_results": true,
+  "result_count": 292,
+  "exact_q1_and_options_verified": true,
+  "full_js_procedure_vm_passed": true,
+  "index": {
+    "district_key": 1,
+    "request_kind": 1,
+    "dates.created_local": 1
+  },
+  "actual_server_accessed": false
+}

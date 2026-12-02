@@ -1,0 +1,859 @@
+{
+  "status": "pass",
+  "dataset": "5crt-au7u",
+  "source_features": 71,
+  "map_features": 59,
+  "unique_keys": 59,
+  "exact_key_match": true,
+  "excluded": [
+    {
+      "boro_cd": 226,
+      "mapped_key": "BRONX-26",
+      "reason": "Not in approved 59-district dimension (special/JIA area)"
+    },
+    {
+      "boro_cd": 164,
+      "mapped_key": "MANHATTAN-64",
+      "reason": "Not in approved 59-district dimension (special/JIA area)"
+    },
+    {
+      "boro_cd": 355,
+      "mapped_key": "BROOKLYN-55",
+      "reason": "Not in approved 59-district dimension (special/JIA area)"
+    },
+    {
+      "boro_cd": 484,
+      "mapped_key": "QUEENS-84",
+      "reason": "Not in approved 59-district dimension (special/JIA area)"
+    },
+    {
+      "boro_cd": 595,
+      "mapped_key": "STATEN ISLAND-95",
+      "reason": "Not in approved 59-district dimension (special/JIA area)"
+    },
+    {
+      "boro_cd": 356,
+      "mapped_key": "BROOKLYN-56",
+      "reason": "Not in approved 59-district dimension (special/JIA area)"
+    },
+    {
+      "boro_cd": 482,
+      "mapped_key": "QUEENS-82",
+      "reason": "Not in approved 59-district dimension (special/JIA area)"
+    },
+    {
+      "boro_cd": 480,
+      "mapped_key": "QUEENS-80",
+      "reason": "Not in approved 59-district dimension (special/JIA area)"
+    },
+    {
+      "boro_cd": 227,
+      "mapped_key": "BRONX-27",
+      "reason": "Not in approved 59-district dimension (special/JIA area)"
+    },
+    {
+      "boro_cd": 228,
+      "mapped_key": "BRONX-28",
+      "reason": "Not in approved 59-district dimension (special/JIA area)"
+    },
+    {
+      "boro_cd": 481,
+      "mapped_key": "QUEENS-81",
+      "reason": "Not in approved 59-district dimension (special/JIA area)"
+    },
+    {
+      "boro_cd": 483,
+      "mapped_key": "QUEENS-83",
+      "reason": "Not in approved 59-district dimension (special/JIA area)"
+    }
+  ],
+  "geometry_checks": [
+    {
+      "boro_cd": 226,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.89978252141954,
+        40.882709633005746,
+        -73.86789798628736,
+        40.911417374846465
+      ]
+    },
+    {
+      "boro_cd": 313,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -74.0130271545442,
+        40.569529993984325,
+        -73.95365171705345,
+        40.596398126116625
+      ]
+    },
+    {
+      "boro_cd": 105,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.99709902854308,
+        40.73396539973867,
+        -73.96818687803611,
+        40.76788119859859
+      ]
+    },
+    {
+      "boro_cd": 110,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.95964685423152,
+        40.79687199990559,
+        -73.93380019473047,
+        40.836110116262354
+      ]
+    },
+    {
+      "boro_cd": 164,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.98167943639396,
+        40.76427887944539,
+        -73.94923327082499,
+        40.80058254095497
+      ]
+    },
+    {
+      "boro_cd": 303,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.96194070370834,
+        40.67664704054926,
+        -73.91630119795475,
+        40.70072523469599
+      ]
+    },
+    {
+      "boro_cd": 501,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -74.19614123102058,
+        40.602150054328064,
+        -74.0567718170307,
+        40.648925552276246
+      ]
+    },
+    {
+      "boro_cd": 109,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.97110765852304,
+        40.80115642325664,
+        -73.93962569930143,
+        40.834459286866434
+      ]
+    },
+    {
+      "boro_cd": 310,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -74.04189643176389,
+        40.60287157834816,
+        -73.99718175275436,
+        40.644313932964096
+      ]
+    },
+    {
+      "boro_cd": 112,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.95021218560015,
+        40.8303719888809,
+        -73.91042644048507,
+        40.87762147653752
+      ]
+    },
+    {
+      "boro_cd": 208,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.92490327473082,
+        40.868017301510505,
+        -73.88704304005198,
+        40.91553277650231
+      ]
+    },
+    {
+      "boro_cd": 306,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -74.01995197864672,
+        40.66115465847807,
+        -73.97040734461683,
+        40.69252880089208
+      ]
+    },
+    {
+      "boro_cd": 311,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -74.0194276088975,
+        40.58645333502345,
+        -73.97217742800865,
+        40.62671015583646
+      ]
+    },
+    {
+      "boro_cd": 315,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.98372152615246,
+        40.57407327218374,
+        -73.9157540475484,
+        40.61604620910957
+      ]
+    },
+    {
+      "boro_cd": 355,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.98022902594695,
+        40.651046951765906,
+        -73.96095595453626,
+        40.67551737386697
+      ]
+    },
+    {
+      "boro_cd": 212,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.8804192934386,
+        40.86089202667506,
+        -73.79385527209071,
+        40.91044967120215
+      ]
+    },
+    {
+      "boro_cd": 308,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.97514316722851,
+        40.664495569685464,
+        -73.92182361015792,
+        40.68226973238774
+      ]
+    },
+    {
+      "boro_cd": 111,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.95577735912323,
+        40.780920320042306,
+        -73.91378385370594,
+        40.81834975887414
+      ]
+    },
+    {
+      "boro_cd": 414,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.93222204160377,
+        40.548155780823144,
+        -73.73798981780982,
+        40.61523267951781
+      ]
+    },
+    {
+      "boro_cd": 484,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.94073545513237,
+        40.54183396045327,
+        -73.76670827781412,
+        40.65034970898699
+      ]
+    },
+    {
+      "boro_cd": 211,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.87277204658531,
+        40.83959565346207,
+        -73.82834347431381,
+        40.87330059920912
+      ]
+    },
+    {
+      "boro_cd": 301,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.97006935101302,
+        40.698038668340025,
+        -73.92074853115804,
+        40.739127953134535
+      ]
+    },
+    {
+      "boro_cd": 408,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.83772171963852,
+        40.70402980158789,
+        -73.75409142333172,
+        40.74577622617418
+      ]
+    },
+    {
+      "boro_cd": 304,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.9419307888223,
+        40.67922059801935,
+        -73.89646625128927,
+        40.70939609671099
+      ]
+    },
+    {
+      "boro_cd": 101,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -74.047729627631,
+        40.68291694544531,
+        -73.99919451174895,
+        40.72657939065785
+      ]
+    },
+    {
+      "boro_cd": 403,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.89986642960562,
+        40.746535270813006,
+        -73.85186185168486,
+        40.77176283276387
+      ]
+    },
+    {
+      "boro_cd": 316,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.92439099384752,
+        40.65118592573089,
+        -73.8992176082817,
+        40.68721324777111
+      ]
+    },
+    {
+      "boro_cd": 404,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.89444688750346,
+        40.728274439975195,
+        -73.84750820278065,
+        40.75275285966746
+      ]
+    },
+    {
+      "boro_cd": 411,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.79727887871456,
+        40.72622943266059,
+        -73.71351828105992,
+        40.78262726378298
+      ]
+    },
+    {
+      "boro_cd": 203,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.91756599443012,
+        40.820475442111785,
+        -73.88072081514191,
+        40.84458147228608
+      ]
+    },
+    {
+      "boro_cd": 104,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -74.01214813183593,
+        40.737360889398374,
+        -73.98142870638894,
+        40.774086186437806
+      ]
+    },
+    {
+      "boro_cd": 107,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.99393694248319,
+        40.76839013093633,
+        -73.95817297103875,
+        40.80579013967689
+      ]
+    },
+    {
+      "boro_cd": 309,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.96308285618551,
+        40.65483921472639,
+        -73.92834967165896,
+        40.67162224488748
+      ]
+    },
+    {
+      "boro_cd": 317,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.95630035122711,
+        40.63079148290151,
+        -73.90755209573506,
+        40.666381423278004
+      ]
+    },
+    {
+      "boro_cd": 402,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.96262015898662,
+        40.722005506480585,
+        -73.88770199270428,
+        40.755263680114496
+      ]
+    },
+    {
+      "boro_cd": 207,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.91576213210938,
+        40.85748494865335,
+        -73.87015318597265,
+        40.887447195726615
+      ]
+    },
+    {
+      "boro_cd": 209,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.8857942629577,
+        40.804457462419606,
+        -73.83941220244705,
+        40.84247015515494
+      ]
+    },
+    {
+      "boro_cd": 302,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -74.00400795971098,
+        40.67983113399758,
+        -73.95824570369483,
+        40.709082883806815
+      ]
+    },
+    {
+      "boro_cd": 595,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -74.14062780663775,
+        40.5292819188828,
+        -74.04923629842045,
+        40.607899539585276
+      ]
+    },
+    {
+      "boro_cd": 106,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.98877931684075,
+        40.726628452997026,
+        -73.95877790822699,
+        40.76222682132609
+      ]
+    },
+    {
+      "boro_cd": 108,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.97301487176121,
+        40.74960095762467,
+        -73.93759894622623,
+        40.78791392447124
+      ]
+    },
+    {
+      "boro_cd": 102,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -74.015170840198,
+        40.716231640211106,
+        -73.98984312005862,
+        40.742596734022634
+      ]
+    },
+    {
+      "boro_cd": 103,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -74.0014714023208,
+        40.70794737685425,
+        -73.97162697271727,
+        40.73443478963449
+      ]
+    },
+    {
+      "boro_cd": 318,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.94732672226584,
+        40.584525154085384,
+        -73.87797341334353,
+        40.65911140419276
+      ]
+    },
+    {
+      "boro_cd": 356,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.92998341732851,
+        40.576751182785365,
+        -73.8335592388046,
+        40.654675329645336
+      ]
+    },
+    {
+      "boro_cd": 502,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -74.2060284124251,
+        40.55990557835623,
+        -74.05498867839447,
+        40.634792758993704
+      ]
+    },
+    {
+      "boro_cd": 503,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -74.25559136315209,
+        40.49613398761203,
+        -74.1017373268586,
+        40.58017000092054
+      ]
+    },
+    {
+      "boro_cd": 305,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.90404639808888,
+        40.63980711772154,
+        -73.85568461155036,
+        40.69514656151423
+      ]
+    },
+    {
+      "boro_cd": 409,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.86868454370578,
+        40.6790793711762,
+        -73.8106329831089,
+        40.715549645593455
+      ]
+    },
+    {
+      "boro_cd": 412,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.81709738756452,
+        40.66595540339695,
+        -73.7448461056506,
+        40.72106344375331
+      ]
+    },
+    {
+      "boro_cd": 413,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.80203207689965,
+        40.63488103262092,
+        -73.70000906387347,
+        40.75983773083099
+      ]
+    },
+    {
+      "boro_cd": 482,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.87057393166037,
+        40.69473118624401,
+        -73.83404791977469,
+        40.71182514637092
+      ]
+    },
+    {
+      "boro_cd": 204,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.93360592036706,
+        40.818012668875106,
+        -73.90268810116362,
+        40.84650686737587
+      ]
+    },
+    {
+      "boro_cd": 205,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.92730194432448,
+        40.84458147228608,
+        -73.89138023380261,
+        40.86275638342314
+      ]
+    },
+    {
+      "boro_cd": 312,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -74.0105038368618,
+        40.60881414180244,
+        -73.9623854844826,
+        40.64834065492914
+      ]
+    },
+    {
+      "boro_cd": 307,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -74.03231084300101,
+        40.6345790963296,
+        -73.97139631688148,
+        40.67183017256491
+      ]
+    },
+    {
+      "boro_cd": 314,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.97761642237326,
+        40.60998599285033,
+        -73.94415535255825,
+        40.65563478893716
+      ]
+    },
+    {
+      "boro_cd": 401,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.95080763818348,
+        40.74842126364773,
+        -73.87078573957008,
+        40.79875053035718
+      ]
+    },
+    {
+      "boro_cd": 480,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.89656477551942,
+        40.766250815915,
+        -73.85504803073792,
+        40.78745866181933
+      ]
+    },
+    {
+      "boro_cd": 405,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.92519985799312,
+        40.682336422476084,
+        -73.85529275904749,
+        40.73519418444118
+      ]
+    },
+    {
+      "boro_cd": 406,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.8750915415561,
+        40.702291723617726,
+        -73.82600337564062,
+        40.739007807039364
+      ]
+    },
+    {
+      "boro_cd": 206,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.90268810116362,
+        40.83635875194031,
+        -73.8718461029101,
+        40.86660218502387
+      ]
+    },
+    {
+      "boro_cd": 227,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.88383514930499,
+        40.841520647539554,
+        -73.86818830558734,
+        40.87157575681226
+      ]
+    },
+    {
+      "boro_cd": 201,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.93287412001965,
+        40.796623769888946,
+        -73.90129277627106,
+        40.82388367243262
+      ]
+    },
+    {
+      "boro_cd": 202,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.90446551476737,
+        40.79563587285375,
+        -73.8681121914008,
+        40.82942300083108
+      ]
+    },
+    {
+      "boro_cd": 210,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.85333524942047,
+        40.80399636431502,
+        -73.7653324399529,
+        40.88566925457398
+      ]
+    },
+    {
+      "boro_cd": 228,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.8299990383079,
+        40.84555838862308,
+        -73.76668098944072,
+        40.88678213248411
+      ]
+    },
+    {
+      "boro_cd": 407,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.85950833484762,
+        40.73702448275362,
+        -73.77060974454855,
+        40.80101146781918
+      ]
+    },
+    {
+      "boro_cd": 481,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.85530266029681,
+        40.71541363129475,
+        -73.82546060666236,
+        40.76528958843692
+      ]
+    },
+    {
+      "boro_cd": 410,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.86317083274511,
+        40.64410150925752,
+        -73.80113236148254,
+        40.6919473825769
+      ]
+    },
+    {
+      "boro_cd": 483,
+      "type": "MultiPolygon",
+      "valid": true,
+      "bounds": [
+        -73.83247768214142,
+        40.62134390917458,
+        -73.74399063232025,
+        40.66527605705505
+      ]
+    }
+  ],
+  "coordinates_unchanged": true,
+  "conversion": false,
+  "simplification": false,
+  "transformation": "Filter to approved keys, add district_key, sort features; preserve geometry and original properties.",
+  "source_sha256": "69b82cfa7c8fcc640b8f86a43cdf2fd4d8f20e874f9c8ee18bb139f761b94226",
+  "map_sha256": "86f42c17aa1543050a8b289e4b1e5559228148a5171fcfc0d06053b55172ed0c"
+}

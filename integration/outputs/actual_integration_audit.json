@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "actual_run": "20261128T160721Z-78a2d5dc",
+  "reference_run": "20261128T152536Z-32c0081f",
+  "all_csv_bytes_identical": true,
+  "all_aggregate_json_values_identical": true,
+  "receipt_matches_except_execution_times_and_expected_database_name": true,
+  "source_and_implementation_hashes_match": true,
+  "latest_pointer_verified": true,
+  "assigned_requests": 1035370,
+  "unassigned_requests": 15990,
+  "total_requests": 1051360,
+  "generated_bundle_unchanged": true,
+  "discrepancies": []
+}

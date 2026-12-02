@@ -1,0 +1,7 @@
+{"utc": "2026-11-27T23:04:41.487844+00:00", "command": ["python", "-B", "mongodb/outputs/test_analytical_queries.py", "prepare"]}
+{"utc": "2026-11-27T23:04:42.683451+00:00", "command": ["python", "-B", "mongodb/outputs/test_analytical_queries.py", "start"]}
+{"utc": "2026-11-27T23:05:11.226047+00:00", "command": ["python", "-B", "mongodb/outputs/test_analytical_queries.py", "protect-before"]}
+{"utc": "2026-11-27T23:05:21.169988+00:00", "command": ["python", "-B", "mongodb/outputs/test_analytical_queries.py", "test"]}
+{"utc": "2026-11-27T23:13:28.391272+00:00", "command": ["python", "-B", "mongodb/outputs/test_analytical_queries.py", "stop"]}
+{"utc": "2026-11-27T23:13:30.400154+00:00", "command": ["python", "-B", "mongodb/outputs/test_analytical_queries.py", "protect-after"]}
+{"utc": "2026-11-28T11:47:32.477724+00:00", "command": ["python", "-B", "mongodb/outputs/test_analytical_queries.py", "start"]}

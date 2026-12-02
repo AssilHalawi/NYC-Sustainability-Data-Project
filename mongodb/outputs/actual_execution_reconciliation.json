@@ -1,0 +1,45 @@
+{
+  "reviewed_utc": "2026-11-27T22:51:45.328265+00:00",
+  "receipt_paths": [
+    "20261127T222920Z-check-123c7b/run.json",
+    "20261127T223453Z-load-a5cd82/run.json"
+  ],
+  "saved_evidence": {
+    "status": "success",
+    "server_address": [
+      "localhost",
+      27017
+    ],
+    "verified_exact_documents": 1051360,
+    "preflight_counts": {
+      "records": 1051360,
+      "adverse_complaint": 962529,
+      "service_demand": 88124,
+      "mixed_or_unspecified": 707,
+      "unassigned_districts": 15990,
+      "missing_coordinate_pairs": 12831
+    },
+    "acknowledged_batches": 1080,
+    "upserted": 1051360,
+    "current_code_manifest_hashes_match": true
+  },
+  "user_confirmed": {
+    "schema_executed_in_compass": true,
+    "loading_exit_code": 0,
+    "eight_compass_checks": {
+      "records": 1051360,
+      "adverse_complaint": 962529,
+      "service_demand": 88124,
+      "mixed_or_unspecified": 707,
+      "unassigned_districts": 15990,
+      "missing_coordinate_pairs": 12831,
+      "schema_invalid_documents": 0,
+      "indexes": [
+        "_id_"
+      ]
+    }
+  },
+  "discrepancies": [],
+  "review_connected_to_database": false,
+  "scope": "Schema/loading complete; analytical queries and additional indexes deferred"
+}

@@ -1,0 +1,19 @@
+test_after_publication_before_acknowledgement_recovers_bundle (__main__.Flow.test_after_publication_before_acknowledgement_recovers_bundle) ... ok
+test_complete_new_month_extends_period (__main__.Flow.test_complete_new_month_extends_period) ... ok
+test_concurrent_updater_and_sql_writer_blocked (__main__.Flow.test_concurrent_updater_and_sql_writer_blocked) ... ok
+test_failure_before_publication_preserves_previous_pointer (__main__.Flow.test_failure_before_publication_preserves_previous_pointer) ... ok
+test_hard_exit_after_publication_and_recovery (__main__.Flow.test_hard_exit_after_publication_and_recovery) ... ok
+test_inconsistent_database_marker_blocks_retry (__main__.Flow.test_inconsistent_database_marker_blocks_retry) ... ok
+test_integration_failure_resumes_without_updates (__main__.Flow.test_integration_failure_resumes_without_updates) ... ok
+test_partial_database_failure_then_complete_workflow_recovery (__main__.Flow.test_partial_database_failure_then_complete_workflow_recovery) ... ok
+test_persisted_mongo_drift_blocks_publication (__main__.Flow.test_persisted_mongo_drift_blocks_publication) ... ok
+test_powerbi_lease_blocks_new_updates (__main__.Flow.test_powerbi_lease_blocks_new_updates) ... ok
+test_repeated_run_reuses_bundle_without_acquisition_or_updates (__main__.Flow.test_repeated_run_reuses_bundle_without_acquisition_or_updates) ... ok
+test_success_and_historical_correction_values (__main__.Flow.test_success_and_historical_correction_values) ... ok
+test_tampered_bundle_cannot_authorize_refresh (__main__.Flow.test_tampered_bundle_cannot_authorize_refresh) ... ok
+test_transient_mongo_aggregate_change_is_detected (__main__.Flow.test_transient_mongo_aggregate_change_is_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 44.311s
+
+OK

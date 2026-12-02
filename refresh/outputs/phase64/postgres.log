@@ -1,0 +1,59 @@
+2026-11-30 17:23:33.226 EET [358968] LOG:  starting PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-30 17:23:33.227 EET [358968] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-11-30 17:23:33.299 EET [75868] LOG:  database system was shut down at 2026-11-30 17:23:00 EET
+2026-11-30 17:23:33.303 EET [358968] LOG:  database system is ready to accept connections
+2026-11-30 17:24:01.903 EET [361380] ERROR:  new row for relation "monthly_tonnage" violates check constraint "monthly_tonnage_refuse_tons_check"
+2026-11-30 17:24:01.903 EET [361380] DETAIL:  Failing row contains (BRONX-02, 2025-01-01, -1, null, null, null, null, null, null, null).
+2026-11-30 17:24:01.903 EET [361380] STATEMENT:  INSERT INTO monthly_tonnage(district_key,month,refuse_tons) VALUES('BRONX-02','2025-01-01',-1)
+2026-11-30 17:25:16.211 EET [223980] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-11-30 17:25:35.588 EET [24112] ERROR:  new row for relation "monthly_tonnage" violates check constraint "monthly_tonnage_refuse_tons_check"
+2026-11-30 17:25:35.588 EET [24112] DETAIL:  Failing row contains (BRONX-02, 2025-01-01, -1, null, null, null, null, null, null, null).
+2026-11-30 17:25:35.588 EET [24112] STATEMENT:  INSERT INTO monthly_tonnage(district_key,month,refuse_tons) VALUES('BRONX-02','2025-01-01',-1)
+2026-11-30 17:27:27.758 EET [36684] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-11-30 17:28:01.289 EET [321572] ERROR:  new row for relation "monthly_tonnage" violates check constraint "monthly_tonnage_refuse_tons_check"
+2026-11-30 17:28:01.289 EET [321572] DETAIL:  Failing row contains (BRONX-02, 2025-01-01, -1, null, null, null, null, null, null, null).
+2026-11-30 17:28:01.289 EET [321572] STATEMENT:  INSERT INTO monthly_tonnage(district_key,month,refuse_tons) VALUES('BRONX-02','2025-01-01',-1)
+2026-11-30 17:28:33.283 EET [358768] LOG:  checkpoint starting: time
+2026-11-30 17:29:47.589 EET [352020] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-11-30 17:30:21.124 EET [18248] ERROR:  new row for relation "monthly_tonnage" violates check constraint "monthly_tonnage_refuse_tons_check"
+2026-11-30 17:30:21.124 EET [18248] DETAIL:  Failing row contains (BRONX-02, 2025-01-01, -1, null, null, null, null, null, null, null).
+2026-11-30 17:30:21.124 EET [18248] STATEMENT:  INSERT INTO monthly_tonnage(district_key,month,refuse_tons) VALUES('BRONX-02','2025-01-01',-1)
+2026-11-30 17:30:45.512 EET [358768] LOG:  checkpoint complete: wrote 1184 buffers (7.2%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=130.225 s, sync=1.404 s, total=132.229 s; sync files=1324, longest=0.009 s, average=0.002 s; distance=13174 kB, estimate=13174 kB; lsn=0/28C81E0, redo lsn=0/24E3068
+2026-11-30 17:32:14.539 EET [227444] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-11-30 17:32:49.749 EET [115104] ERROR:  new row for relation "monthly_tonnage" violates check constraint "monthly_tonnage_refuse_tons_check"
+2026-11-30 17:32:49.749 EET [115104] DETAIL:  Failing row contains (BRONX-02, 2025-01-01, -1, null, null, null, null, null, null, null).
+2026-11-30 17:32:49.749 EET [115104] STATEMENT:  INSERT INTO monthly_tonnage(district_key,month,refuse_tons) VALUES('BRONX-02','2025-01-01',-1)
+2026-11-30 17:33:33.622 EET [358768] LOG:  checkpoint starting: time
+2026-11-30 17:33:55.405 EET [162692] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-11-30 17:33:58.843 EET [358768] LOG:  checkpoint complete: wrote 218 buffers (1.3%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=24.539 s, sync=0.409 s, total=25.222 s; sync files=479, longest=0.004 s, average=0.001 s; distance=7746 kB, estimate=12631 kB; lsn=0/2E22118, redo lsn=0/2C73BA0
+2026-11-30 17:34:31.569 EET [200360] ERROR:  new row for relation "monthly_tonnage" violates check constraint "monthly_tonnage_refuse_tons_check"
+2026-11-30 17:34:31.569 EET [200360] DETAIL:  Failing row contains (BRONX-02, 2025-01-01, -1, null, null, null, null, null, null, null).
+2026-11-30 17:34:31.569 EET [200360] STATEMENT:  INSERT INTO monthly_tonnage(district_key,month,refuse_tons) VALUES('BRONX-02','2025-01-01',-1)
+2026-11-30 17:35:37.415 EET [358968] LOG:  received fast shutdown request
+2026-11-30 17:35:37.418 EET [358968] LOG:  aborting any active transactions
+2026-11-30 17:35:37.426 EET [358968] LOG:  background worker "logical replication launcher" (PID 402244) exited with exit code 1
+2026-11-30 17:35:37.427 EET [358768] LOG:  shutting down
+2026-11-30 17:35:37.429 EET [358768] LOG:  checkpoint starting: shutdown immediate
+2026-11-30 17:35:37.931 EET [358768] LOG:  checkpoint complete: wrote 236 buffers (1.4%), wrote 1 SLRU buffers; 0 WAL file(s) added, 0 removed, 1 recycled; write=0.052 s, sync=0.241 s, total=0.504 s; sync files=266, longest=0.003 s, average=0.001 s; distance=4428 kB, estimate=11811 kB; lsn=0/30C6ED0, redo lsn=0/30C6ED0
+2026-11-30 17:35:38.274 EET [358968] LOG:  database system is shut down
+2026-11-30 17:36:31.534 EET [174280] LOG:  starting PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit
+2026-11-30 17:36:31.535 EET [174280] LOG:  listening on IPv4 address "127.0.0.1", port 55432
+2026-11-30 17:36:31.608 EET [283556] LOG:  database system was shut down at 2026-11-30 17:35:37 EET
+2026-11-30 17:36:31.624 EET [174280] LOG:  database system is ready to accept connections
+2026-11-30 17:36:48.738 EET [66688] LOG:  could not receive data from client: An existing connection was forcibly closed by the remote host.
+	
+2026-11-30 17:37:26.336 EET [193292] ERROR:  new row for relation "monthly_tonnage" violates check constraint "monthly_tonnage_refuse_tons_check"
+2026-11-30 17:37:26.336 EET [193292] DETAIL:  Failing row contains (BRONX-02, 2025-01-01, -1, null, null, null, null, null, null, null).
+2026-11-30 17:37:26.336 EET [193292] STATEMENT:  INSERT INTO monthly_tonnage(district_key,month,refuse_tons) VALUES('BRONX-02','2025-01-01',-1)
+2026-11-30 17:38:44.389 EET [174280] LOG:  received fast shutdown request
+2026-11-30 17:38:44.391 EET [174280] LOG:  aborting any active transactions
+2026-11-30 17:38:44.401 EET [174280] LOG:  background worker "logical replication launcher" (PID 18136) exited with exit code 1
+2026-11-30 17:38:44.401 EET [166300] LOG:  shutting down
+2026-11-30 17:38:44.403 EET [166300] LOG:  checkpoint starting: shutdown immediate
+2026-11-30 17:38:45.028 EET [166300] LOG:  checkpoint complete: wrote 193 buffers (1.2%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.059 s, sync=0.406 s, total=0.627 s; sync files=369, longest=0.004 s, average=0.002 s; distance=4040 kB, estimate=4040 kB; lsn=0/34B9118, redo lsn=0/34B9118
+2026-11-30 17:38:45.313 EET [174280] LOG:  database system is shut down

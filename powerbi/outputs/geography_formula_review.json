@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "crs": "OGC CRS84 (WGS84 longitude/latitude)",
+  "closed_rings": 104,
+  "finite_positions": 65686,
+  "shapely_version": "2.1.2",
+  "geos_version": "3.13.1",
+  "coordinates_unchanged": true,
+  "prior_month_scenarios_passed": 7,
+  "scenarios": [
+    "full-year",
+    "matching YTD",
+    "leap February",
+    "noncontiguous whole months",
+    "no prior year",
+    "truncated calendar",
+    "partially missing prior"
+  ],
+  "expected_benchmarks_unchanged": true,
+  "protected_phase1_3_files_unchanged": 413,
+  "integration_csvs_and_code_unchanged": true,
+  "dax_or_m_runtime_executed": false
+}

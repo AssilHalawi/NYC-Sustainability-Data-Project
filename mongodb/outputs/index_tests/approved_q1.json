@@ -1,0 +1,62 @@
+{
+  "pipeline": [
+    {
+      "$match": {
+        "$and": [
+          {
+            "dates.created_local": {
+              "$gte": "2025-01-01",
+              "$lt": "2026-01-01"
+            },
+            "request_kind": "adverse_complaint"
+          },
+          {
+            "district_key": "BRONX-02"
+          },
+          {
+            "status": "Closed"
+          },
+          {
+            "closure_duration_hours": {
+              "$type": "number",
+              "$gt": 168
+            }
+          },
+          {
+            "quality.closed_before_created": false,
+            "quality.status_date_conflict": false
+          },
+          {
+            "dates.closed_local": {
+              "$type": "string"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "$project": {
+        "_id": 0,
+        "request_id": "$_id",
+        "district_key": 1,
+        "agency_code": "$agency.code",
+        "complaint_type": "$problem.complaint_type",
+        "created_local": "$dates.created_local",
+        "closed_local": "$dates.closed_local",
+        "closure_duration_hours": 1
+      }
+    },
+    {
+      "$sort": {
+        "closure_duration_hours": -1,
+        "request_id": 1
+      }
+    }
+  ],
+  "options": {
+    "allowDiskUse": true,
+    "collation": {
+      "locale": "simple"
+    }
+  }
+}

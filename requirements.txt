@@ -1,0 +1,12 @@
+requests==2.32.5
+pandas==2.3.3
+matplotlib==3.10.8
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.2.0
+numpy==2.3.5
+pymongo==4.15.5
+dnspython==2.9.2
+tzdata==2026.6
+psycopg[binary]==3.2.10
+shapely==2.1.2

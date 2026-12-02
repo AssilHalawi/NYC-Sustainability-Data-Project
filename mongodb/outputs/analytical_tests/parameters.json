@@ -1,0 +1,11 @@
+{
+  "centre_request_id": "63590751",
+  "centre_created_local": "2025-01-01T12:29:40.000",
+  "centre": [
+    -73.885530137308,
+    40.818229756596
+  ],
+  "radius_m": 500,
+  "earth_radius_m": 6378100,
+  "selection_rule": "Earliest geolocated adverse request created in BRONX-02 in 2025; local time then string ID"
+}

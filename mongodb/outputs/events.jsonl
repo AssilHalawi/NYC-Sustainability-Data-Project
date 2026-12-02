@@ -1,0 +1,18 @@
+{"event": "batch_acknowledged", "last": {"file": "synthetic-fixture", "line": 1}, "matched": 0, "modified": 0, "rows": 1, "upserted": 1}
+{"event": "batch_acknowledged", "last": {"file": "synthetic-fixture", "line": 1}, "matched": 1, "modified": 0, "rows": 1, "upserted": 0}
+{"event": "batch_acknowledged", "last": {"file": "synthetic-fixture", "line": 1}, "matched": 1, "modified": 1, "rows": 1, "upserted": 0}
+{"event": "batch_failed", "first": {"file": "synthetic-fixture", "line": 1}, "last": {"file": "synthetic-fixture", "line": 1}, "matched": 0, "upserted": 1, "write_concern_codes": [], "write_errors": [{"code": 121, "index": 1}]}
+{"event": "batch_acknowledged", "last": {"file": "synthetic-fixture", "line": 1}, "matched": 1, "modified": 0, "rows": 3, "upserted": 2}
+{"error_type": "PyMongoError", "event": "batch_outcome_uncertain", "first": {"file": "synthetic-fixture", "line": 1}, "last": {"file": "synthetic-fixture", "line": 1}}
+{"event": "batch_acknowledged", "last": {"file": "synthetic-fixture", "line": 1}, "matched": 0, "modified": 0, "rows": 1, "upserted": 1}
+{"event": "batch_acknowledged", "last": {"file": "synthetic-fixture", "line": 1}, "matched": 1, "modified": 0, "rows": 1, "upserted": 0}
+{"event": "batch_acknowledged", "last": {"file": "synthetic-fixture", "line": 1}, "matched": 1, "modified": 1, "rows": 1, "upserted": 0}
+{"event": "batch_failed", "first": {"file": "synthetic-fixture", "line": 1}, "last": {"file": "synthetic-fixture", "line": 1}, "matched": 0, "upserted": 1, "write_concern_codes": [], "write_errors": [{"code": 121, "index": 1}]}
+{"event": "batch_acknowledged", "last": {"file": "synthetic-fixture", "line": 1}, "matched": 1, "modified": 0, "rows": 3, "upserted": 2}
+{"error_type": "PyMongoError", "event": "batch_outcome_uncertain", "first": {"file": "synthetic-fixture", "line": 1}, "last": {"file": "synthetic-fixture", "line": 1}}
+{"event": "batch_acknowledged", "last": {"file": "synthetic-fixture", "line": 1}, "matched": 0, "modified": 0, "rows": 1, "upserted": 1}
+{"event": "batch_acknowledged", "last": {"file": "synthetic-fixture", "line": 1}, "matched": 1, "modified": 0, "rows": 1, "upserted": 0}
+{"event": "batch_acknowledged", "last": {"file": "synthetic-fixture", "line": 1}, "matched": 1, "modified": 1, "rows": 1, "upserted": 0}
+{"event": "batch_failed", "first": {"file": "synthetic-fixture", "line": 1}, "last": {"file": "synthetic-fixture", "line": 1}, "matched": 0, "upserted": 1, "write_concern_codes": [], "write_errors": [{"code": 121, "index": 1}]}
+{"event": "batch_acknowledged", "last": {"file": "synthetic-fixture", "line": 1}, "matched": 1, "modified": 0, "rows": 3, "upserted": 2}
+{"error_type": "PyMongoError", "event": "batch_outcome_uncertain", "first": {"file": "synthetic-fixture", "line": 1}, "last": {"file": "synthetic-fixture", "line": 1}}

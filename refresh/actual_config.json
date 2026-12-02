@@ -1,0 +1,11 @@
+{
+  "postgres_host": "127.0.0.1",
+  "postgres_port": 5432,
+  "postgres_database": "nyc_waste_management",
+  "postgres_user": "postgres",
+  "postgres_data_directory": "C:/Program Files/PostgreSQL/18/data",
+  "mongo_host": "127.0.0.1",
+  "mongo_port": 27017,
+  "mongo_database": "nyc_waste_management",
+  "mongo_data_directory": "C:/Program Files/MongoDB/Server/9.0/data"
+}

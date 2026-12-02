@@ -1,0 +1,6 @@
+{
+  "scope_hash": "e615c88321390f2478f0c28feab5ee55ad8e8acd2eb6e62236a65ed1b72b5675",
+  "rows": 1051360,
+  "raw_manifest_sha256": "21c4696dac42f84b3977e3041e10d715a7ca4493064b2d182c98160d803717f8",
+  "note": "Migration checked scope membership/classification against all acquired records; not a fresh API count."
+}

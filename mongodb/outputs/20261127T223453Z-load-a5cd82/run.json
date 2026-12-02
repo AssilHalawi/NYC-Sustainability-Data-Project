@@ -1,0 +1,467 @@
+{
+  "batch_size": 1000,
+  "code_and_manifest_sha256": {
+    "data/clean/manifest.json": "0116e417426958d154628000154fc5626e16fd78004ed17227dd6dbdd680cdf0",
+    "mongodb/load.py": "ff48214de91984a3496b8bee4130f4d430c42442b38c285b5f4913ecb1e77848",
+    "mongodb/schema.js": "bbc74f33aa24dac9e78f667219d77c247ef1a63dcfdbc97cef8250bb3b82203d"
+  },
+  "collection": "service_requests",
+  "command": [
+    "python",
+    "-B",
+    "mongodb/load.py",
+    "--load",
+    "--batch-size",
+    "1000",
+    "--database",
+    "nyc_waste_management",
+    "--collection",
+    "service_requests"
+  ],
+  "connection_attempted": true,
+  "connection_uri_logged": false,
+  "database": "nyc_waste_management",
+  "finished_utc": "2026-11-27T22:41:52.448146+00:00",
+  "mode": "load",
+  "partitions": [
+    {
+      "bytes": 50023458,
+      "month": "2022-01",
+      "rows": 31664,
+      "sha256": "73c60cffa691bc5dabe8fdf704a00643a08bb107bc50153f7e927357f9534248"
+    },
+    {
+      "bytes": 46312370,
+      "month": "2022-02",
+      "rows": 29309,
+      "sha256": "640d159f98ee496f108262721ba5e5a325c0db1dd43a4c559462d59710f3b939"
+    },
+    {
+      "bytes": 32911693,
+      "month": "2022-03",
+      "rows": 20852,
+      "sha256": "7dc94ae1ff727dac409c2ea87e9af70cf7c4b1a94febef8f85bb12fc58f062d0"
+    },
+    {
+      "bytes": 21844614,
+      "month": "2022-04",
+      "rows": 13837,
+      "sha256": "d60f9ca74ea3d0ea26cdd18f773c5b03fe8d4d1368cafb1273167ecf7f18ca37"
+    },
+    {
+      "bytes": 25007815,
+      "month": "2022-05",
+      "rows": 15836,
+      "sha256": "339d339c20f2ccd117ecc2ec19a40aee819b012324246889fb930f70a91577bf"
+    },
+    {
+      "bytes": 29764581,
+      "month": "2022-06",
+      "rows": 18804,
+      "sha256": "ba52607eca44b279ce0e2fcf0ad50afbdd671d5a2b14a1eeeb1843c166ec0e06"
+    },
+    {
+      "bytes": 31792236,
+      "month": "2022-07",
+      "rows": 20068,
+      "sha256": "2f4c15033bacfe459d91efb43a114302f6f1744a430c754df889ea9c540b4e44"
+    },
+    {
+      "bytes": 31483765,
+      "month": "2022-08",
+      "rows": 19933,
+      "sha256": "c935091c1dd5bd9911d70e9b003508ee08038230f73b144289f2499dd3d95dea"
+    },
+    {
+      "bytes": 28688689,
+      "month": "2022-09",
+      "rows": 18194,
+      "sha256": "030e2b90884dfc994e8d013327a75ee3f9c8e458af639b9694563b66855273c5"
+    },
+    {
+      "bytes": 26630802,
+      "month": "2022-10",
+      "rows": 16811,
+      "sha256": "6ca501c392506f973b0a085d66c52470ca3a98a11c58364e143b27b1217b2a17"
+    },
+    {
+      "bytes": 25921561,
+      "month": "2022-11",
+      "rows": 16342,
+      "sha256": "e13c4877474f395b137f7c3a04e77c0aca6557671dd7129aeb2f280e755256b2"
+    },
+    {
+      "bytes": 23005200,
+      "month": "2022-12",
+      "rows": 14589,
+      "sha256": "0c5c2560c057269e1a864cf0aeca4417a026cf725550aefdebc64ed539fab085"
+    },
+    {
+      "bytes": 24408725,
+      "month": "2023-01",
+      "rows": 15489,
+      "sha256": "19fc7e7b2e760a5a66c9df6f5f541093f356f56b15173c1438bdc4286f21a58f"
+    },
+    {
+      "bytes": 19361106,
+      "month": "2023-02",
+      "rows": 12254,
+      "sha256": "414683c68c5ddc8baaae4767ab871b2a9fc1e428765b8b68c577e89ed622de3a"
+    },
+    {
+      "bytes": 23105198,
+      "month": "2023-03",
+      "rows": 14667,
+      "sha256": "4c3da481a1156ce440fa93fa9ee5d5fdcbc74ca3b8bd19617d7585070cdd7d42"
+    },
+    {
+      "bytes": 26252631,
+      "month": "2023-04",
+      "rows": 16674,
+      "sha256": "85e2ef827fc1fc5d26846730ac97ce17e806d9c72a69a3fee568fddba6c699c3"
+    },
+    {
+      "bytes": 30915707,
+      "month": "2023-05",
+      "rows": 19615,
+      "sha256": "c221b58eb98251c7da5f0d9d9db27cd252f0153a3b08314bf9be5086b9e449f0"
+    },
+    {
+      "bytes": 32408955,
+      "month": "2023-06",
+      "rows": 20553,
+      "sha256": "317af5d7a89ec9a1d757996b62c2c36a754ecd1ce2358fb08d3c18ff2fcb9a96"
+    },
+    {
+      "bytes": 37560633,
+      "month": "2023-07",
+      "rows": 23803,
+      "sha256": "6cdf153f0ddcf6b69a4b13b56dc38b28b54d1ffea7ea8294a9ee0b473f727e09"
+    },
+    {
+      "bytes": 36508276,
+      "month": "2023-08",
+      "rows": 23132,
+      "sha256": "6359059acd44e8806b3e48281ca88f27eb4469466aa2146550d1693c15f4f694"
+    },
+    {
+      "bytes": 33316731,
+      "month": "2023-09",
+      "rows": 21163,
+      "sha256": "d654eaa84a624cea93ae0d3bff17aab95565cf1628ad173224f34cce8a57d3e2"
+    },
+    {
+      "bytes": 32264161,
+      "month": "2023-10",
+      "rows": 20462,
+      "sha256": "ef6ef238768a9dd5452d0bad2c1372344b3bfdd88a8301e7cea68a85cd6eab9d"
+    },
+    {
+      "bytes": 25350337,
+      "month": "2023-11",
+      "rows": 16066,
+      "sha256": "41090123a2d567a802e638efc2bf2fec45e5ab64f46779e60d60a9f36fa2ab76"
+    },
+    {
+      "bytes": 23107994,
+      "month": "2023-12",
+      "rows": 14618,
+      "sha256": "a3e238862a9d7eba48d6c98622ffff3ac957a4bd250534394a2866c96c7ba2c0"
+    },
+    {
+      "bytes": 21181698,
+      "month": "2024-01",
+      "rows": 13379,
+      "sha256": "1def20720e01e9431a929f6b57b1d435847d177df53d44881d1b237476fb319f"
+    },
+    {
+      "bytes": 18840382,
+      "month": "2024-02",
+      "rows": 11914,
+      "sha256": "c54cf0964281996b5826e0fd09cb559860f2c46b835971ceeb0411bf69972051"
+    },
+    {
+      "bytes": 22190065,
+      "month": "2024-03",
+      "rows": 14036,
+      "sha256": "62e27493ca5469d10b7e15c5e12579b6347b1b516c88e332cb33fb2b94ecd1e8"
+    },
+    {
+      "bytes": 22767414,
+      "month": "2024-04",
+      "rows": 14395,
+      "sha256": "52040a4ef092afe802f3cdb0246d088e5c1c63ae2e7e15419830ea9774e440d9"
+    },
+    {
+      "bytes": 25951340,
+      "month": "2024-05",
+      "rows": 16406,
+      "sha256": "82ba0685a7b50875989d7ef3072c716c2efea027cd0979458f4d17db47c0b385"
+    },
+    {
+      "bytes": 30097643,
+      "month": "2024-06",
+      "rows": 19004,
+      "sha256": "4366cf03fc257fd42d9ac9631653908e097e8a96322f606c491e56d62be2eda9"
+    },
+    {
+      "bytes": 33376399,
+      "month": "2024-07",
+      "rows": 21078,
+      "sha256": "a39ba629598a1fe7ef27012fd8e048293d6e42aa369a847143da7f3ce2fba873"
+    },
+    {
+      "bytes": 32413232,
+      "month": "2024-08",
+      "rows": 20453,
+      "sha256": "bb3ecc3cd0cedd058df8b28c53004fd33fce3e77d0997f78664fb8a268ad28e3"
+    },
+    {
+      "bytes": 32922714,
+      "month": "2024-09",
+      "rows": 20735,
+      "sha256": "5034df04de201b972e1ec964a499c8c0a6c7176cd422528c21b4f4cbfcb25db7"
+    },
+    {
+      "bytes": 29522216,
+      "month": "2024-10",
+      "rows": 18565,
+      "sha256": "d16967d6e7ef25f11af41351a23a076fe44f9aafed15148f927a3e309cb3bfe5"
+    },
+    {
+      "bytes": 23626739,
+      "month": "2024-11",
+      "rows": 14827,
+      "sha256": "b6ef117dd8dd2ae6cc090bf6b91505f91783f2379d25dac3bc41145fb5214e89"
+    },
+    {
+      "bytes": 22588623,
+      "month": "2024-12",
+      "rows": 14188,
+      "sha256": "80e89e6df2a4d0a47539e8091f9c0518b1259ee8c4f82ab6f574d9067873488e"
+    },
+    {
+      "bytes": 23485336,
+      "month": "2025-01",
+      "rows": 14732,
+      "sha256": "61cc6b9269b222affe9909e2638df65a9cf4d4b4813c6d10c5f10d1f6d203871"
+    },
+    {
+      "bytes": 19903206,
+      "month": "2025-02",
+      "rows": 12487,
+      "sha256": "85a20237d31353ab938b5fceac0c52a91f75eb56a6ee75eb63ca249b51559495"
+    },
+    {
+      "bytes": 27056618,
+      "month": "2025-03",
+      "rows": 17043,
+      "sha256": "764b26358d97918cf7b4dbd9802e6e8c33c3b5f08a293afa89134a0b1466a447"
+    },
+    {
+      "bytes": 31982638,
+      "month": "2025-04",
+      "rows": 20121,
+      "sha256": "2e4b2ed2d9b512fe140d8f298d71532815e42f9358d09c842eba7a42b4b64666"
+    },
+    {
+      "bytes": 30204869,
+      "month": "2025-05",
+      "rows": 19022,
+      "sha256": "191e900fc51c2ca03213b3f6b6d9d70815dd28d01b17616aa155680a5c79d73f"
+    },
+    {
+      "bytes": 32528955,
+      "month": "2025-06",
+      "rows": 20575,
+      "sha256": "053125b6740e3c8bd68acd2824b0d41c5da6dbf303183a03a743b0a5aca3ce01"
+    },
+    {
+      "bytes": 36182637,
+      "month": "2025-07",
+      "rows": 22803,
+      "sha256": "788a0bdd3af4c7eb59d92331766b1110b3bf2ec4cfba6b9e9d8928158bd34acc"
+    },
+    {
+      "bytes": 33268905,
+      "month": "2025-08",
+      "rows": 21160,
+      "sha256": "e8e17d4f5529529d9dbeee93dde7383cf5f34e27831631b6641e64323f49ef9d"
+    },
+    {
+      "bytes": 31452549,
+      "month": "2025-09",
+      "rows": 19820,
+      "sha256": "4d6b1a2051bd5137ec41645ff0769df8c240b55afad2e7b5988591707a4519cb"
+    },
+    {
+      "bytes": 27000837,
+      "month": "2025-10",
+      "rows": 16980,
+      "sha256": "f550a7a58365bf9142ff4d4b4241d3d209871fc90a64fd9dee7b20d4144aaaeb"
+    },
+    {
+      "bytes": 21648872,
+      "month": "2025-11",
+      "rows": 13574,
+      "sha256": "695e59758214ceae93e56e19fc26e7170bc4362a38a558c9ddab09cd7f5e1ba0"
+    },
+    {
+      "bytes": 21112587,
+      "month": "2025-12",
+      "rows": 13237,
+      "sha256": "de2dacdfe72f30d55af92ac17467630e1865d842204d7bcd58d1949ccb8d0825"
+    },
+    {
+      "bytes": 20064737,
+      "month": "2026-01",
+      "rows": 12556,
+      "sha256": "49b817f4fc33d8f4cb75af86940301a9ab97f942716d7d72ad386bbc96f96701"
+    },
+    {
+      "bytes": 19312841,
+      "month": "2026-02",
+      "rows": 12066,
+      "sha256": "a5b20808f06b11d54319698994e3a79432d9edec74b03f8ccfaf42928b1deebf"
+    },
+    {
+      "bytes": 32375286,
+      "month": "2026-03",
+      "rows": 20398,
+      "sha256": "ca99fed5e46112f1e1fdcefbd99acb515baf9ad6ed1085a48b890d6b7dabf4f5"
+    },
+    {
+      "bytes": 27984900,
+      "month": "2026-04",
+      "rows": 17593,
+      "sha256": "778f6cf328433fc18d25dc519e8c81e7ce17516715f26fc32c6a94bbf677cdf5"
+    },
+    {
+      "bytes": 28479799,
+      "month": "2026-05",
+      "rows": 17901,
+      "sha256": "ceaeb7a4c5d6a323580c32885744bbcf4d121d520a275ea27aac61fe0e09229a"
+    },
+    {
+      "bytes": 33379479,
+      "month": "2026-06",
+      "rows": 20939,
+      "sha256": "56e54a736dd08137002520ad88efa521b8daf7aadcf51dd9635374ca30e35f78"
+    },
+    {
+      "bytes": 34773031,
+      "month": "2026-07",
+      "rows": 21849,
+      "sha256": "190bd8e97abec1c367ca194f0184e91590e7d8a6b7584863a6406108e9fe615a"
+    },
+    {
+      "bytes": 34978621,
+      "month": "2026-08",
+      "rows": 21997,
+      "sha256": "83ff49a70cf4c5ac11fee20e66cab0c3a79c322cf9f59b189a365b961abdda9d"
+    },
+    {
+      "bytes": 33992789,
+      "month": "2026-09",
+      "rows": 21352,
+      "sha256": "7206972c07f2dec8a4fcfbe84c8b2fcde28e53df0542a77fcb03083280fc7d27"
+    },
+    {
+      "bytes": 31015611,
+      "month": "2026-10",
+      "rows": 19440,
+      "sha256": "7a3d88b1f984633304c56b671427af5d64b797f60ee6d46018d8f3d913111ba1"
+    }
+  ],
+  "preflight": {
+    "all_records_mapping_and_bson_roundtrip_passed": true,
+    "counts": {
+      "adverse_complaint": 962529,
+      "missing_coordinate_pairs": 12831,
+      "mixed_or_unspecified": 707,
+      "nonmissing_closure_durations": 1037900,
+      "null_or_absent_geojson": 12831,
+      "records": 1051360,
+      "service_demand": 88124,
+      "unassigned_districts": 15990,
+      "valid_geojson_points": 1038529
+    },
+    "derived_fields": [
+      "closed_before_created",
+      "closure_duration_hours",
+      "district_key",
+      "input_invalid",
+      "request_kind",
+      "resolution_before_created",
+      "status_date_conflict",
+      "zip_format_invalid"
+    ],
+    "discrepancies": {},
+    "exceptions": {
+      "closed_date:ambiguous_local_timestamp": 1,
+      "created_date:ambiguous_local_timestamp": 23,
+      "resolution_action_updated_date:ambiguous_local_timestamp": 1
+    },
+    "quality_flags": {
+      "closed_before_created": 2,
+      "input_invalid": 0,
+      "resolution_before_created": 11725,
+      "status_date_conflict": 1988,
+      "zip_format_invalid": 2
+    },
+    "source_fields": [
+      "address_type",
+      "agency",
+      "agency_name",
+      "bbl",
+      "borough",
+      "bridge_highway_direction",
+      "bridge_highway_name",
+      "bridge_highway_segment",
+      "city",
+      "closed_date",
+      "community_board",
+      "complaint_type",
+      "council_district",
+      "created_date",
+      "cross_street_1",
+      "cross_street_2",
+      "descriptor",
+      "descriptor_2",
+      "incident_address",
+      "incident_zip",
+      "intersection_street_1",
+      "intersection_street_2",
+      "landmark",
+      "latitude",
+      "location",
+      "location_type",
+      "longitude",
+      "open_data_channel_type",
+      "park_borough",
+      "park_facility_name",
+      "police_precinct",
+      "resolution_action_updated_date",
+      "resolution_description",
+      "road_ramp",
+      "status",
+      "street_name",
+      "unique_key",
+      "x_coordinate_state_plane",
+      "y_coordinate_state_plane"
+    ]
+  },
+  "pymongo": "4.15.5",
+  "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+  "server_address": [
+    "localhost",
+    27017
+  ],
+  "server_version": "9.0.4",
+  "started_utc": "2026-11-27T22:34:53.821534+00:00",
+  "status": "success",
+  "timezone": "America/New_York",
+  "tzdata": "2026.6",
+  "verified_exact_documents": 1051360,
+  "written_or_matched": 1051360
+}

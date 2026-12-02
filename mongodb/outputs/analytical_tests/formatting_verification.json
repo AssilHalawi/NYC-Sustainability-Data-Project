@@ -1,0 +1,11 @@
+{
+  "formatting_only": true,
+  "pipelines_and_options_identical": true,
+  "comments_identical": true,
+  "independently_executable_blocks": 6,
+  "before_lines": 741,
+  "after_lines": 337,
+  "before_sha256": "2344535f15b436e13dc7964223de33347e4f50ff6a46b46bac468323ac1bd35b",
+  "after_sha256": "33437665075592d4376aa3102632cbe82344c20afba8a23274ea43be6c9cfb8d",
+  "database_connections": 0
+}

@@ -1,0 +1,149 @@
+{
+  "all_15_requests_checked": true,
+  "no_assert_or_other_shell_helpers": true,
+  "comparison_matches_server_evidence": true,
+  "comparison": {
+    "indexes": [
+      {
+        "v": 2,
+        "key": {
+          "_id": 1
+        },
+        "name": "_id_"
+      },
+      {
+        "v": 2,
+        "key": {
+          "district_key": 1,
+          "request_kind": 1,
+          "dates.created_local": 1
+        },
+        "name": "idx_district_kind_created_local"
+      }
+    ],
+    "identicalResults": true,
+    "beforeRows": 292,
+    "afterRows": 292,
+    "before": {
+      "trials": [
+        {
+          "stages": [
+            "PROJECTION_DEFAULT",
+            "COLLSCAN"
+          ],
+          "documents": 1051360,
+          "keys": 0,
+          "milliseconds": 4868,
+          "returned": 292
+        },
+        {
+          "stages": [
+            "PROJECTION_DEFAULT",
+            "COLLSCAN"
+          ],
+          "documents": 1051360,
+          "keys": 0,
+          "milliseconds": 4680,
+          "returned": 292
+        },
+        {
+          "stages": [
+            "PROJECTION_DEFAULT",
+            "COLLSCAN"
+          ],
+          "documents": 1051360,
+          "keys": 0,
+          "milliseconds": 4798,
+          "returned": 292
+        },
+        {
+          "stages": [
+            "PROJECTION_DEFAULT",
+            "COLLSCAN"
+          ],
+          "documents": 1051360,
+          "keys": 0,
+          "milliseconds": 4717,
+          "returned": 292
+        },
+        {
+          "stages": [
+            "PROJECTION_DEFAULT",
+            "COLLSCAN"
+          ],
+          "documents": 1051360,
+          "keys": 0,
+          "milliseconds": 4916,
+          "returned": 292
+        }
+      ],
+      "medianMs": 4798,
+      "minMs": 4680,
+      "maxMs": 4916
+    },
+    "after": {
+      "trials": [
+        {
+          "stages": [
+            "PROJECTION_DEFAULT",
+            "FETCH",
+            "IXSCAN"
+          ],
+          "documents": 1270,
+          "keys": 1270,
+          "milliseconds": 10,
+          "returned": 292
+        },
+        {
+          "stages": [
+            "PROJECTION_DEFAULT",
+            "FETCH",
+            "IXSCAN"
+          ],
+          "documents": 1270,
+          "keys": 1270,
+          "milliseconds": 10,
+          "returned": 292
+        },
+        {
+          "stages": [
+            "PROJECTION_DEFAULT",
+            "FETCH",
+            "IXSCAN"
+          ],
+          "documents": 1270,
+          "keys": 1270,
+          "milliseconds": 10,
+          "returned": 292
+        },
+        {
+          "stages": [
+            "PROJECTION_DEFAULT",
+            "FETCH",
+            "IXSCAN"
+          ],
+          "documents": 1270,
+          "keys": 1270,
+          "milliseconds": 9,
+          "returned": 292
+        },
+        {
+          "stages": [
+            "PROJECTION_DEFAULT",
+            "FETCH",
+            "IXSCAN"
+          ],
+          "documents": 1270,
+          "keys": 1270,
+          "milliseconds": 9,
+          "returned": 292
+        }
+      ],
+      "medianMs": 10,
+      "minMs": 9,
+      "maxMs": 10
+    },
+    "documentsReductionPct": 99.87920407852685
+  },
+  "indexes_js_sha256": "e8314e050420943145dfc03de7b8018afed64b2d4282abd793a6063016324cea"
+}

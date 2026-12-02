@@ -1,0 +1,296 @@
+agency,complaint_type,n
+3-1-1,Noise - Commercial,1
+DCA,Consumer Complaint,27905
+DCWP,Consumer Complaint,129947
+DEP,Air Quality,67768
+DEP,Asbestos,5681
+DEP,Dry Weather Discharge,9
+DEP,Green Infrastructure,426
+DEP,Hazardous Material,1078
+DEP,Hazardous Materials,13189
+DEP,Industrial Waste,5860
+DEP,Internal Code,19
+DEP,Lead,89805
+DEP,Noise,359188
+DEP,Plant,946
+DEP,Sewer,188979
+DEP,Sewer Maintenance,20646
+DEP,SRDE,4
+DEP,SRGOVG,3
+DEP,Waste Water Treatment Plant,151
+DEP,Water Conservation,27838
+DEP,Water Maintenance,28169
+DEP,Water Quality,10262
+DEP,Water System,420862
+DEP,ZTESTINT,7
+DFTA,Home Delivered Meal Complaint,12
+DFTA,Home Delivered Meal - Missed Delivery,2593
+DHS,Encampment,67925
+DHS,Homeless Person Assistance,246045
+DHS,Homeless Street Condition,1
+DOB,AHV Inspection Unit,907
+DOB,BEST/Site Safety,3001
+DOB,Boiler,41
+DOB,Boilers,22387
+DOB,Borough Office,199
+DOB,Building Condition,20
+DOB,Building Marshals office,17
+DOB,Building Marshal's Office,26
+DOB,Building/Use,135834
+DOB,Construction Safety Enforcement,2129
+DOB,COVID-19 Non-essential Construction,7322
+DOB,Cranes and Derricks,602
+DOB,Dept of Investigations,187
+DOB,DOB Posted Notice or Order,5
+DOB,Electrical,14542
+DOB,Elevator,126971
+DOB,Emergency Response Team (ERT),23504
+DOB,Executive Inspections,9
+DOB,Facade Insp Safety Pgm,2
+DOB,Facades,3
+DOB,Forensic Engineering,1
+DOB,General Construction/Plumbing,256147
+DOB,Investigations and Discipline (IAD),4160
+DOB,Miscellaneous Categories,21
+DOB,Plumbing,21174
+DOB,Quality of Life,1
+DOB,Real Time Enforcement,34432
+DOB,Scaffold Safety,1155
+DOB,Special Natural Area District (SNAD),326
+DOB,Special Operations,226
+DOB,Special Projects Inspection Team (SPIT),26861
+DOB,Stalled Sites,1
+DOB,Sustainability Enforcement,1
+DOB,Unstable Building,85
+DOB,Water Drainage,136
+DOE,School Maintenance,8783
+DOHMH,Animal Facility - No Permit,719
+DOHMH,Asbestos,3830
+DOHMH,ASBESTOS,1
+DOHMH,Beach/Pool/Sauna Complaint,1456
+DOHMH,Bottled Water,56
+DOHMH,Building Drinking Water Tank,282
+DOHMH,Calorie Labeling,58
+DOHMH,Construction Lead Dust,7018
+DOHMH,Cooling Tower,212
+DOHMH,Day Care,10551
+DOHMH,Drinking Water,2094
+DOHMH,Face Covering Violation,1799
+DOHMH,Food Establishment,77672
+DOHMH,Food Poisoning,18502
+DOHMH,Harboring Bees/Wasps,3106
+DOHMH,Illegal Animal Kept as Pet,3796
+DOHMH,Illegal Animal Sold,667
+DOHMH,Indoor Air Quality,50058
+DOHMH,Indoor Sewage,4383
+DOHMH,Lifeguard,193
+DOHMH,Mobile Food Vendor,26832
+DOHMH,Mold,2230
+DOHMH,MOLD,1
+DOHMH,Mosquitoes,2993
+DOHMH,Non-Residential Heat,6635
+DOHMH,Peeling Paint,124
+DOHMH,Pet Sale,428
+DOHMH,Pet Shop,877
+DOHMH,Poison Ivy,986
+DOHMH,Private School Vaccine Mandate Non-Compliance,219
+DOHMH,Radioactive Material,109
+DOHMH,Rodent,245658
+DOHMH,Smoking,15715
+DOHMH,Smoking or Vaping,17403
+DOHMH,Standing Water,9151
+DOHMH,Tanning,21
+DOHMH,Tattooing,1306
+DOHMH,Tobacco or Non-Tobacco Sale,273
+DOHMH,Trans Fat,3
+DOHMH,Trapping Pigeon,1
+DOHMH,Unleashed Dog,10263
+DOHMH,Unlicensed Dog,2
+DOHMH,Unsanitary Animal Facility,609
+DOHMH,Unsanitary Animal Pvt Property,16093
+DOHMH,Unsanitary Pigeon Condition,8682
+DOHMH,Vaccine Mandate Non-Compliance,7399
+DOHMH,Window Guard,144
+DOHMH,X-Ray Machine/Equipment,173
+DOITT,LinkNYC,309
+DOITT,Public Payphone Complaint,360
+DOT,Bench,307
+DOT,Bike Rack,1484
+DOT,Bike Rack Condition,999
+DOT,Bridge Condition,2192
+DOT,Broken Parking Meter,35653
+DOT,Building Condition,44
+DOT,Bus Stop Shelter Complaint,8416
+DOT,Bus Stop Shelter Placement,1345
+DOT,Curb Condition,47030
+DOT,DEP Bridge Condition,1
+DOT,DEP Highway Condition,36
+DOT,DEP Sidewalk Condition,20
+DOT,DEP Street Condition,655
+DOT,E-Scooter,2316
+DOT,Ferry Complaint,1720
+DOT,Ferry Inquiry,2206
+DOT,Ferry Permit,4
+DOT,Highway Condition,25211
+DOT,Highway Sign - Damaged,787
+DOT,Highway Sign - Dangling,203
+DOT,Highway Sign - Missing,366
+DOT,Leaning Bar,12
+DOT,Municipal Parking Facility,416
+DOT,Outdoor Dining,33084
+DOT,Public Toilet,286
+DOT,Sidewalk Condition,171284
+DOT,SNW,49
+DOT,Street Condition,529104
+DOT,Street Light Condition,314822
+DOT,Street Sign - Damaged,34853
+DOT,Street Sign - Dangling,24973
+DOT,Street Sign - Missing,27130
+DOT,Traffic Signal Condition,291205
+DOT,Tunnel Condition,29
+DOT,Wayfinding,57
+DPR,Animal in a Park,32691
+DPR,Damaged Tree,256441
+DPR,Dead/Dying Tree,69883
+DPR,Illegal Tree Damage,32810
+DPR,Maintenance or Facility,149676
+DPR,New Tree Request,94475
+DPR,Overgrown Tree/Branches,138361
+DPR,Root/Sewer/Sidewalk Condition,65819
+DPR,Uprooted Stump,2750
+DPR,Violation of Park Rules,32470
+DPR,Wood Pile Remaining,5105
+DSNY,Abandoned Bike,10834
+DSNY,Adopt-A-Basket,766
+DSNY,Change Collection Schedule,1
+DSNY,Collection Truck Noise,492
+DSNY,Commercial Disposal Complaint,12149
+DSNY,Dead Animal,54055
+DSNY,Derelict Bicycle,2930
+DSNY,Derelict Vehicles,299846
+DSNY,Dirty Condition,290700
+DSNY,Dirty Conditions,68224
+DSNY,DSNY Internal,16
+DSNY,DSNY Spillage,4
+DSNY,Dumpster Complaint,9835
+DSNY,Electronics Waste,2
+DSNY,Electronics Waste Appointment,32874
+DSNY,Employee Behavior,4
+DSNY,Foam Ban Enforcement,13
+DSNY,Graffiti,90053
+DSNY,Highway Condition,1933
+DSNY,Illegal Dumping,184484
+DSNY,Illegal Posting,22260
+DSNY,Incorrect Data,391
+DSNY,Institution Disposal Complaint,278
+DSNY,Litter Basket Complaint,7712
+DSNY,Litter Basket Request,19208
+DSNY,Litter Basket / Request,3950
+DSNY,Lot Condition,9467
+DSNY,Missed Collection,252172
+DSNY,Missed Collection (All Materials),82824
+DSNY,Obstruction,92059
+DSNY,Oil or Gas Spill,34
+DSNY,Other Enforcement,11849
+DSNY,Overflowing Litter Baskets,4568
+DSNY,Overflowing Recycling Baskets,21
+DSNY,Recycling Basket Complaint,465
+DSNY,Recycling Enforcement,646
+DSNY,Request Large Bulky Item Collection,632148
+DSNY,Residential Disposal Complaint,64389
+DSNY,Retailer Complaint,53
+DSNY,Sanitation Condition,62768
+DSNY,Sanitation Worker or Vehicle Complaint,15969
+DSNY,Seasonal Collection,790
+DSNY,Snow,9415
+DSNY,Snow or Ice,83263
+DSNY,Snow Removal,2745
+DSNY,Storm,3005
+DSNY,Street Sweeping Complaint,42284
+DSNY,Sweeping/Inadequate,537
+DSNY,Sweeping/Missed,2736
+DSNY,Sweeping/Missed-Inadequate,60
+DSNY,Transfer Station Complaint,50
+DSNY,Unspecified,41
+DSNY,Vacant Lot,3962
+DSNY,Vendor Enforcement,91061
+EDC,Noise - Helicopter,179124
+HPD,Appliance,559
+HPD,APPLIANCE,142817
+HPD,Door/Window,1258
+HPD,DOOR/WINDOW,288813
+HPD,Electric,289
+HPD,ELECTRIC,188366
+HPD,ELEVATOR,11939
+HPD,Flooring/Stairs,695
+HPD,FLOORING/STAIRS,169411
+HPD,General,635
+HPD,GENERAL,209542
+HPD,Heat/Hot Water,1814
+HPD,HEAT/HOT WATER,1711989
+HPD,Outside Building,2
+HPD,OUTSIDE BUILDING,6638
+HPD,Paint/Plaster,2187
+HPD,PAINT/PLASTER,384653
+HPD,Plumbing,1525
+HPD,PLUMBING,421895
+HPD,Safety,309
+HPD,SAFETY,78932
+HPD,Unsanitary Condition,1263
+HPD,UNSANITARY CONDITION,736255
+HPD,Water Leak,3077
+HPD,WATER LEAK,266738
+NYC311-PRD,Curb Condition,5
+NYC311-PRD,DEP Street Condition,1
+NYC311-PRD,Sidewalk Condition,56
+NYC311-PRD,Street Condition,307
+NYC311-PRD,Street Sign - Damaged,2
+NYPD,Abandoned Vehicle,415924
+NYPD,Animal-Abuse,59960
+NYPD,Bike/Roller/Skate,2112
+NYPD,Bike/Roller/Skate Chronic,15651
+NYPD,Blocked Driveway,1111917
+NYPD,Disorderly Youth,1861
+NYPD,Drinking,26255
+NYPD,Drug Activity,95312
+NYPD,Encampment,171485
+NYPD,Graffiti,13008
+NYPD,Homeless Encampment,193
+NYPD,Homeless Street Condition,15582
+NYPD,Illegal Fireworks,124041
+NYPD,Illegal Parking,3051970
+NYPD,Mass Gathering Complaint,764
+NYPD,Noise - Commercial,415433
+NYPD,Noise - House of Worship,12237
+NYPD,Noise - Park,59854
+NYPD,Noise - Residential,2629109
+NYPD,Noise - Street/Sidewalk,1197310
+NYPD,Noise - Vehicle,423467
+NYPD,NonCompliance with Phased Reopening,351
+NYPD,Non-Emergency Police Matter,212227
+NYPD,Panhandling,54634
+NYPD,Posting Advertisement,695
+NYPD,Squeegee,236
+NYPD,Traffic,54759
+NYPD,Unspecified,1
+NYPD,Urinating in Public,8292
+NYPD,Vending,4353
+OOS,Cannabis Retailer,5325
+OSE,Mass Gathering Complaint,2888
+OSE,NonCompliance with Phased Reopening,65966
+OSE,Private or Charter School Reopening,2101
+OTI,LinkNYC,927
+OTI,Public Payphone Complaint,64
+TLC,Dispatched Taxi Complaint,68
+TLC,Dispatched Taxi Compliment,3
+TLC,FHV Licensee Complaint,52
+TLC,For Hire Vehicle Complaint,108704
+TLC,For Hire Vehicle Report,2969
+TLC,Found Property,530
+TLC,Green Taxi Complaint,2095
+TLC,Green Taxi Report,226
+TLC,Lost Property,41750
+TLC,Taxi Complaint,48253
+TLC,Taxi Compliment,615
+TLC,Taxi Licensee Complaint,65
+TLC,Taxi Report,4825

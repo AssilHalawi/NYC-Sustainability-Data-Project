@@ -1,0 +1,84 @@
+# Isolated integration testing artifacts
+/integration/outputs/isolated_tests/
+
+# Python cache
+__pycache__/
+*.pyc
+
+
+# Environment secrets
+.env
+.env.*
+
+
+# Power BI historical development artifacts
+/powerbi/outputs/before_phase5_closure.zip
+/powerbi/outputs/pre_geography_formula_review.zip
+/powerbi/outputs/connections_before_folder_source.m
+/powerbi/outputs/reportThemeSchema-2.159.json
+/powerbi/outputs/*.log
+
+# Historical archive-verification artifacts retained locally only
+/archive/
+/mongodb/outputs/compass_fix_verify.py
+/mongodb/outputs/archive_verification.json
+
+
+# Local environment and caches
+/.cache/
+/.ipython/
+/.jupyter/
+/.local_packages/
+
+# Large datasets
+/data/raw/service_requests/*.jsonl
+/data/clean/service_requests/*.jsonl
+/data/raw/refresh/
+/data/clean/refresh/
+
+# Refresh recovery state
+/refresh/database_state/
+
+# Local instructions and temporary Word files
+/AGENTS.md
+~$*
+
+# Failed and historical refresh runs
+/refresh/outputs/20261130T143258Z/
+/refresh/outputs/20261130T172955Z-cfe6f4b6/
+/refresh/outputs/20261130T173035Z-89a6ef3f/
+/refresh/outputs/20261130T212938Z-c6fbd688/
+/refresh/outputs/20261202T105026Z-3e9e0f7f/
+/refresh/outputs/20261202T112119Z-4df257f6/
+/refresh/outputs/http-*/
+/refresh/outputs/phase63-*/
+/refresh/outputs/phase63_fixture_example/
+/refresh/outputs/restoration_20261202_pre_revert/
+/refresh/outputs/actual_deployment/backups/
+/refresh/outputs/before_capability_docs.zip
+/refresh/outputs/before_phase63_docs.zip
+
+# Large isolated database validation artifacts
+/refresh/outputs/full_volume/isolated/baseline_parser.sqlite
+/refresh/outputs/incremental_strategy/database_state/
+
+# MongoDB failed runs and temporary test fixtures
+/mongodb/outputs/20261127T191010Z-check-e73b45/
+/mongodb/outputs/20261127T191111Z-load-39dcc3/
+/mongodb/outputs/duplicate_fixture/
+/mongodb/outputs/preflight_fixture_18598e88/
+/mongodb/outputs/preflight_fixture_ca181d68/
+/mongodb/outputs/preflight_fixture_cd3bc6d6/
+
+# MongoDB dependency troubleshooting logs
+/mongodb/outputs/dependency_install*.log
+/mongodb/outputs/dependency_network_details.log
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+
+# Additional isolated database artifacts
+/refresh/outputs/full_volume/isolated/*.sqlite
+/refresh/outputs/phase64/cases/
+/refresh/outputs/phase64/postgres_start_restricted_token_failure.*

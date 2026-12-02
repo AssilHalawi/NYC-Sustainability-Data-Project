@@ -1,0 +1,17 @@
+{
+  "actual_port_never_used": 27017,
+  "command": [
+    "C:/Program Files/MongoDB/Server/9.0/bin/mongod.exe",
+    "--dbpath",
+    "C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\mongodb\\test-db",
+    "--port",
+    "55433",
+    "--bind_ip",
+    "127.0.0.1",
+    "--logpath",
+    "C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\mongodb\\outputs\\isolated_server.log",
+    "--logappend",
+    "--wiredTigerCacheSizeGB",
+    "0.25"
+  ]
+}

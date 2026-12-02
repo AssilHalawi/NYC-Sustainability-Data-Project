@@ -1,0 +1,176 @@
+test_changed_file_before_connection (__main__.Updates.test_changed_file_before_connection) ... ok
+test_duplicate_clean_records_rejected_even_with_new_hash (__main__.Updates.test_duplicate_clean_records_rejected_even_with_new_hash) ... ERROR
+test_guard_blocks_integration_without_connection (__main__.Updates.test_guard_blocks_integration_without_connection) ... ERROR
+test_invalid_hash_before_connection (__main__.Updates.test_invalid_hash_before_connection) ... ok
+test_keyboard_interrupt_recovery (__main__.Updates.test_keyboard_interrupt_recovery) ... ERROR
+test_new_corrections_repeat_and_bin_multiplicity (__main__.Updates.test_new_corrections_repeat_and_bin_multiplicity) ... ERROR
+test_partial_mongo_failure_and_replay (__main__.Updates.test_partial_mongo_failure_and_replay) ... ERROR
+test_pending_plan_blocks_different_candidate (__main__.Updates.test_pending_plan_blocks_different_candidate) ... ERROR
+test_postgres_baseline_drift_blocks (__main__.Updates.test_postgres_baseline_drift_blocks) ... ERROR
+test_postgres_commit_then_failure_recovers (__main__.Updates.test_postgres_commit_then_failure_recovers) ... ERROR
+test_postgres_constraint_failure_preserves_baseline (__main__.Updates.test_postgres_constraint_failure_preserves_baseline) ... ERROR
+test_precommit_sql_error_rolls_back (__main__.Updates.test_precommit_sql_error_rolls_back) ... ERROR
+test_recovery_detects_unrelated_manual_change (__main__.Updates.test_recovery_detects_unrelated_manual_change) ... ERROR
+test_review_candidate_and_gate (__main__.Updates.test_review_candidate_and_gate) ... ok
+test_value_only_baseline_drift_blocks (__main__.Updates.test_value_only_baseline_drift_blocks) ... ERROR
+
+======================================================================
+ERROR: test_duplicate_clean_records_rejected_even_with_new_hash (__main__.Updates.test_duplicate_clean_records_rejected_even_with_new_hash)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\#Personal\Assil\LAU\sem 6 (fall 2026)\data science\project\Sustainability Data Project\refresh\test_database_updates.py", line 109, in tearDown
+    shutil.copytree(self.root,self.retain)
+  File "C:\Program Files\Python311\Lib\shutil.py", line 561, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\shutil.py", line 515, in _copytree
+    raise Error(errors)
+shutil.Error: [('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmp2bt981qw\\data\\clean\\refresh\\20261130T120000Z-9e5c73bd', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\data\\clean\\refresh\\20261130T120000Z-9e5c73bd', "[WinError 206] The filename or extension is too long: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\\\data\\\\clean\\\\refresh\\\\20261130T120000Z-9e5c73bd'"), ('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmp2bt981qw\\data\\clean\\refresh\\20261130T130000Z-78f5c79b', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\data\\clean\\refresh\\20261130T130000Z-78f5c79b', "[WinError 206] The filename or extension is too long: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\\\data\\\\clean\\\\refresh\\\\20261130T130000Z-78f5c79b'"), ('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmp2bt981qw\\data\\raw\\refresh\\20261130T120000Z-9e5c73bd\\2025-01.jsonl', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\data\\raw\\refresh\\20261130T120000Z-9e5c73bd\\2025-01.jsonl', "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\\\data\\\\raw\\\\refresh\\\\20261130T120000Z-9e5c73bd\\\\2025-01.jsonl'"), ('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmp2bt981qw\\data\\raw\\refresh\\20261130T120000Z-9e5c73bd\\tonnage.jsonl', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\data\\raw\\refresh\\20261130T120000Z-9e5c73bd\\tonnage.jsonl', "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\\\data\\\\raw\\\\refresh\\\\20261130T120000Z-9e5c73bd\\\\tonnage.jsonl'"), ('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmp2bt981qw\\data\\raw\\refresh\\20261130T130000Z-78f5c79b\\2025-01.jsonl', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\data\\raw\\refresh\\20261130T130000Z-78f5c79b\\2025-01.jsonl', "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\\\data\\\\raw\\\\refresh\\\\20261130T130000Z-78f5c79b\\\\2025-01.jsonl'"), ('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmp2bt981qw\\data\\raw\\refresh\\20261130T130000Z-78f5c79b\\tonnage.jsonl', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\data\\raw\\refresh\\20261130T130000Z-78f5c79b\\tonnage.jsonl', "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\\\data\\\\raw\\\\refresh\\\\20261130T130000Z-78f5c79b\\\\tonnage.jsonl'"), ('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmp2bt981qw\\refresh\\database_state\\runs\\ef712a98075969e3fbf906b7812bead7006c06b89a814556ecb28ea4e4dee032', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\refresh\\database_state\\runs\\ef712a98075969e3fbf906b7812bead7006c06b89a814556ecb28ea4e4dee032', "[WinError 3] The system cannot find the path specified: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\\\refresh\\\\database_state\\\\runs\\\\ef712a98075969e3fbf906b7812bead7006c06b89a814556ecb28ea4e4dee032'"), ('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmp2bt981qw\\refresh\\outputs\\20261130T120000Z-9e5c73bd\\change_plan.jsonl', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\refresh\\outputs\\20261130T120000Z-9e5c73bd\\change_plan.jsonl', "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\\\refresh\\\\outputs\\\\20261130T120000Z-9e5c73bd\\\\change_plan.jsonl'"), ('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmp2bt981qw\\refresh\\outputs\\20261130T120000Z-9e5c73bd\\removal_candidates.jsonl', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\refresh\\outputs\\20261130T120000Z-9e5c73bd\\removal_candidates.jsonl', "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\\\refresh\\\\outputs\\\\20261130T120000Z-9e5c73bd\\\\removal_candidates.jsonl'"), ('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmp2bt981qw\\refresh\\outputs\\20261130T130000Z-78f5c79b\\change_plan.jsonl', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\refresh\\outputs\\20261130T130000Z-78f5c79b\\change_plan.jsonl', "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_duplicate_clean_records_rejected_even_with_new_hash-38ef15\\\\refresh\\\\outputs\\\\20261130T130000Z-78f5c79b\\\\change_plan.jsonl'")]
+
+======================================================================
+ERROR: test_guard_blocks_integration_without_connection (__main__.Updates.test_guard_blocks_integration_without_connection)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\#Personal\Assil\LAU\sem 6 (fall 2026)\data science\project\Sustainability Data Project\refresh\test_database_updates.py", line 109, in tearDown
+    shutil.copytree(self.root,self.retain)
+  File "C:\Program Files\Python311\Lib\shutil.py", line 561, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\shutil.py", line 515, in _copytree
+    raise Error(errors)
+shutil.Error: [('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmpdn69i6i8\\refresh\\database_state\\runs\\fce8d327622dda55ce1a4c1a05ef33d04a02677b0019e124718d8754c866c16f', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_guard_blocks_integration_without_connection-ac5b2e\\refresh\\database_state\\runs\\fce8d327622dda55ce1a4c1a05ef33d04a02677b0019e124718d8754c866c16f', "[WinError 3] The system cannot find the path specified: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_guard_blocks_integration_without_connection-ac5b2e\\\\refresh\\\\database_state\\\\runs\\\\fce8d327622dda55ce1a4c1a05ef33d04a02677b0019e124718d8754c866c16f'"), ('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmpdn69i6i8\\refresh\\outputs\\20261130T120000Z-f100d83b\\removal_candidates.jsonl', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_guard_blocks_integration_without_connection-ac5b2e\\refresh\\outputs\\20261130T120000Z-f100d83b\\removal_candidates.jsonl', "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_guard_blocks_integration_without_connection-ac5b2e\\\\refresh\\\\outputs\\\\20261130T120000Z-f100d83b\\\\removal_candidates.jsonl'")]
+
+======================================================================
+ERROR: test_keyboard_interrupt_recovery (__main__.Updates.test_keyboard_interrupt_recovery)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\#Personal\Assil\LAU\sem 6 (fall 2026)\data science\project\Sustainability Data Project\refresh\test_database_updates.py", line 109, in tearDown
+    shutil.copytree(self.root,self.retain)
+  File "C:\Program Files\Python311\Lib\shutil.py", line 561, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\shutil.py", line 515, in _copytree
+    raise Error(errors)
+shutil.Error: [('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmp2isy12md\\refresh\\database_state\\runs\\7997062802e5e4b45a63d0606cce77425ce43c15ca825d52dd5ee70ee5f3aa8b', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_keyboard_interrupt_recovery-b2da41\\refresh\\database_state\\runs\\7997062802e5e4b45a63d0606cce77425ce43c15ca825d52dd5ee70ee5f3aa8b', "[WinError 3] The system cannot find the path specified: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_keyboard_interrupt_recovery-b2da41\\\\refresh\\\\database_state\\\\runs\\\\7997062802e5e4b45a63d0606cce77425ce43c15ca825d52dd5ee70ee5f3aa8b'")]
+
+======================================================================
+ERROR: test_new_corrections_repeat_and_bin_multiplicity (__main__.Updates.test_new_corrections_repeat_and_bin_multiplicity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\#Personal\Assil\LAU\sem 6 (fall 2026)\data science\project\Sustainability Data Project\refresh\test_database_updates.py", line 109, in tearDown
+    shutil.copytree(self.root,self.retain)
+  File "C:\Program Files\Python311\Lib\shutil.py", line 561, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\shutil.py", line 515, in _copytree
+    raise Error(errors)
+shutil.Error: [('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmpg42jjhb8\\refresh\\database_state\\runs\\c2d0afee527135ea184f66ae8c98ddbd2672f9594df39257813bd43a58cd01a6', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_new_corrections_repeat_and_bin_multiplicity-9f80b6\\refresh\\database_state\\runs\\c2d0afee527135ea184f66ae8c98ddbd2672f9594df39257813bd43a58cd01a6', "[WinError 3] The system cannot find the path specified: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_new_corrections_repeat_and_bin_multiplicity-9f80b6\\\\refresh\\\\database_state\\\\runs\\\\c2d0afee527135ea184f66ae8c98ddbd2672f9594df39257813bd43a58cd01a6'"), ('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmpg42jjhb8\\refresh\\outputs\\20261130T120000Z-4a664074\\removal_candidates.jsonl', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_new_corrections_repeat_and_bin_multiplicity-9f80b6\\refresh\\outputs\\20261130T120000Z-4a664074\\removal_candidates.jsonl', "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_new_corrections_repeat_and_bin_multiplicity-9f80b6\\\\refresh\\\\outputs\\\\20261130T120000Z-4a664074\\\\removal_candidates.jsonl'")]
+
+======================================================================
+ERROR: test_partial_mongo_failure_and_replay (__main__.Updates.test_partial_mongo_failure_and_replay)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\#Personal\Assil\LAU\sem 6 (fall 2026)\data science\project\Sustainability Data Project\refresh\test_database_updates.py", line 109, in tearDown
+    shutil.copytree(self.root,self.retain)
+  File "C:\Program Files\Python311\Lib\shutil.py", line 561, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\shutil.py", line 515, in _copytree
+    raise Error(errors)
+shutil.Error: [('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmpuwck3nqy\\refresh\\database_state\\runs\\ed3dbc34fced95f822def590a64088dbc34b19e450428d793650274cb7887df0', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_partial_mongo_failure_and_replay-e19eff\\refresh\\database_state\\runs\\ed3dbc34fced95f822def590a64088dbc34b19e450428d793650274cb7887df0', "[WinError 3] The system cannot find the path specified: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_partial_mongo_failure_and_replay-e19eff\\\\refresh\\\\database_state\\\\runs\\\\ed3dbc34fced95f822def590a64088dbc34b19e450428d793650274cb7887df0'")]
+
+======================================================================
+ERROR: test_pending_plan_blocks_different_candidate (__main__.Updates.test_pending_plan_blocks_different_candidate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\#Personal\Assil\LAU\sem 6 (fall 2026)\data science\project\Sustainability Data Project\refresh\test_database_updates.py", line 109, in tearDown
+    shutil.copytree(self.root,self.retain)
+  File "C:\Program Files\Python311\Lib\shutil.py", line 561, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\shutil.py", line 515, in _copytree
+    raise Error(errors)
+shutil.Error: [('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmpxvjm4riq\\refresh\\database_state\\runs\\c2399d44afbcd0f57d6df97e404cc8beccc7126b269cb0ce2c19962a98d0916c', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_pending_plan_blocks_different_candidate-dbbe67\\refresh\\database_state\\runs\\c2399d44afbcd0f57d6df97e404cc8beccc7126b269cb0ce2c19962a98d0916c', "[WinError 3] The system cannot find the path specified: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_pending_plan_blocks_different_candidate-dbbe67\\\\refresh\\\\database_state\\\\runs\\\\c2399d44afbcd0f57d6df97e404cc8beccc7126b269cb0ce2c19962a98d0916c'")]
+
+======================================================================
+ERROR: test_postgres_baseline_drift_blocks (__main__.Updates.test_postgres_baseline_drift_blocks)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\#Personal\Assil\LAU\sem 6 (fall 2026)\data science\project\Sustainability Data Project\refresh\test_database_updates.py", line 109, in tearDown
+    shutil.copytree(self.root,self.retain)
+  File "C:\Program Files\Python311\Lib\shutil.py", line 561, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\shutil.py", line 515, in _copytree
+    raise Error(errors)
+shutil.Error: [('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmpwhrddc51\\refresh\\database_state\\runs\\b865673abfb581b11bef5f5c0fe26424a8a4ecf90adecf1a538d000a043fd9bc', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_postgres_baseline_drift_blocks-46708e\\refresh\\database_state\\runs\\b865673abfb581b11bef5f5c0fe26424a8a4ecf90adecf1a538d000a043fd9bc', "[WinError 3] The system cannot find the path specified: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_postgres_baseline_drift_blocks-46708e\\\\refresh\\\\database_state\\\\runs\\\\b865673abfb581b11bef5f5c0fe26424a8a4ecf90adecf1a538d000a043fd9bc'")]
+
+======================================================================
+ERROR: test_postgres_commit_then_failure_recovers (__main__.Updates.test_postgres_commit_then_failure_recovers)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\#Personal\Assil\LAU\sem 6 (fall 2026)\data science\project\Sustainability Data Project\refresh\test_database_updates.py", line 109, in tearDown
+    shutil.copytree(self.root,self.retain)
+  File "C:\Program Files\Python311\Lib\shutil.py", line 561, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\shutil.py", line 515, in _copytree
+    raise Error(errors)
+shutil.Error: [('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmpb7troebr\\refresh\\database_state\\runs\\79792317ca8079aa4af499082bc9a3b972f6e0adce423b702b3bb422e7e6cbf3', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_postgres_commit_then_failure_recovers-0cac00\\refresh\\database_state\\runs\\79792317ca8079aa4af499082bc9a3b972f6e0adce423b702b3bb422e7e6cbf3', "[WinError 3] The system cannot find the path specified: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_postgres_commit_then_failure_recovers-0cac00\\\\refresh\\\\database_state\\\\runs\\\\79792317ca8079aa4af499082bc9a3b972f6e0adce423b702b3bb422e7e6cbf3'")]
+
+======================================================================
+ERROR: test_postgres_constraint_failure_preserves_baseline (__main__.Updates.test_postgres_constraint_failure_preserves_baseline)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\#Personal\Assil\LAU\sem 6 (fall 2026)\data science\project\Sustainability Data Project\refresh\test_database_updates.py", line 109, in tearDown
+    shutil.copytree(self.root,self.retain)
+  File "C:\Program Files\Python311\Lib\shutil.py", line 561, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\shutil.py", line 515, in _copytree
+    raise Error(errors)
+shutil.Error: [('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmpte4qjtpv\\refresh\\database_state\\runs\\ef1bb5e7872e78c20aa2c6ec1090396a0f4648e563f32f1600b28b0bcc3a6e33', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_postgres_constraint_failure_preserves_baseline-7d188a\\refresh\\database_state\\runs\\ef1bb5e7872e78c20aa2c6ec1090396a0f4648e563f32f1600b28b0bcc3a6e33', "[WinError 3] The system cannot find the path specified: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_postgres_constraint_failure_preserves_baseline-7d188a\\\\refresh\\\\database_state\\\\runs\\\\ef1bb5e7872e78c20aa2c6ec1090396a0f4648e563f32f1600b28b0bcc3a6e33'"), ('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmpte4qjtpv\\refresh\\outputs\\20261130T120000Z-9e5689ba\\removal_candidates.jsonl', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_postgres_constraint_failure_preserves_baseline-7d188a\\refresh\\outputs\\20261130T120000Z-9e5689ba\\removal_candidates.jsonl', "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_postgres_constraint_failure_preserves_baseline-7d188a\\\\refresh\\\\outputs\\\\20261130T120000Z-9e5689ba\\\\removal_candidates.jsonl'")]
+
+======================================================================
+ERROR: test_precommit_sql_error_rolls_back (__main__.Updates.test_precommit_sql_error_rolls_back)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\#Personal\Assil\LAU\sem 6 (fall 2026)\data science\project\Sustainability Data Project\refresh\test_database_updates.py", line 109, in tearDown
+    shutil.copytree(self.root,self.retain)
+  File "C:\Program Files\Python311\Lib\shutil.py", line 561, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\shutil.py", line 515, in _copytree
+    raise Error(errors)
+shutil.Error: [('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmpn0ljzmju\\refresh\\database_state\\runs\\3ee9c93e31e8fa88a76af134bf6a3eafc5af617e08250947f50301a3501cce7a', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_precommit_sql_error_rolls_back-49579f\\refresh\\database_state\\runs\\3ee9c93e31e8fa88a76af134bf6a3eafc5af617e08250947f50301a3501cce7a', "[WinError 3] The system cannot find the path specified: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_precommit_sql_error_rolls_back-49579f\\\\refresh\\\\database_state\\\\runs\\\\3ee9c93e31e8fa88a76af134bf6a3eafc5af617e08250947f50301a3501cce7a'")]
+
+======================================================================
+ERROR: test_recovery_detects_unrelated_manual_change (__main__.Updates.test_recovery_detects_unrelated_manual_change)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\#Personal\Assil\LAU\sem 6 (fall 2026)\data science\project\Sustainability Data Project\refresh\test_database_updates.py", line 109, in tearDown
+    shutil.copytree(self.root,self.retain)
+  File "C:\Program Files\Python311\Lib\shutil.py", line 561, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\shutil.py", line 515, in _copytree
+    raise Error(errors)
+shutil.Error: [('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmp1yivemkf\\refresh\\database_state\\runs\\3445a9be2c0dc3c89eac18e347b8308960c1ca157e2f13a3a2621815bd174bc7', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_recovery_detects_unrelated_manual_change-8cab8e\\refresh\\database_state\\runs\\3445a9be2c0dc3c89eac18e347b8308960c1ca157e2f13a3a2621815bd174bc7', "[WinError 3] The system cannot find the path specified: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_recovery_detects_unrelated_manual_change-8cab8e\\\\refresh\\\\database_state\\\\runs\\\\3445a9be2c0dc3c89eac18e347b8308960c1ca157e2f13a3a2621815bd174bc7'")]
+
+======================================================================
+ERROR: test_value_only_baseline_drift_blocks (__main__.Updates.test_value_only_baseline_drift_blocks)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Administrator\#Personal\Assil\LAU\sem 6 (fall 2026)\data science\project\Sustainability Data Project\refresh\test_database_updates.py", line 109, in tearDown
+    shutil.copytree(self.root,self.retain)
+  File "C:\Program Files\Python311\Lib\shutil.py", line 561, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\shutil.py", line 515, in _copytree
+    raise Error(errors)
+shutil.Error: [('C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\.cache\\refresh\\tmpsoacu65x\\refresh\\database_state\\runs\\00b44f25a61e22ca4426312835603ecc20add43828092c9c7dd37d9fc44cb0b6', 'C:\\Users\\Administrator\\#Personal\\Assil\\LAU\\sem 6 (fall 2026)\\data science\\project\\Sustainability Data Project\\refresh\\outputs\\phase64\\cases\\test_value_only_baseline_drift_blocks-0e6f89\\refresh\\database_state\\runs\\00b44f25a61e22ca4426312835603ecc20add43828092c9c7dd37d9fc44cb0b6', "[WinError 3] The system cannot find the path specified: 'C:\\\\Users\\\\Administrator\\\\#Personal\\\\Assil\\\\LAU\\\\sem 6 (fall 2026)\\\\data science\\\\project\\\\Sustainability Data Project\\\\refresh\\\\outputs\\\\phase64\\\\cases\\\\test_value_only_baseline_drift_blocks-0e6f89\\\\refresh\\\\database_state\\\\runs\\\\00b44f25a61e22ca4426312835603ecc20add43828092c9c7dd37d9fc44cb0b6'")]
+
+----------------------------------------------------------------------
+Ran 15 tests in 23.581s
+
+FAILED (errors=12)
