@@ -205,3 +205,16 @@ The raw and cleaned datasets are available through [GitHub Releases](https://git
 Extract the contents of each archive directly into its corresponding directory, preserving the original folder structure. Avoid creating an additional nested folder.
 
 Access requires permission to view this private repository.
+
+### Optional Phase 6 Refresh Data
+
+The following archives contain the data from the successful API-driven refresh demonstration.
+
+| Dataset | Download | Extraction directory |
+|---|---|---|
+| Refresh raw data | [refresh_raw.zip](https://github.com/AssilHalawi/NYC-Sustainability-Data-Project/releases/download/v1.0/refresh_raw.zip) | `data/raw/refresh/` |
+| Refresh cleaned data | [refresh_clean.zip](https://github.com/AssilHalawi/NYC-Sustainability-Data-Project/releases/download/v1.0/refresh_clean.zip) | `data/clean/refresh/` |
+
+Preserve the original run directory `20261130T213437Z-0256b1ab` when extracting.
+
+These archives supplement the original datasets. Routine automated refresh scheduling was discontinued following the successful manual demonstration.
