@@ -191,3 +191,17 @@ Dataset links are listed above. Phase READMEs cite relevant external documentati
 AI assistance was used for code generation/refactoring, debugging, execution support, and documentation drafting. This is disclosed candidly: the assignment explicitly permits AI for debugging and explanations when disclosed, but broader AI-generated implementation should be clarified with the instructor before submission. No authorship, contribution, or signature is inferred by this README.
 
 For detailed traceability, see `PROJECT_LOG.md`, `REQUIREMENTS_TRACKER.md`, and the README in each phase folder.
+
+
+## Dataset Downloads
+
+The raw and cleaned datasets are available through [GitHub Releases](https://github.com/AssilHalawi/NYC-Sustainability-Data-Project/releases/tag/v1.0).
+
+| Dataset | Download | Extraction directory |
+|---|---|---|
+| Raw data | [raw_data.zip](https://github.com/AssilHalawi/NYC-Sustainability-Data-Project/releases/download/v1.0/raw_data.zip) | `data/raw/` |
+| Cleaned data | [cleaned_data.zip](https://github.com/AssilHalawi/NYC-Sustainability-Data-Project/releases/download/v1.0/cleaned_data.zip) | `data/clean/` |
+
+Extract the contents of each archive directly into its corresponding directory, preserving the original folder structure. Avoid creating an additional nested folder.
+
+Access requires permission to view this private repository.
