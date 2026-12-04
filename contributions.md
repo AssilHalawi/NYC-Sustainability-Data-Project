@@ -41,12 +41,6 @@ Both members contributed equally to developing the Power BI dashboard. Their res
 
 Responsible for developing the optional API-driven refresh extension, implementing incremental data acquisition and database updates, establishing validation and recovery mechanisms, and demonstrating the successful refresh of the databases and Power BI dashboard.
 
-## Documentation and Validation
-
-**Assil Halawi, Abdallah Elrizz and Rami Assi**
-
-All team members contributed to reviewing project outputs, documenting their respective components, validating results, and ensuring alignment with the project requirements.
-
 ## Final Report
 
 **Assil Halawi**

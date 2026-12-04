@@ -82,3 +82,6 @@ __pycache__/
 /refresh/outputs/full_volume/isolated/*.sqlite
 /refresh/outputs/phase64/cases/
 /refresh/outputs/phase64/postgres_start_restricted_token_failure.*
+
+# Internal development history
+/PROJECT_LOG.md
