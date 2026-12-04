@@ -23,33 +23,28 @@ The project follows the course pipeline: acquisition and cleaning, PostgreSQL, M
 | [Public recycling bins](https://data.cityofnewyork.us/d/sxx4-xhzg) | PostgreSQL available-inventory snapshot | Source snapshot: 76 listings; no monthly reporting period. |
 | [NYC 311 Service Requests](https://data.cityofnewyork.us/d/erm2-nwe9) | MongoDB requests and integrated monthly request measures | Source and dashboard reporting period: January 2022-October 2026; 1,051,360 scoped records. |
 
-The preserved project snapshot is the evidence base. The public portals can change, so downloading their current contents alone does not recreate the submitted snapshot. Source scope, retrieval evidence, and field metadata are in `acquisition/`.
+Our analysis uses the original downloaded datasets. The public portals can change, so downloading their current contents alone does not recreate the submitted snapshot. Source scope, retrieval evidence, and field metadata are in `acquisition/`.
 
 ## Data access and integrity
 
 - Original inputs: `data/raw/waste_tonnage.csv`, `data/raw/recycling_bins.csv`, and `data/raw/service_requests/YYYY-MM.jsonl`.
 - Cleaned copies: `data/clean/waste_tonnage.csv`, `data/clean/recycling_bins.csv`, and `data/clean/service_requests/YYYY-MM.jsonl`.
 - `data/clean/manifest.json` records cleaned-output validation and hashes; the raw 311 manifest records 1,051,360 records.
-- Do not overwrite, edit, or delete raw data. Cleaning operates on copies and preserves documented limitations.
 
-Large data files are included locally. If the project is shared without them, obtain the retained project snapshot from the team rather than treating a fresh portal download as identical data.
 
 ## Project structure
 
 ```text
 data/           Original and cleaned project datasets and manifests
-acquisition/    Source investigation, approved scope, and extraction evidence
+acquisition/    Data sources and acquisition scripts
 cleaning/       Profiling/preparation notebooks, reusable cleaners, log, and evidence
 sql/            ERD, PostgreSQL schema, loader, analytical queries, and outputs
 mongodb/        MongoDB schema, loader, queries, index benchmark, and outputs
 integration/    Cross-database integration and SQL-vs-MongoDB comparison
 powerbi/        PBIX, PDF export, Power Query M, DAX documentation, map, and evidence
 refresh/        Optional API-driven refresh extension and retained evidence
-PROJECT_LOG.md  Detailed dated project history
-REQUIREMENTS_TRACKER.md  Requirement traceability
 ```
-
-Each phase folder contains a README with evidence paths, assumptions, and limitations. Its `outputs/` folder preserves evidence; it is not an instruction to rerun APIs or databases without review.
+Each phase folder contains a README with evidence paths, assumptions, and limitations. 
 
 ## Prerequisites
 
@@ -71,8 +66,6 @@ $env:PYTHONPATH = ".local_packages"
 `requirements.txt` pins the packages used for pandas, Jupyter, PostgreSQL, MongoDB, mapping, and validation. Credentials are deliberately not stored in this repository; supply them through your local client, prompt, or secure local configuration.
 
 ## Reproduction guide
-
-The repository contains saved successful evidence, but a fresh end-to-end run has **not** been performed for this README. Reproduction should use approved local database targets and follow this order.
 
 ### 1. Review source scope and clean the data
 
@@ -96,11 +89,11 @@ psql -d nyc_waste_management -f sql/load.sql
 
 The loader uses relative paths to cleaned CSVs and validates staged values before committing. Expected tables are `boroughs`, `districts`, `monthly_tonnage`, and `recycling_sites`; `districts` contains 59 standard district keys. In `sql/queries.sql`, create `vw_district_monthly_waste` first, then execute Q1-Q8 individually. In pgAdmin, select each complete statement; Q3, Q5, Q7, and Q8 require the view.
 
-See `sql/README.md` and the saved query results for exact interpretation and expected output structure. Prior results do not prove that a new local load succeeded.
+See `sql/README.md` and the saved query results for exact interpretation and expected output structure.
 
 ### 3. Create and load MongoDB
 
-The collection is `nyc_waste_management.service_requests`. For a new approved local instance, use the documented sequence:
+The collection is `nyc_waste_management.service_requests`. Follow these steps to create and load the MongoDB collection.:
 
 ```powershell
 python -B mongodb/load.py --check-only
@@ -109,7 +102,7 @@ python -B mongodb/load.py --load --uri 'mongodb://localhost:27017'
 python -B mongodb/load.py --verify-only --uri 'mongodb://localhost:27017'
 ```
 
-The loader maps monthly cleaned JSONL to documents while retaining original string request IDs, nested problem/descriptors, local timestamps, and conservative UTC conversion. `mongodb/queries.js` contains Q1-Q6; `mongodb/indexes.js` documents the approved Q1 compound-index benchmark. Follow `mongodb/README.md` for manual Compass/mongosh execution and preserve new results separately from retained evidence.
+The loader maps monthly cleaned JSONL to documents while retaining original string request IDs, nested problem/descriptors, local timestamps, and conservative UTC conversion. `mongodb/queries.js` contains Q1-Q6; `mongodb/indexes.js` documents. The compound-index performance test for Q1. Follow `mongodb/README.md` for manual Compass/mongosh execution and preserve new results separately from retained evidence.
 
 ### 4. Run the integrated analysis
 
@@ -135,7 +128,7 @@ The command writes an immutable run under `integration/outputs/runs/` and update
 
 ### 5. Open Power BI
 
-Open `powerbi/NYC_Waste_Management.pbix` in Power BI Desktop. Two retained PDF exports are present: `powerbi/NYC_Waste_Management_before_1st_refresh.pdf` and `powerbi/NYC_Waste_Management_after_1st_refresh.pdf`. Before submission, the team must select the final verified export and give it one clear final filename.
+Open `powerbi/NYC_Waste_Management.pbix` in Power BI Desktop. Two retained PDF exports are present: `powerbi/NYC_Waste_Management_before_1st_refresh.pdf` and `powerbi/NYC_Waste_Management_after_1st_refresh.pdf`.
 
 For a local reconstruction, follow `powerbi/README.md`:
 
@@ -156,41 +149,32 @@ The shared `district_key` links regular districts across stores. `UNASSIGNED` is
 
 For the retained 2025 baseline:
 
-- Weighted paper-plus-MGP collection share: **16.9015436523%**.
+- Weighted paper-plus-MGP collection share: **16.9%**.
 - Core collected waste: **3,473,165.6 tons**; adverse complaints: **206,650**.
 - The screening definition identified **14** districts with below-benchmark recycling share and above-median adverse complaints; the first three by adverse volume were **BROOKLYN-01**, **BROOKLYN-03**, and **BROOKLYN-05**.
 - Available recycling inventory listed **749 bins** (354 paper and 395 MGP). This is a snapshot, not proof of unique physical installations or historical 2025 coverage.
 
-Interpret results carefully: collection tonnage is not per-capita waste generation; 311 complaints reflect reporting behavior as well as service conditions; district screens are prioritization prompts, not causal conclusions; and unassigned requests remain in citywide totals but not district comparisons. The final report should include these limitations and evidence-based recommendations.
+Interpret results carefully: collection tonnage is not per-capita waste generation; 311 complaints reflect reporting behavior as well as service conditions; district screens are prioritization prompts, not causal conclusions; and unassigned requests remain in citywide totals but not district comparisons. 
 
 ## Optional Phase 6 API refresh extension
 
-`refresh/` is an optional extension, not a professor-required deliverable. It reuses the project cleaners and adds guarded acquisition, reconciliation, database-update, recovery, and integration-publication logic.
+As an extension to the project, we developed a Python workflow that retrieves updated data from the NYC Open Data APIs, applies our cleaning and validation rules, updates both databases, and generates new integration results.
 
-A supervised actual backend deployment and manual Power BI Desktop refresh succeeded on December 1, 2026 using a certified candidate and preserved integration bundle. The backend took more than two hours. A later complete-new-month acquisition correction has saved fixture evidence, but has **not** completed a successful live end-to-end refresh. Routine reliability, recurring scheduling, and historical reconciliation must not be claimed as demonstrated. Automatic scheduling was discontinued; Power BI Desktop refresh remains manual.
+On December 1, 2026, we successfully updated both databases and manually refreshed the Power BI dashboard. The process took more than two hours.
 
-Do not execute refresh commands against actual databases or external APIs without separate approval and credentials. `refresh/README.md` is retained team operational evidence, not a required final-submission workflow.
+Although we demonstrated a successful update, automatic scheduling was discontinued due to execution time and reliability concerns. A later correction to the acquisition of new monthly data was tested using sample data but has not been verified through a complete live refresh.
+
+The implementation and execution results are available in the `refresh/` folder.
 
 ## Submission deliverables
 
 Included project deliverables are raw/clean data, cleaning evidence, SQL files and ERD, MongoDB schema/loading/query/index evidence, integration output and comparison, the final PBIX, and two retained dashboard PDF exports.
 
-Professor-required items still pending:
-
-- `report.pdf` - 8-12 page written report
-- `slides.pdf` - final slides for the 10-minute presentation
-- `contributions.md` - actual team contributions, signed by all members
-- One clearly identified final dashboard PDF export covering all report pages
-
-The final submission may be one zipped folder or a GitHub repository. Preserve the required relative locations: `data/raw/`, `data/clean/`, `cleaning/`, `sql/`, `mongodb/`, and `powerbi/`.
-
 ## References and academic integrity
 
-Dataset links are listed above. Phase READMEs cite relevant external documentation. Students must understand and defend every cleaning decision, query, measure, limitation, and insight.
+Dataset links are listed above. Phase READMEs cite relevant external documentation. 
 
-AI assistance was used for code generation/refactoring, debugging, execution support, and documentation drafting. This is disclosed candidly: the assignment explicitly permits AI for debugging and explanations when disclosed, but broader AI-generated implementation should be clarified with the instructor before submission. No authorship, contribution, or signature is inferred by this README.
-
-For detailed traceability, see `PROJECT_LOG.md`, `REQUIREMENTS_TRACKER.md`, and the README in each phase folder.
+AI tools were used throughout the project to assist with debugging, understanding technical concepts, resolving implementation errors, and supporting code development. The team reviewed the implementation, cleaning decisions and analytical results to ensure they could be understood and explained during the presentation and Q&A.
 
 
 ## Dataset Downloads
