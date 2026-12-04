@@ -1,28 +1,38 @@
-# Phase 6 optional API-driven refresh extension
+# Phase 6 API refresh extension
 
-## Scope and current status
+Phase 6 is an optional extension to the university project. It uses the NYC Open Data APIs to prepare updated data, apply the same cleaning rules, update PostgreSQL and MongoDB, publish a new integration bundle, and then allow a manual Power BI Desktop refresh.
 
-Phase 6 is an optional extension, not a professor-required deliverable. It reuses the project cleaners to acquire source data, validate a versioned candidate, update PostgreSQL and MongoDB safely, publish an immutable integration bundle, and coordinate a manual Power BI Desktop refresh.
+## Workflow
 
-A supervised actual backend update and manual Desktop refresh succeeded on December 1, 2026. It used certified candidate `20261130T213437Z-0256b1ab` and published integration bundle `20261201T213340Z-bc88650c`. The user observed a backend runtime of more than two hours. The active updater/workflow state was restored to the demonstrated implementation; restoration changed only recovery metadata and did not access APIs, databases, or the PBIX.
+- `pipeline.py` retrieves the three source datasets, creates versioned raw and cleaned candidates, runs validations, and records manifests and source controls.
+- `database_updates.py` applies a validated candidate to PostgreSQL and MongoDB, checks the results, and records recovery information.
+- `workflow.py` coordinates acquisition, database update, integration publication, and the manual Desktop refresh hold.
 
-Routine unattended scheduling and further optimization are discontinued. Power BI Desktop remains manual. The complete-new-month correction uses full `created_date, unique_key` pagination and an exact monthly count control for a newly eligible month; the existing fixture passed previously, but this corrected path has not completed a successful live end-to-end run.
+The workflow uses full daily snapshots for tonnage and bins. For 311, it revisits recently modified records and performs a weekly complete reconciliation. When a newly eligible month is added, the script uses full `created_date, unique_key` pagination and checks the API's monthly count before advancing the reporting period. Source removals require explicit review.
 
-## Architecture and evidence
+## December 1 result
 
-- `pipeline.py` creates versioned raw/clean candidates and preserves source responses, manifests, controls, and removal holds.
-- `database_updates.py` applies pinned, validated plans with PostgreSQL staging/upsert, inventory multiset handling, MongoDB replacement/read-back, journals, and recovery guards.
-- `workflow.py` coordinates acquisition, update, integration publication, and the manual Desktop hold.
-- `database_state/` and `outputs/` contain receipts, plan state, audit evidence, and restoration metadata.
+On December 1, 2026, a supervised backend refresh completed and Power BI Desktop was refreshed manually. It published integration bundle `20261201T213340Z-bc88650c`. The backend process took more than two hours.
 
-The failed full-volume acquisition `20261202T105026Z-3e9e0f7f` remains immutable evidence only. Its final 311 controls failed, so it is not a certified candidate and must not be applied. The failed run, provisional comparisons, and historical test material are not evidence of a successful refresh.
+Power BI Desktop refresh remains manual. Unattended scheduling was discontinued, and this project does not use Power BI Service, a gateway, REST refresh, GUI automation, or Windows Task Scheduler. The new-month acquisition correction has passed fixture testing but has not yet completed a successful live end-to-end run.
 
-## Operational boundaries
+## Operating the workflow locally
 
-Original Phase 1 data remains immutable. Repeated writes are guarded by candidate/baseline identity, exact read-back, and recovery state. Source removals require explicit exact approval. A published `latest_acquisition.json` is not a database-applied watermark, and `powerbi_refresh_authorized` is eligibility evidence rather than proof that Desktop refreshed.
+Use protected local credentials and a configuration that identifies the intended local PostgreSQL and MongoDB targets. Run the backend only when no other process is writing to either database:
 
-Do not run refresh commands against actual services without separate approval, protected credentials, an approved target configuration, and exclusive writers. No Power BI Service, gateway, REST, GUI automation, or Task Scheduler configuration is part of this project’s current scope.
+```powershell
+python -B refresh/workflow.py backend --end YYYY-MM-01
+```
 
-## Reproducibility
+After the backend reports completion, start the Desktop refresh hold, refresh and save the PBIX manually, close Power BI Desktop, and then end the hold:
 
-Saved fixture and isolated-validation evidence remains under `outputs/`; retained recovery state and the December 1 receipts must be preserved. The extension’s code and results demonstrate one supervised deployment, not a reliability guarantee for recurring operations.
+```powershell
+python -B refresh/workflow.py begin-refresh
+python -B refresh/workflow.py end-refresh --confirm-stopped
+```
+
+The hold prevents another backend update while Power BI Desktop is reading the databases and integration bundle. `latest_acquisition.json` describes an acquisition candidate; it does not by itself show that a database update or Power BI refresh has occurred.
+
+## Limitations
+
+Original Phase 1 source files remain unchanged. The workflow is designed to avoid duplicate updates through candidate identity checks, database read-back, and recovery state, but the December 1 demonstration does not establish reliability for recurring unattended operation. API availability, execution time, source corrections, and the unverified new-month path remain operational risks.

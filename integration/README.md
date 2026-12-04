@@ -1,18 +1,18 @@
 # Phase 4 integration and SQL versus MongoDB comparison
 
-## Status
+The integration combines PostgreSQL collection and inventory results with MongoDB 311 results by `district_key` and local request-creation month. `sql_mongodb_comparison.docx` is the required one-page comparison of the two database approaches.
 
-Phase 4 is complete. The integration combines PostgreSQL collection/inventory results with MongoDB request results by `district_key` and local creation month. The required one-page comparison is `sql_mongodb_comparison.docx`. Power BI consumes the PostgreSQL reporting view and the validated request/inventory bundle.
+## Files
 
-## Files and environment
+- `integration.py` is the reusable read-only extraction, validation, transformation, join, and publication module.
+- `integration.ipynb` explains the same process using the module functions.
+- `outputs/latest.json` points to the current validated integration bundle.
+- `outputs/runs/` holds immutable result bundles.
+- `outputs/actual_integration_audit.json` summarizes the original integration run.
 
-- `integration.py` - reusable read-only extraction, validation, transformation, join, and publication module with CLI.
-- `integration.ipynb` - explanatory notebook using the same functions.
-- `outputs/latest.json` - pointer to the current validated bundle.
-- `outputs/runs/` - immutable published runs.
-- `outputs/actual_integration_audit.json` - audit of the original actual run.
+## Configure PostgreSQL and MongoDB
 
-Set these variables privately before a local run:
+Create a local PostgreSQL role with permission to read the project tables and reporting view. Set the connection details privately in PowerShell; do not place passwords in source code, command history, or committed configuration.
 
 ```powershell
 $env:PGHOST = '127.0.0.1'
@@ -23,16 +23,14 @@ $env:MONGODB_URI = 'mongodb://127.0.0.1:27017'
 python -B integration/integration.py --start 2022-01-01 --end 2026-11-01 --ask-password
 ```
 
-`PGHOST`, `PGPORT`, `PGDATABASE`, `PGUSER`, and `MONGODB_URI` are required. `MONGODB_DATABASE` and `MONGODB_COLLECTION` optionally override `nyc_waste_management` and `service_requests`. The password prompt is private; never place credentials in source, arguments, logs, or versioned files.
+`PGHOST`, `PGPORT`, `PGDATABASE`, `PGUSER`, and `MONGODB_URI` are required. `MONGODB_DATABASE` and `MONGODB_COLLECTION` are optional overrides; the defaults are `nyc_waste_management` and `service_requests`. `--ask-password` prompts for the PostgreSQL password without placing it on the command line. Run integration only after database loads finish and while no other process is writing to either database.
 
-## Runs and expected outputs
+## Results
 
-The original completed Phase 4 actual run is `20261128T160721Z-78a2d5dc`; its audit verifies 3,422 assigned district-month rows, 58 unassigned monthly rows, 59 inventory districts, 76 listed records, and all 1,051,360 requests. The refreshed successful Phase 6 run is `20261201T213340Z-bc88650c`, which is the target of the current `latest.json` and supports the manually refreshed dashboard. These are separate immutable bundles; do not describe the original run as the refreshed run.
+Each successful run creates `district_monthly.csv`, `inventory_snapshot.csv`, `unassigned_monthly.csv`, query and validation receipts, and hashes before updating `outputs/latest.json`.
 
-Every successful run writes `district_monthly.csv`, `inventory_snapshot.csv`, `unassigned_monthly.csv`, query/validation receipts, and hashes before `latest.json` moves. Run only after upstream loads finish and while no other writer can change either source database.
+The original project run, `20261128T160721Z-78a2d5dc`, contains 3,422 assigned district-month rows, 58 unassigned monthly rows, 59 inventory districts, 76 listed records, and all 1,051,360 requests. The refreshed run, `20261201T213340Z-bc88650c`, was produced after the December 1 refresh and is the bundle targeted by `outputs/latest.json`. These are separate result bundles.
 
-## Interpretation and limits
+## Interpretation and limitations
 
-`district_key` covers 59 regular districts. Requests without a district are retained separately and must not be attributed to a borough. Tonnage is not imputed; inventory rows are listings, not verified installations. See the comparison document for project-specific reasons SQL fits constrained relational measures while MongoDB fits nested 311 requests.
-
-`outputs/isolated_tests/` is retained development validation, not a final-submission dependency. It demonstrates isolated behavior but should not be used as evidence of an actual run when the actual audit/bundles are available.
+The 59 regular `district_key` values link the two stores. Requests without a district remain in `unassigned_monthly.csv` and must not be attributed to a borough. Tonnage is not imputed. Inventory counts are source listings, not verified physical installations. The comparison document explains why constrained district-month measures fit PostgreSQL and nested 311 requests fit MongoDB.

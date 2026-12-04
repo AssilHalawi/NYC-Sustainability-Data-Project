@@ -1,31 +1,39 @@
 # Phase 1 cleaning and validation
 
-## Workflow
+We profiled the raw data, created cleaned copies, and documented each cleaning decision. Raw source files remain unchanged in `data/raw/`; the resulting files are in `data/clean/`.
 
-1. Run `data_profiling.ipynb` against `data/raw/`. It profiles counts, types, missingness, duplicates, ranges, categories, outliers, and coverage without changing data.
-2. Read `data_profile.md` and `profiling_summary.json` for the executed results.
-3. Run `data_preparation.ipynb`. It calls the reusable cleaners in `cleaning_functions.py`, validates cleaned copies, and records operations in `cleaning_log.csv`.
-4. Check `data/clean/manifest.json`, `before_after_charts.png`, and the notebook’s before/after section.
+## Files
 
-The notebooks are independent: the preparation notebook does not rely on variables produced by the profiling notebook. They use relative paths from either the project root or this folder. Re-running them requires the retained raw files, supported Python packages, and enough disk space; it does not re-download APIs or load databases.
+- `data_profiling.ipynb` profiles raw row counts, types, missingness, duplicates, ranges, categories, outliers, and coverage.
+- `data_profile.md` and `profiling_summary.json` contain the profiling results.
+- `data_preparation.ipynb` applies the reusable cleaners and validates the cleaned outputs.
+- `cleaning_functions.py` contains the reusable preparation functions.
+- `cleaning_log.csv` records each issue, action, affected rows, and justification.
+- `cleaning_charts.png` shows the three before/after demonstrations.
+- `migration_baseline.json` provides the saved baseline hashes and comparison values used by the preparation notebook.
 
-## Outputs and documented decisions
+## Inputs and outputs
 
-The cleaned tonnage and bin CSVs are in `data/clean/`; 311 is retained as 58 monthly JSONL files. No source records were silently dropped or imputed. The cleaning log records an observed issue, action, affected rows, and justification.
+`data_preparation.ipynb` reads the following project files directly:
 
-- Tonnage: district/month measures are parsed; invalid month/measurement conditions are flagged rather than discarded.
-- Bins: district interpretation, repeated labels, and invalid counts are retained as explicit fields. A listing is not proof of a unique physical installation.
-- 311: IDs and ZIPs remain strings; reviewed dates/numbers/categories are standardized; chronology, ZIP, and source-quality limitations are flagged. The 15,990 unassigned districts and 12,831 missing coordinate pairs remain missing rather than being inferred.
-- District key: only the 59 regular borough-district keys (for example, `BRONX-02`) are used for cross-source comparison. ZIPs, precincts, council districts, special boards, and literal source labels are not substitutes. A matching key does not prove spatial agreement or stable historical boundaries.
+- `data/raw/waste_tonnage.csv` and `data/raw/recycling_bins.csv`;
+- monthly raw 311 JSONL files in `data/raw/service_requests/`;
+- existing cleaned CSV and monthly JSONL files in `data/clean/`, which it compares before replacing; and
+- `cleaning/migration_baseline.json` for raw-hash and baseline comparisons.
 
-## Before/after evidence and district standardization
+It writes validated cleaned copies to `data/clean/` and updates `data/clean/manifest.json`. The notebook is independent of `data_profiling.ipynb`: it does not require notebook variables from the profiling work. Re-running it requires the raw files, the existing cleaned files, `migration_baseline.json`, and the Python packages in `requirements.txt`.
 
-`before_after_charts.png` contains three separate operations: closure-duration eligibility, precinct sentinel-to-null conversion, and usable comma-formatted numeric parsing. Its middle panel is a **district-key encoding comparison**, not a recovery of missing geography. It compares literal native identifiers before mapping with validated shared `district_key` values after mapping. The chart’s record counts are records belonging to shared districts, not cross-dataset joins.
+## Cleaning decisions
 
-`cleaning_log.csv` and the district-standardization tables in `data_preparation.ipynb` are the authority for row counts and justifications. Review them before changing any rule. Both current notebooks read `cleaning/migration_baseline.json` directly for historical raw-hash comparison; its bytes match the retained `migration_baseline.json` archive entry. The archive and its separate MongoDB archive-verification artifacts are retained locally for historical provenance but are excluded from submission. Neither is a cleaning-notebook runtime dependency.
+No source record was silently dropped or imputed. Invalid, missing, or uncertain values are preserved or flagged so later users can assess their effect.
 
-## Evidence and limits
+- Tonnage fields are parsed into usable district-month measures; invalid dates or measurements are flagged.
+- Recycling-bin listings retain source labels and count limitations. A listing is not proof of one unique, current physical bin.
+- For 311 data, IDs and ZIP codes remain strings; dates, numeric fields, and selected categories are standardized. Missing districts and coordinate pairs remain missing rather than being inferred.
+- `district_key` standardizes the 59 regular borough-district identifiers used across sources. ZIP codes, precincts, council districts, special boards, and unmatched source labels are not used as replacements.
 
-The preparation notebook shows three actual before/after results. Duplicate and outlier investigations are documented even where values were retained. Raw hashes, cleaned hashes, classification checks, and district-key equivalence checks are recorded in the manifests and executed outputs. JSON dates are serialized as ISO strings; database loaders restore appropriate database types.
+## Before and after evidence
 
-AI assistance is disclosed in the root README. Students must understand and defend every cleaning decision.
+`cleaning_charts.png` documents three distinct operations: closure-duration eligibility, district-key standardization, and parsing of comma-formatted numeric values. The district-key chart compares native source identifiers with the validated shared key; it does not claim to recover missing geography. `cleaning_log.csv` and `data_preparation.ipynb` give the detailed row counts and justifications.
+
+The cleaned 311 dataset contains 58 monthly files. It retains 15,990 requests without an assigned district and 12,831 requests without a coordinate pair. These are source limitations, not values introduced by cleaning.

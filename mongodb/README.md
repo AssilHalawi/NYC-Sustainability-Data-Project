@@ -1,20 +1,24 @@
 # Phase 3 MongoDB
 
-## Status and original analytical snapshot
+MongoDB stores the cleaned January 2022 through October 2026 311 dataset in `nyc_waste_management.service_requests`. The saved scope contains 1,051,360 documents.
 
-Phase 3 is complete. The original analytical snapshot is the cleaned January 2022-October 2026 311 dataset: 1,051,360 documents in `nyc_waste_management.service_requests`. Actual schema/loading, six query exports, and the approved index benchmark were completed and then checked offline against retained evidence.
+## Document design
 
-## Files and document design
+Each request preserves its original string ID, source fields, local timestamp strings, conservative UTC conversion, optional geography, and nested request information. The embedded array is `problem.descriptors`: each item stores a descriptor `level` and `value`. The parent `problem` document also stores `complaint_type` when available.
+
+Embedding fits this request-centered dataset because descriptors, dates, and related fields belong to one request and are normally retrieved with it. A separate descriptor collection would require joins without improving the project queries.
+
+## Files
 
 - `schema.js` defines the collection validator.
-- `load.py` maps cleaned JSONL, validates documents, loads in batches, and performs read-back checks.
-- `queries.js` contains six commented, independent analytical queries.
-- `indexes.js` contains the exact Q1 before/after `explain("executionStats")` benchmark.
-- `outputs/` contains import, query, index, and final-audit evidence. The local-only historical archive verifier (`outputs/compass_fix_verify.py`) and its `outputs/archive_verification.json` receipt are excluded from submission; they are not loading, query, or indexing evidence.
+- `load.py` maps monthly cleaned JSONL files, validates documents, loads batches, and performs read-back checks.
+- `queries.js` contains six independent, commented queries.
+- `indexes.js` contains the Q1 index benchmark procedure.
+- `query results/` contains the saved Q1-Q6 exports; `outputs/` contains saved import, query, and index results.
 
-Requests retain original string IDs, source fields, nested `problem`/descriptor content, local timestamp strings, conservative UTC conversion, and optional geography. Embedding fits the request-centered data because descriptors and dates belong to one request; a separate reference collection would add joins without improving this analysis.
+## Import instructions
 
-## Reproduce on an approved local MongoDB instance
+Run the following from the project root against a local MongoDB instance. The commands create or replace the project collection according to `schema.js`, so use a local database intended for this project.
 
 ```powershell
 python -B mongodb/load.py --check-only
@@ -23,14 +27,14 @@ python -B mongodb/load.py --load --uri 'mongodb://localhost:27017'
 python -B mongodb/load.py --verify-only --uri 'mongodb://localhost:27017'
 ```
 
-Run Q1-Q6 in Compass or `mongosh` using complete blocks from `queries.js`. The queries cover comparison/logical filters, projections, sort, match/group/sort aggregation, descriptor-array `$unwind`, and a geo query. Use the preserved scripts and save any new output outside retained original evidence.
+Run complete Q1-Q6 blocks from `queries.js` in Compass or `mongosh`. Together, they demonstrate comparison and logical filters, projection and sorting, `$match`/`$group`/`$sort` aggregation, `$unwind` on `problem.descriptors`, and a geographic query.
 
-For the index exercise, follow the five sections of `indexes.js` in one quiet session: baseline, warm-up/five measured explains, create the approved compound index, repeated measurements, then equality/summary checks. Do not drop any existing index to recreate a baseline.
+## Index benchmark
 
-## Verified results
+`indexes.js` measures Q1 before and after the compound index on `district_key`, `request_kind`, and `dates.created_local`. The recorded result returned the same 292 ordered rows, reduced documents examined from 1,051,360 to 1,270, and reduced median server time from 2,284 ms to 5 ms.
 
-The actual audit matched six ordered exports with row counts 292, 240, 60, 6,944, 3,689, and 1. Q2-Q5 reconcile 206,650 2025 adverse requests, including unassigned requests where appropriate. The approved compound index reduced documents examined from 1,051,360 to 1,270 and actual median server time from 2,284 ms to 5 ms while retaining 292 identical ordered Q1 results.
+To reproduce the before/after comparison, use a fresh test database where this compound index is not already present. Run the baseline, warm-up and measured explains, create the index, then repeat the measurements as organized in `indexes.js`. Do not drop indexes from a database merely to recreate a baseline.
 
-## Limits
+## Limitations
 
-Twenty-five ambiguous timestamp values retain local strings with null UTC. Unassigned districts and missing coordinates are preserved. Do not treat saved actual exports as a reason to rerun schema, load, queries, or indexing on an actual server without approval.
+Twenty-five ambiguous timestamp values retain their local timestamp string with null UTC. Unassigned districts and missing coordinates are preserved. The saved query totals include 206,650 adverse requests created in 2025 where the relevant query definition includes unassigned requests.

@@ -1,25 +1,28 @@
-# Phase 1 source acquisition
+# Phase 1 acquisition
 
-## Purpose and retained snapshot
+We used three NYC Open Data sources for the municipal waste and recycling project:
 
-This folder documents the approved historical snapshot used by the project. It is evidence of source selection and scope, not an instruction to replace project data with current API responses.
-
-| Dataset | Official source | Retained source snapshot |
+| Dataset | Purpose | Coverage in the saved source snapshot |
 | --- | --- | --- |
-| DSNY monthly tonnage | https://data.cityofnewyork.us/d/ebb7-mvp5 | 25,355 rows, January 2022-October 2026 |
-| Public recycling bins | https://data.cityofnewyork.us/d/sxx4-xhzg | 76 listings, one inventory snapshot |
-| NYC 311 Service Requests | https://data.cityofnewyork.us/d/erm2-nwe9 | 1,051,360 scoped requests, January 2022-October 2026 |
+| DSNY monthly tonnage | District-month collection measures for PostgreSQL | 1990 through October 2026; the analysis uses January 2022 through October 2026 |
+| Public recycling bins | Available recycling-inventory snapshot for PostgreSQL | 76 source listings |
+| NYC 311 Service Requests | Waste-related service requests for MongoDB | January 2022 through October 2026; 1,051,360 scoped requests |
 
-`source_investigation.ipynb` is an executed offline review of saved official metadata and the approved scope. `scope.json` records the topic, period, and source choices. `outputs/` preserves retrieval metadata, category/descriptor inventories, district/geography information, counts, receipt, and query history. Counts describe the recorded snapshot, not today’s live API.
+The analytical question is: **Which NYC districts should be prioritized for waste management and recycling improvements based on collected waste, recycling performance, sanitation complaints, and public recycling infrastructure?**
 
-## Historical extraction
+## Contents
 
-`extract_311.py` was used for the original historical acquisition. Its `--sample` mode is a bounded live query only; it does not reproduce the retained production snapshot. Do not rerun extraction for final submission unless a new acquisition is separately approved.
+- `scope.json` records the selected datasets, scope, and filtering choices.
+- `source_investigation.ipynb` reviews saved source metadata and the selected scope.
+- `extract_311.py` is the historical 311 acquisition script.
+- `outputs/` contains saved metadata, category and descriptor inventories, district information, monthly counts, and request history for the recorded snapshot.
 
-The Phase 6 refresh design supersedes the earlier statement that no incremental acquisition exists. It uses a seven-day `:updated_at` overlap for previously acquired months and complete `created_date, unique_key` pagination with an exact count control for newly eligible months. That later design is optional and does not change this Phase 1 snapshot. The latest complete-new-month correction has fixture evidence but no successful live end-to-end verification.
+## Data location and reproducibility
 
-## Reproducibility and archive
+Untouched source files are stored in `data/raw/`; cleaned copies and their manifest are in `data/clean/`. The 311 files are monthly JSONL files under `data/raw/service_requests/` and `data/clean/service_requests/`. Large raw and cleaned 311 files are distributed separately through the repository release described in the root README.
 
-Raw project files are in `data/raw/`; corresponding cleaned copies and manifests are in `data/clean/`. `archive/previous_work.zip` retains prior combined notebooks, original samples, and maintenance history. The cleaning notebooks now read their extracted historical baseline directly from `cleaning/migration_baseline.json`. The archive and its MongoDB archive-verification artifacts are retained locally for historical provenance but are excluded from the submission repository.
+The saved source snapshot, rather than a new live API request, is the basis for the submitted analysis. Public portal contents can change over time, so a new extraction may return different counts or fields. The cleaning notebooks use the saved files and do not call the APIs.
 
-The notebooks can be reopened with the preserved local data and relative paths. They are not a promise that a current API call will return the same response, count, or schema. Exact retrieval parameters, timestamps, retries, and historical failures are retained as evidence in `outputs/` and the archive.
+## Scope notes
+
+The full tonnage source begins in 1990, but the shared reporting period begins in January 2022 because this is the period covered by the selected 311 data. Recycling-bin listings are an inventory snapshot, not a historical monthly series. A bin listing represents available source inventory; it does not establish the number or condition of physical installations.

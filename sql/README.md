@@ -1,34 +1,33 @@
 # Phase 2 PostgreSQL
 
-## Status and snapshot
-
-Phase 2 is complete. The original analytical snapshot uses cleaned tonnage for January 2022-October 2026 (25,355 source rows) and the 76-listing recycling-bin snapshot. Actual schema/loading, validation, view creation, and Q1-Q8 execution were user-confirmed; saved query exports were independently reconciled with verified results.
+PostgreSQL stores the structured part of the project: district-month collection tonnage and the recycling-bin inventory. The tonnage source covers 1990 through October 2026; the reporting analysis uses January 2022 through October 2026 to match the 311 period. The inventory source contains 76 listings.
 
 ## Files
 
-- `erd.png` - ER diagram for `boroughs`, `districts`, `monthly_tonnage`, and `recycling_sites`.
-- `schema.sql` - 3NF-oriented tables, primary/foreign keys, `NOT NULL`, `UNIQUE`, and `CHECK` constraints.
-- `load.sql` - staged, transactional load from `data/clean/` with validation and reconciliation.
-- `queries.sql` - reporting view plus eight commented analytical queries.
-- `outputs/` and `query results/` - retained execution and audit evidence.
+- `erd.png` shows the relational design.
+- `schema.sql` creates the `boroughs`, `districts`, `monthly_tonnage`, and `recycling_sites` tables with keys and constraints.
+- `load.sql` stages and validates cleaned CSV data before committing the load.
+- `queries.sql` creates `vw_district_monthly_waste` and contains eight commented analytical queries.
+- `query results/` contains the eight saved CSV query exports.
 
-## Reproduce on an approved local PostgreSQL 18 database
+There is no `sql/outputs/` directory in this submission; the saved SQL outputs are in `sql/query results/`.
 
-From the project root, create an empty database and run:
+## Create, load, and query a local database
+
+Run these commands from the project root after installing PostgreSQL and placing the cleaned datasets in `data/clean/`. Replace the role name if your local PostgreSQL installation requires one.
 
 ```powershell
-psql -d nyc_waste_management -f sql/schema.sql
-psql -d nyc_waste_management -f sql/load.sql
+createdb -U postgres nyc_waste_management
+psql -U postgres -d nyc_waste_management -f sql/schema.sql
+psql -U postgres -d nyc_waste_management -f sql/load.sql
 ```
 
-Then open `queries.sql` in pgAdmin or another PostgreSQL client. Execute the VIEW section first, then Q1-Q8 individually with auto-commit. Select an entire CTE statement when a query begins with `WITH`. Q3, Q5, Q7, and Q8 use `vw_district_monthly_waste`; Q1, Q2, Q4, and Q6 read base tables.
+If `createdb` is unavailable, connect to the default `postgres` database in pgAdmin or `psql` and create an empty database named `nyc_waste_management`, then run the final two commands. `load.sql` uses `psql` `\copy` commands with paths relative to the project root, so it must be launched from that directory.
 
-## Design and results
+Open `sql/queries.sql` in pgAdmin or another PostgreSQL client. Execute the reporting-view section first, then execute Q1 through Q8 one complete statement at a time. Q3, Q5, Q7, and Q8 depend on `vw_district_monthly_waste`; Q1, Q2, Q4, and Q6 query base tables.
 
-`districts` is the common 59-key reference table. `monthly_tonnage` is keyed by district/month; `recycling_sites` retains individual listed records because the source does not supply a stable physical-site identifier. The loader rejects invalid/duplicate staged inputs rather than silently skipping them.
+## Design and limitations
 
-The eight queries address borough volumes, above-average refuse, recycling shares, listed infrastructure, year-over-year change, within-borough rank, monthly trends, and preliminary screening. Each query contains its question, explanation, and dependency. Saved results are evidence for the original snapshot; rerun results may differ if data or configuration changes.
+`districts` supplies the shared 59 district keys. `monthly_tonnage` is keyed by district and month. `recycling_sites` preserves individual source listings because the source has no stable identifier for a physical site. The loader rejects invalid or duplicate staged input rather than silently omitting it.
 
-## Limits
-
-Collection tonnage is not per-capita generation. The inventory is a snapshot; no listing means no listing in the source, not zero infrastructure. Do not connect to or alter an actual database without separate authorization.
+The eight queries cover borough volumes, above-average refuse, recycling shares, listed infrastructure, year-over-year change, within-borough ranking, monthly trends, and a preliminary district screen. Tonnage is not per-capita waste generation, and the inventory is a source snapshot rather than a verified census of infrastructure.

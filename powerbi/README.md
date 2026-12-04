@@ -1,25 +1,23 @@
 # Phase 5 Power BI dashboard
 
-## Status and deliverables
+The completed Power BI report is `NYC_Waste_Management.pbix`. Its final PDF export is `NYC_Waste_Management.pdf`. The report contains three pages: **Waste & Recycling**, **Sanitation & Services**, and **District Priorities**.
 
-Phase 5 is complete through user-confirmed Desktop construction, interaction audit, and manual refresh, with offline artifact checks. The final report file is `NYC_Waste_Management.pbix`. Two retained page-complete PDF exports are `NYC_Waste_Management_before_1st_refresh.pdf` and `NYC_Waste_Management_after_1st_refresh.pdf`; select and name one verified final export before submission.
+## Model and data sources
 
-Power BI reads the PostgreSQL reporting view directly and imports MongoDB-derived request/inventory results from the validated integration bundle. The completed pages are **Waste & Recycling**, **Sanitation & Services**, and **District Priorities**.
+Power BI reads the PostgreSQL reporting view and imports MongoDB-derived request and inventory results from the integration bundle. `connections.m` documents the PostgreSQL reference/view queries and uses `integration/outputs/latest.json` to locate the current bundle rather than a hard-coded run.
 
-## Model and refresh
+The model contains `DimDistrict`, `DimDate`, `FactWaste`, `FactRequests`, `FactInventory`, and a disconnected `RefreshInfo` table. Relationships run from dimensions to facts. Inventory has no date relationship. `UNASSIGNED` is a model-only district member used in citywide request totals and excluded from district maps.
 
-`connections.m` documents PostgreSQL reference/view queries and one Folder.Files lookup of `integration/outputs/latest.json`. It expects the current validated bundle, not a hard-coded run. The model has `DimDistrict`, `DimDate`, `FactWaste`, `FactRequests`, `FactInventory`, and disconnected `RefreshInfo`; relationships are single-direction dimension-to-fact. Inventory has no date relationship. `UNASSIGNED` is a model-only member for citywide requests and is excluded from district maps.
+For a local refresh, configure PostgreSQL credentials in Power BI Desktop, keep privacy checks enabled, confirm that the integration bundle is complete, refresh, save, and close Desktop. Do not refresh while a backend data update is running.
 
-For a local refresh, configure local PostgreSQL credentials, keep privacy checks enabled, verify the validated bundle receipt/hashes, refresh, save, and close Desktop. The demonstrated December 1, 2026 manual refresh used bundle `20261201T213340Z-bc88650c`. Do not refresh while a backend update is running.
+## DAX, theme, and geography
 
-## DAX and geography evidence boundary
+`measures.dax` documents the measure definitions available from the report work: 12 original measures and seven Page 3 measures whose expressions were recorded from Desktop. It also identifies five proposed checklist measures as unconfirmed. Four displayed expressions were not recovered from the PBIX and are intentionally not reconstructed here: Total refuse collected, Total paper collected, Total MGP collected, and Adverse complaints display.
 
-`measures.dax` preserves 12 original user-confirmed measure definitions and seven exact user-confirmed Page 3 definitions. It also labels five checklist proposals as unconfirmed; they must not be represented as verified implemented expressions. Four PBIX-bound expressions remain unrecovered and are explicitly unknown: **Total refuse collected**, **Total paper collected**, **Total MGP collected**, and **Adverse complaints display**. Do not guess or reconstruct them without Desktop confirmation.
+`theme.json` is the report theme. `geography/community_districts.geojson` is the 59-district Shape Map file derived from the official NYC community-district source.
 
-`geography/community_districts.geojson` is the 59-key Shape Map derivative of the official NYC community-district source. `theme.json` is the prepared report theme. `outputs/phase5_closure_audit.json` records the offline closure evidence and its verification boundary.
+## Analytical context and limits
 
-## Verified baseline and limitations
+For 2025, the reference results are 3.47 million core tons, a 16.9% weighted recycling share, 206,650 adverse complaints, a mean eligible closure time of 193.5 hours, and 14 districts in the priority screen. The screen combines below-benchmark recycling share with above-median adverse complaints; it is a prioritization aid, not a causal or per-capita finding.
 
-For 2025, verified reference results are 3,473,165.6 core tons, 16.9015436523% weighted recycling share, 206,650 adverse complaints, 193.488160 mean eligible closure hours, and 14 priority-screen districts. The screening uses below-benchmark recycling share and above-median adverse complaints; it is not causal, per-capita, or a bin-installation recommendation. The 749 listed bins are a current available snapshot.
-
-The PDF cannot demonstrate every interactive state. User confirmation supports Desktop interactions; static inspection supports page count, visual types, slicers, map assets, and baseline output. Report/slides/contributions remain separate submission deliverables.
+The report shows 749 bins as reported inventory counts: 354 paper and 395 MGP listings. They are not a verified count of current physical infrastructure. The PDF records the delivered page layouts but cannot show all interactive states available in Power BI Desktop.
