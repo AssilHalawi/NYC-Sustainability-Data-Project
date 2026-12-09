@@ -1,10 +1,4 @@
--- pgAdmin Query Tool: highlight one complete section through its final semicolon.
--- Execute VIEW first, then Q1-Q8 individually; use auto-commit for independent execution.
--- Approved reporting periods: calendar 2025; 2024/2025 change; Jan 2022-Oct 2026 trends.
--- Share = 100 * (paper + MGP) / (refuse + paper + MGP), using complete measurements.
--- Inventory is a snapshot; reported bins are not verified unique physical installations.
--- =============================================================================
--- VIEW - Power BI reporting view (execute first)
+-- VIEW - Power BI reporting view 
 -- Explanation: exposes one observed district/month with original measurements and NULL-safe collection metrics for later Power BI reporting.
 -- Depends on: public.monthly_tonnage, public.districts, public.boroughs.
 -- =============================================================================

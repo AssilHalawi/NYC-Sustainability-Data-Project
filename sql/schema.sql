@@ -1,4 +1,4 @@
--- Execute with psql; no credentials belong in this file.
+
 \set ON_ERROR_STOP on
 BEGIN;
 SET LOCAL search_path = public, pg_temp;
