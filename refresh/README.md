@@ -14,7 +14,7 @@ The workflow uses full daily snapshots for tonnage and bins. For 311, it revisit
 
 On December 1, 2026, a supervised backend refresh completed and Power BI Desktop was refreshed manually. It published integration bundle `20261201T213340Z-bc88650c`. The backend process took more than two hours.
 
-Power BI Desktop refresh remains manual. Unattended scheduling was discontinued, and this project does not use Power BI Service, a gateway, REST refresh, GUI automation, or Windows Task Scheduler. The new-month acquisition correction has passed fixture testing but has not yet completed a successful live end-to-end run.
+The Phase 6 API acquisition and database update workflow is still run by hand: its unattended scheduling was discontinued. Since December 10, 2026, a separate watcher, `integration/auto_integrate.py`, republishes the integration bundle whenever either database changes. Its hook, `powerbi/refresh_desktop.ps1`, then refreshes the report that is open in Power BI Desktop through Desktop's local Analysis Services engine. That is not GUI automation. The watcher is started by hand with `integration/start_auto_integration.cmd`. A Windows Task Scheduler logon task was tested and then removed at the project owner's request. See the "Automatic re-integration" section of `integration/README.md`. The project does not use Power BI Service, a gateway or REST refresh. The new-month acquisition correction has passed fixture testing but has not yet completed a successful live end-to-end run.
 
 ## Operating the workflow locally
 
@@ -31,7 +31,7 @@ python -B refresh/workflow.py begin-refresh
 python -B refresh/workflow.py end-refresh --confirm-stopped
 ```
 
-The hold prevents another backend update while Power BI Desktop is reading the databases and integration bundle. `latest_acquisition.json` describes an acquisition candidate; it does not by itself show that a database update or Power BI refresh has occurred.
+The hold prevents another backend update while Power BI Desktop is reading the databases and integration bundle. It also pauses the automatic re-integration watcher. `latest_acquisition.json` describes an acquisition candidate; it does not by itself show that a database update or Power BI refresh has occurred.
 
 ## Limitations
 

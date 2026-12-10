@@ -1,0 +1,50 @@
+{
+  "description": "Reversible live test of integration/auto_integrate.py with the powerbi/refresh_desktop.ps1 hook on the project computer, approved by the project owner on 2026-12-10.",
+  "environment": {
+    "postgresql": "18 (127.0.0.1:5432, nyc_waste_management, read-only transactions)",
+    "mongodb": "9.0.4 standalone (127.0.0.1:27017); change stream unavailable (OperationFailure), polling every 60 s",
+    "power_bi_desktop": "Microsoft Store 2.159.1231.0, NYC_Waste_Management.pbix open, not saved",
+    "phase6_state": "status ready, integration_publication_authorized true"
+  },
+  "first_once_check": {"utc": "2026-12-10T14:24:07+00:00", "result": "up_to_date", "bundle": "20261201T213340Z-bc88650c", "seconds": 31},
+  "manual_hook_check": {"utc": "2026-12-10T14:25:13Z", "exit_code": 0, "model_refresh_seconds": 6.6, "model_run": "runs/20261201T213340Z-bc88650c", "model_total_requests": 1051360},
+  "test_request": {"_id": "70609507", "district_key": "BRONX-01", "month": "2026-10", "field": "status", "old_value": "Closed", "test_value": "In Progress"},
+  "change": {
+    "database_write_utc": "2026-12-10T14:26:30.081Z",
+    "published_utc": "2026-12-10T14:27:40Z",
+    "bundle": "20261210T142726Z-52db0a45",
+    "desktop_verified_utc": "2026-12-10T14:27:47Z",
+    "seconds_write_to_dashboard": 77,
+    "csv_difference": "district_monthly.csv BRONX-01 2026-10-01 only: eligible_closed_requests 213->212, excluded_from_duration 3->4, closure_hours_sum/mean/eligible_closed_pct recalculated; unassigned and inventory CSVs unchanged",
+    "receipt_and_pointer_hashes_match": true
+  },
+  "restore": {
+    "database_write_utc": "2026-12-10T14:28:03.899Z",
+    "restored_document_identical_to_original": true,
+    "published_utc": "2026-12-10T14:29:11Z",
+    "bundle": "20261210T142857Z-ad11ee44",
+    "desktop_verified_utc": "2026-12-10T14:29:17Z",
+    "seconds_write_to_dashboard": 73,
+    "csvs_byte_identical_to_20261201T213340Z-bc88650c": true
+  },
+  "recorded_demo_insert_delete": {
+    "description": "Screen-recorded demo, watcher started by the logon task. Temporary copy of real 2025 BROOKLYN-01 adverse complaint 65133814 inserted with _id DEMO-20261210, then deleted.",
+    "insert_utc": "2026-12-10T15:40:03.466Z",
+    "insert_bundle": "20261210T154042Z-a31f5242",
+    "insert_desktop_verified_utc": "2026-12-10T15:41:00Z",
+    "insert_seconds_to_dashboard": 57,
+    "insert_request_total": 1051361,
+    "delete_utc": "2026-12-10T15:41:26.295Z",
+    "delete_bundle": "20261210T154211Z-ce26aa71",
+    "delete_desktop_verified_utc": "2026-12-10T15:42:36Z",
+    "delete_seconds_to_dashboard": 70,
+    "collection_count_after_delete": 1051360,
+    "final_csvs_byte_identical_to_20261201T213340Z-bc88650c": true,
+    "script": ".cache/integration/live_insert_demo.py"
+  },
+  "not_done": [
+    "MongoDB replica-set conversion (blocked by the agent permission system; not performed)",
+    "Permanent automatic start: a Windows Task Scheduler logon task was created by the owner in an elevated prompt, started the watcher successfully at 15:04:35Z, ran the recorded demo, and was then stopped and removed at the owner's request; the watcher now starts manually"
+  ],
+  "test_script": ".cache/integration/live_status_test.py (full original document saved in .cache/integration/live_status_test.json)"
+}

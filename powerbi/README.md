@@ -10,6 +10,8 @@ The model contains `DimDistrict`, `DimDate`, `FactWaste`, `FactRequests`, `FactI
 
 For a local refresh, configure PostgreSQL credentials in Power BI Desktop, keep privacy checks enabled, confirm that the integration bundle is complete, refresh, save, and close Desktop. Do not refresh while a backend data update is running.
 
+`refresh_desktop.ps1` performs the refresh without clicking. It refreshes the open report through Desktop's local Analysis Services engine and checks that the report shows the current bundle. It does not save the PBIX. `integration/auto_integrate.py` runs it after each automatic publication; see `integration/README.md`.
+
 ## DAX, theme, and geography
 
 `measures.dax` documents the measure definitions available from the report work: 12 original measures and seven Page 3 measures whose expressions were recorded from Desktop. It also identifies five proposed checklist measures as unconfirmed. Four displayed expressions were not recovered from the PBIX and are intentionally not reconstructed here: Total refuse collected, Total paper collected, Total MGP collected, and Adverse complaints display.

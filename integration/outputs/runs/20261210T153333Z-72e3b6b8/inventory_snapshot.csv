@@ -1,0 +1,60 @@
+district_key,borough_name,listed_records,distinct_location_labels,repeated_label_records,reported_paper_bins,reported_mgp_bins,inventory_coverage
+BRONX-01,BRONX,0,,,,,No listing in this snapshot
+BRONX-02,BRONX,1,1,0,1,1,Listed inventory
+BRONX-03,BRONX,0,,,,,No listing in this snapshot
+BRONX-04,BRONX,1,1,0,7,8,Listed inventory
+BRONX-05,BRONX,0,,,,,No listing in this snapshot
+BRONX-06,BRONX,5,3,3,110,110,Listed inventory
+BRONX-07,BRONX,0,,,,,No listing in this snapshot
+BRONX-08,BRONX,1,1,0,24,24,Listed inventory
+BRONX-09,BRONX,0,,,,,No listing in this snapshot
+BRONX-10,BRONX,4,4,0,4,4,Listed inventory
+BRONX-11,BRONX,0,,,,,No listing in this snapshot
+BRONX-12,BRONX,0,,,,,No listing in this snapshot
+BROOKLYN-01,BROOKLYN,0,,,,,No listing in this snapshot
+BROOKLYN-02,BROOKLYN,8,7,2,8,9,Listed inventory
+BROOKLYN-03,BROOKLYN,0,,,,,No listing in this snapshot
+BROOKLYN-04,BROOKLYN,0,,,,,No listing in this snapshot
+BROOKLYN-05,BROOKLYN,0,,,,,No listing in this snapshot
+BROOKLYN-06,BROOKLYN,0,,,,,No listing in this snapshot
+BROOKLYN-07,BROOKLYN,0,,,,,No listing in this snapshot
+BROOKLYN-08,BROOKLYN,0,,,,,No listing in this snapshot
+BROOKLYN-09,BROOKLYN,2,2,0,10,10,Listed inventory
+BROOKLYN-10,BROOKLYN,0,,,,,No listing in this snapshot
+BROOKLYN-11,BROOKLYN,0,,,,,No listing in this snapshot
+BROOKLYN-12,BROOKLYN,0,,,,,No listing in this snapshot
+BROOKLYN-13,BROOKLYN,1,1,0,0,9,Listed inventory
+BROOKLYN-14,BROOKLYN,0,,,,,No listing in this snapshot
+BROOKLYN-15,BROOKLYN,0,,,,,No listing in this snapshot
+BROOKLYN-16,BROOKLYN,1,1,0,2,1,Listed inventory
+BROOKLYN-17,BROOKLYN,0,,,,,No listing in this snapshot
+BROOKLYN-18,BROOKLYN,1,1,0,12,12,Listed inventory
+MANHATTAN-01,MANHATTAN,2,2,0,46,46,Listed inventory
+MANHATTAN-02,MANHATTAN,7,7,0,0,30,Listed inventory
+MANHATTAN-03,MANHATTAN,0,,,,,No listing in this snapshot
+MANHATTAN-04,MANHATTAN,3,3,0,0,3,Listed inventory
+MANHATTAN-05,MANHATTAN,0,,,,,No listing in this snapshot
+MANHATTAN-06,MANHATTAN,0,,,,,No listing in this snapshot
+MANHATTAN-07,MANHATTAN,0,,,,,No listing in this snapshot
+MANHATTAN-08,MANHATTAN,0,,,,,No listing in this snapshot
+MANHATTAN-09,MANHATTAN,0,,,,,No listing in this snapshot
+MANHATTAN-10,MANHATTAN,0,,,,,No listing in this snapshot
+MANHATTAN-11,MANHATTAN,3,2,2,49,49,Listed inventory
+MANHATTAN-12,MANHATTAN,3,3,0,6,5,Listed inventory
+QUEENS-01,QUEENS,0,,,,,No listing in this snapshot
+QUEENS-02,QUEENS,0,,,,,No listing in this snapshot
+QUEENS-03,QUEENS,0,,,,,No listing in this snapshot
+QUEENS-04,QUEENS,7,7,0,17,17,Listed inventory
+QUEENS-05,QUEENS,0,,,,,No listing in this snapshot
+QUEENS-06,QUEENS,1,1,0,1,1,Listed inventory
+QUEENS-07,QUEENS,1,1,0,10,10,Listed inventory
+QUEENS-08,QUEENS,2,2,0,2,2,Listed inventory
+QUEENS-09,QUEENS,0,,,,,No listing in this snapshot
+QUEENS-10,QUEENS,0,,,,,No listing in this snapshot
+QUEENS-11,QUEENS,0,,,,,No listing in this snapshot
+QUEENS-12,QUEENS,3,3,0,3,3,Listed inventory
+QUEENS-13,QUEENS,2,2,0,3,3,Listed inventory
+QUEENS-14,QUEENS,4,4,0,4,2,Listed inventory
+STATEN ISLAND-01,STATEN ISLAND,5,5,0,9,9,Listed inventory
+STATEN ISLAND-02,STATEN ISLAND,5,5,0,19,20,Listed inventory
+STATEN ISLAND-03,STATEN ISLAND,3,3,0,7,7,Listed inventory

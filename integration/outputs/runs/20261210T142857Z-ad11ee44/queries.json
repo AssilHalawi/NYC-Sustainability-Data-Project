@@ -1,0 +1,121 @@
+{
+  "districts_sql": "SELECT d.district_key, b.borough_name, d.district_number\nFROM public.districts d JOIN public.boroughs b USING (borough_id)\nORDER BY d.district_key",
+  "waste_sql": "SELECT * FROM public.vw_district_monthly_waste\nWHERE month >= %s AND month < %s ORDER BY month, district_key",
+  "inventory_sql": "WITH records AS (\n SELECT s.*, count(*) OVER (PARTITION BY district_key, site_location) AS label_rows\n FROM public.recycling_sites s)\nSELECT district_key, count(*) AS listed_records,\n count(DISTINCT site_location) AS distinct_location_labels,\n count(*) FILTER (WHERE label_rows > 1) AS repeated_label_records,\n CASE WHEN count(paper_bins)=count(*) THEN sum(paper_bins) END AS reported_paper_bins,\n CASE WHEN count(mgp_bins)=count(*) THEN sum(mgp_bins) END AS reported_mgp_bins\nFROM records GROUP BY district_key ORDER BY district_key NULLS LAST",
+  "parameters": [
+    "2022-01-01",
+    "2026-11-01"
+  ],
+  "mongo_pipeline": [
+    {
+      "$match": {
+        "dates.created_local": {
+          "$gte": "2022-01-01",
+          "$lt": "2026-11-01"
+        }
+      }
+    },
+    {
+      "$set": {
+        "eligible": {
+          "$and": [
+            {
+              "$eq": [
+                "$request_kind",
+                "adverse_complaint"
+              ]
+            },
+            {
+              "$eq": [
+                "$status",
+                "Closed"
+              ]
+            },
+            {
+              "$isNumber": "$closure_duration_hours"
+            },
+            {
+              "$gte": [
+                "$closure_duration_hours",
+                0
+              ]
+            },
+            {
+              "$ne": [
+                {
+                  "$ifNull": [
+                    "$dates.closed_local",
+                    null
+                  ]
+                },
+                null
+              ]
+            },
+            {
+              "$eq": [
+                "$quality.closed_before_created",
+                false
+              ]
+            },
+            {
+              "$eq": [
+                "$quality.status_date_conflict",
+                false
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "$group": {
+        "_id": {
+          "month": {
+            "$substrBytes": [
+              "$dates.created_local",
+              0,
+              7
+            ]
+          },
+          "district_key": "$district_key",
+          "request_kind": "$request_kind"
+        },
+        "request_count": {
+          "$sum": 1
+        },
+        "eligible_closed_requests": {
+          "$sum": {
+            "$cond": [
+              "$eligible",
+              1,
+              0
+            ]
+          }
+        },
+        "closure_hours_sum": {
+          "$sum": {
+            "$cond": [
+              "$eligible",
+              "$closure_duration_hours",
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "$sort": {
+        "_id.month": 1,
+        "_id.district_key": 1,
+        "_id.request_kind": 1
+      }
+    }
+  ],
+  "mongo_options": {
+    "allowDiskUse": true,
+    "collation": {
+      "locale": "simple"
+    },
+    "maxTimeMS": 120000
+  }
+}

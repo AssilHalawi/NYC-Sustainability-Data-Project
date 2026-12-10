@@ -1,0 +1,14 @@
+{
+  "districts": 59,
+  "months": 58,
+  "grid_rows": 3422,
+  "observed_waste_rows": 3422,
+  "core_complete_rows": 3422,
+  "certified_request_months": 58,
+  "request_total": 1051360,
+  "unassigned_requests": 15990,
+  "inventory_records": 76,
+  "monthly_request_counts_match_manifest": true,
+  "unique_keys_and_one_to_one_join": true,
+  "view_metrics_match": true
+}

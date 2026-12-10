@@ -1,0 +1,36 @@
+{
+  "status": "success",
+  "started_utc": "2026-12-10T15:33:33.258051+00:00",
+  "period_start": "2022-01-01",
+  "period_end_exclusive": "2026-11-01",
+  "schema_version": 1,
+  "implementation_sha256": "ea7a244497f51b53684dca006f76fb76248318bee15ac7de6116cd31d92d0d9b",
+  "database_access": "direct read-only",
+  "concurrent_writers_supported": false,
+  "postgres_database": "nyc_waste_management",
+  "mongo_database": "nyc_waste_management",
+  "mongo_collection": "service_requests",
+  "coverage_source": "live_database",
+  "automatic_integration": true,
+  "source_hashes": {},
+  "completed_utc": "2026-12-10T15:33:43.333769+00:00",
+  "validation": {
+    "districts": 59,
+    "months": 58,
+    "grid_rows": 3422,
+    "observed_waste_rows": 3422,
+    "core_complete_rows": 3422,
+    "certified_request_months": 58,
+    "request_total": 1051360,
+    "unassigned_requests": 15990,
+    "inventory_records": 76,
+    "monthly_request_counts_match_manifest": true,
+    "unique_keys_and_one_to_one_join": true,
+    "view_metrics_match": true
+  },
+  "output_sha256": {
+    "district_monthly.csv": "465b66d3f772e197801ab6c6d76d7fea5c458aa122ea1d4b7f4c6c4a647161d0",
+    "inventory_snapshot.csv": "9ecea60ba3bee10052c2fc4efe38c5a4a59cac982219e540edcd7f8295a08b5b",
+    "unassigned_monthly.csv": "ceb5a45253eeb32b8fa65f9eb9046506aab45ccbc2bb4481c09130b9ef2d550d"
+  }
+}

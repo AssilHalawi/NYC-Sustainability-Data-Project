@@ -87,4 +87,44 @@ Tested on December 10, 2026, against local test copies of both databases. Postgr
 - Every published bundle passed the same pointer, receipt, hash and header checks that `powerbi/connections.m` applies.
 - Blocking cases behaved as intended: a refresh hold, an unauthorised refresh state, a rejected run and a second watcher instance were each blocked, and the pointer never moved.
 
-Power BI Desktop still reloads only when its model is refreshed. Use `--on-publish` to trigger that refresh on the same Windows computer.
+### Power BI Desktop refresh hook
+
+`powerbi/refresh_desktop.ps1` refreshes the report that is open in Power BI Desktop, so nobody needs to click Refresh. Desktop runs a local Analysis Services engine for the open report. The script finds that engine's port (`msmdsrv.port.txt`, for both the Microsoft Store and installer versions of Desktop) and selects the model that contains `RefreshInfo` and `FactRequests`. It asks for a full refresh through the Tabular Object Model, which is the same refresh as Home > Refresh. It then runs a DAX query to check two things: that `RefreshInfo[Run]` names the bundle just published, and that `SUM(FactRequests[total_requests])` equals that bundle's validated `request_total`.
+
+- It never saves `NYC_Waste_Management.pbix`. Save in Desktop yourself if you want to keep a refreshed copy.
+- It holds no credentials. Desktop uses its own stored data-source credentials.
+- Exit codes: `0` means refreshed and verified; `2` means Desktop or this report is not open; `1` means any other failure. A failed refresh never changes the CSVs, because the bundle is already published and valid.
+- Each step is written to `auto_integration/powerbi_refresh.log`. The watcher log records `hook_finished` with the exit code.
+- Libraries: the Microsoft TOM and ADOMD.NET client DLLs (NuGet `Microsoft.AnalysisServices.retail.amd64` and `Microsoft.AnalysisServices.AdomdClient.retail.amd64` 19.84.1, Microsoft-signed) are kept in the git-ignored `.local_packages/tom/`. To restore them, download both packages from nuget.org and copy their `lib/net45/*.dll` files there. Nothing is installed system-wide.
+
+### Starting the watcher
+
+`integration/start_auto_integration.cmd` sets the non-secret settings, points `PGPASSFILE` to `%APPDATA%\postgresql\pgpass.conf` and starts the watcher with the Power BI hook. Each user types the PostgreSQL password into that pgpass file once; it never appears in the script.
+
+**Current setting: manual start.** On December 10, 2026, the logon task was tested and then removed at the project owner's request, so the watcher no longer starts when the laptop starts. To run it, double-click `start_auto_integration.cmd`, or run it from the project folder, and leave its window open. To stop it, close the window.
+
+To make it start at logon again (optional), run this once in a PowerShell window opened with **Run as administrator**:
+
+```powershell
+$a = New-ScheduledTaskAction -Execute "`"$PWD\integration\start_auto_integration.cmd`"" -WorkingDirectory "$PWD"
+$t = New-ScheduledTaskTrigger -AtLogOn -User $env:USERNAME
+Register-ScheduledTask -TaskName "NYC Waste Auto Integration" -Action $a -Trigger $t -Force
+Start-ScheduledTask -TaskName "NYC Waste Auto Integration"
+```
+
+Run it from the project folder. Do not use `schtasks /Create /TR` for this path. The project path contains spaces, and Windows PowerShell 5.1 drops the inner quotes, so the task fails with `0x80070002` (file not found). To stop the watcher, close its console window, or run `schtasks /End /TN "NYC Waste Auto Integration"`. To remove the logon task, run `schtasks /Delete /TN "NYC Waste Auto Integration" /F`. For automatic dashboard updates, keep two things running: the watcher, and Power BI Desktop with `NYC_Waste_Management.pbix` open. When Desktop is closed, bundles are still published, and the report shows them at the next manual refresh.
+
+### Actual run on the project computer (December 10, 2026)
+
+- The first `--once` check against the actual databases returned `up_to_date` for bundle `20261201T213340Z-bc88650c`. A full comparison takes about 31 seconds.
+- MongoDB runs standalone, so the watcher polls every 60 seconds. The change stream was not enabled, because converting the server to a replica set was not carried out.
+- Live test: one October 2026 BRONX-01 adverse request was changed from `Closed` to `In Progress`.
+  - Bundle `20261210T142726Z-52db0a45` changed only that district-month row: eligible closed requests went from 213 to 212, and requests excluded from duration from 3 to 4.
+  - Power BI Desktop was refreshed and verified 77 seconds after the database write.
+- Restoring the exact original value produced bundle `20261210T142857Z-ad11ee44`, verified in Desktop 73 seconds after the write. Its three CSVs are byte-identical to the December 1 bundle, and the restored document is identical to the original.
+- Each Desktop model refresh took 3–7 seconds. Evidence: `outputs/auto_integration_live_test.json`.
+- Expect up to about 60 seconds of polling delay plus about 15 seconds for comparison, integration and refresh. A change stream would remove most of the polling delay.
+
+### Coexistence with the Phase 6 workflow
+
+The watcher pauses while the Phase 6 backend, a database update or a Desktop refresh hold is active, so the two never publish at the same time. `refresh/database_state/state.json` still records the last bundle that the Phase 6 workflow published. Automatic bundles carry no Phase 6 candidate identity, so the workflow's next backend or `begin-refresh` treats them as an older version. It then reruns the same integration and publishes its own managed bundle, and does not fail.

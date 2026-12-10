@@ -1,7 +1,7 @@
 {
-  "run": "runs/20261201T213340Z-bc88650c",
+  "run": "runs/20261210T154211Z-ce26aa71",
   "schema_version": 1,
-  "completed_utc": "2026-12-01T21:35:09.357027+00:00",
+  "completed_utc": "2026-12-10T15:42:24.339182+00:00",
   "output_sha256": {
     "district_monthly.csv": "465b66d3f772e197801ab6c6d76d7fea5c458aa122ea1d4b7f4c6c4a647161d0",
     "inventory_snapshot.csv": "9ecea60ba3bee10052c2fc4efe38c5a4a59cac982219e540edcd7f8295a08b5b",

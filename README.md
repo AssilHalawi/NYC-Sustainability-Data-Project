@@ -166,6 +166,10 @@ Although we demonstrated a successful update, automatic scheduling was discontin
 
 The implementation and execution results are available in the `refresh/` folder.
 
+### Automatic re-integration and dashboard refresh
+
+Since December 10, 2026, `integration/auto_integrate.py` watches both databases. When the data it reads changes, it reruns the unchanged integration and validation and publishes a new bundle. Its hook, `powerbi/refresh_desktop.ps1`, then refreshes the report that is open in Power BI Desktop and checks the refreshed report against the new bundle. In a reversible live test on the project computer, a MongoDB status change reached the open dashboard in 77 seconds, and the restore reached it in 73 seconds. See the "Automatic re-integration" section of `integration/README.md`.
+
 ## Submission deliverables
 
 Included project deliverables are raw/clean data, cleaning evidence, SQL files and ERD, MongoDB schema/loading/query/index evidence, integration output and comparison, the final PBIX, and two retained dashboard PDF exports.
