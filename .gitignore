@@ -91,3 +91,6 @@ __pycache__/
 
 /REQUIREMENTS_TRACKER.md
 
+
+# Auto-integration watcher runtime log, status and lock
+/integration/auto_integration/
